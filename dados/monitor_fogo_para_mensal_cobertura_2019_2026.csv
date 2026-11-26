@@ -1,0 +1,1213 @@
+Ano,Bioma,Estados,Mês,mes,Nível 0,Nível 1,Nível 1_1,Nível 2,Nível 3,Nível 4,Área queimada (ha)
+2019,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,272.422591
+2019,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,600.0394255
+2019,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1478.899042
+2019,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.8026800415
+2019,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,4.818660162
+2019,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,348.9551502
+2019,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,157.718748
+2019,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,43.63033288
+2019,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,478.760886
+2019,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,346.53289
+2019,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.340043634
+2019,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,4300.083815
+2019,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3389.495788
+2019,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,531997.7498
+2019,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,131.6892543
+2019,Amazônia,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.2652355347
+2019,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,440.1546824
+2019,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,67649.98398
+2019,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,16675.47301
+2019,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,12908.57949
+2019,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,38741.40823
+2019,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,28595.02409
+2019,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,43.31711858
+2019,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1918.086693
+2019,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,644.3904121
+2019,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,104122.9345
+2019,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,270.277252
+2019,Amazônia,Pará,Dezembro,12,Antrópico,Área não vegetada,Outros,Praia e Duna,Praia e Duna,Praia e Duna,0.5363556702
+2019,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1667.482278
+2019,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,18297.30938
+2019,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,6.257032507
+2019,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,689.532079
+2019,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,25343.82488
+2019,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,2.055779388
+2019,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,20202.30689
+2019,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,90.93143077
+2019,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,945.6910683
+2019,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1428.109931
+2019,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3145.524866
+2019,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.1782419006
+2019,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,52.16146065
+2019,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,824.0606661
+2019,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.4469228027
+2019,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,155.7045492
+2019,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,263.8364854
+2019,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,150.3492603
+2019,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,37.50329958
+2019,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.250990448
+2019,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,781.3099354
+2019,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1059.242835
+2019,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,29397.07963
+2019,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,49.02442877
+2019,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,538.3356047
+2019,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,7385.62127
+2019,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,2.145310925
+2019,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,98.82220611
+2019,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,5018.35874
+2019,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.1787657349
+2019,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1082.309256
+2019,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,12.89620196
+2019,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.787059729
+2019,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2781.512922
+2019,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1081.261154
+2019,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,60578.52586
+2019,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,71.38201635
+2019,Amazônia,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Praia e Duna,Praia e Duna,Praia e Duna,0.8043575684
+2019,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,400.4697256
+2019,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,3573.842297
+2019,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1309.930877
+2019,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,10462.42281
+2019,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,9841.765733
+2019,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,4110.820006
+2019,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,0.8036105835
+2019,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2297.550466
+2019,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1044.522714
+2019,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,12600.31718
+2019,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,70.76728368
+2019,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,143.0282928
+2019,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,929.1840199
+2019,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,885.2790618
+2019,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,4654.207895
+2019,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,4460.147546
+2019,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,4311.349345
+2019,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,335.8240812
+2019,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,661.5418885
+2019,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2347.37745
+2019,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,1.335369947
+2019,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,15.13301866
+2019,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,392.8706896
+2019,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,136.3929393
+2019,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,117.4606327
+2019,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,225.6965465
+2019,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,309.5796586
+2019,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,411.0918299
+2019,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,896.7153418
+2019,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1520.165649
+2019,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,5.254720691
+2019,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,35.26988136
+2019,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,405.8225462
+2019,Amazônia,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,125.2659759
+2019,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,87.07743747
+2019,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1264.560425
+2019,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,1.507561835
+2019,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,8.309857294
+2019,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2975.625911
+2019,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1850.921234
+2019,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,170716.2933
+2019,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,161.0713261
+2019,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1938.895303
+2019,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,29062.60326
+2019,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,4.111786945
+2019,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1877.735741
+2019,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,48993.81788
+2019,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.698313312
+2019,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,35775.54712
+2019,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,85.55659651
+2019,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,4.197764606
+2019,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,4208.183011
+2019,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,8267.386524
+2019,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,186630.6636
+2019,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,354.232418
+2019,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1381.899089
+2019,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,28471.60964
+2019,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.5363262939
+2019,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,4785.570158
+2019,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,35653.62936
+2019,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.8937881226
+2019,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,62791.1823
+2019,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,858.7864863
+2019,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2382.022835
+2019,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1346.355179
+2019,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,359564.3045
+2019,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,107.6880336
+2019,Amazônia,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.08835612183
+2019,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1069.546579
+2019,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,123633.8194
+2019,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.446904425
+2019,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,13923.50958
+2019,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,24424.95859
+2019,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,2.323810932
+2019,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,92401.32638
+2019,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,33562.58321
+2019,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1.768338074
+2019,Cerrado,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,12.19888682
+2019,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,22.2805579
+2019,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,41.11199705
+2019,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,137.5048527
+2019,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,11972.21607
+2019,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,1.062835785
+2019,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,13.44680349
+2019,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,331.483226
+2019,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2809.178683
+2019,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,1066.613923
+2019,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2568.993865
+2019,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,18.13074711
+2019,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,4.596213159
+2019,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,7.069729529
+2019,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,15.2953846
+2019,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,0.5311859863
+2019,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,9.650746484
+2019,Cerrado,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.35397854
+2019,Cerrado,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,37.15847042
+2019,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,18.86411932
+2019,Cerrado,Pará,Janeiro,1,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,9.826152698
+2019,Cerrado,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.1770484985
+2019,Cerrado,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,3.451209894
+2019,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,4.690667487
+2019,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,55.91032578
+2019,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2354.165156
+2019,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,4.162649792
+2019,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,8.126634277
+2019,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,17.79597027
+2019,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,397.894557
+2019,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,724.5131722
+2019,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2486.285829
+2019,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.7082763306
+2019,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2.300858502
+2019,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,89.57982118
+2019,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,772.5664776
+2019,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,34.45303754
+2019,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,47.05022337
+2019,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,4.249878461
+2019,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,121.0202873
+2019,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,38.68430916
+2019,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2425.538773
+2019,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,10.89160751
+2019,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,90.4802531
+2019,Cerrado,Pará,Maio,5,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.3545935547
+2019,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1.23639176
+2019,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,18.90944636
+2019,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,4.59449762
+2019,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,351.7109086
+2019,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1.415881201
+2019,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,8.933771918
+2019,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,82.94853843
+2019,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,25.01580859
+2019,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,9.454013696
+2019,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,570.1550801
+2019,Cerrado,Pará,Novembro,11,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.08825253906
+2019,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,8.49346225
+2019,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,70.65001836
+2019,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,171.7743025
+2019,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,349.2971205
+2019,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1.505363055
+2019,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,71.39624891
+2019,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,32.74193999
+2019,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2920.299964
+2019,Cerrado,Pará,Outubro,10,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.4425705872
+2019,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,251.5333866
+2019,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1213.707821
+2019,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,436.0427268
+2019,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,899.7343107
+2019,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,567.5159931
+2019,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,323.0036064
+2019,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,299.3467248
+2019,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,14271.14914
+2019,Cerrado,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,18.74886758
+2019,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,960.3236839
+2019,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,10990.96038
+2019,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,18744.75679
+2019,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2744.455363
+2020,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,517.2613059
+2020,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,799.3412271
+2020,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2141.754807
+2020,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.2676119629
+2020,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,20.43463136
+2020,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,91.19885945
+2020,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,223.3505667
+2020,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,59.37212598
+2020,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,315.1715274
+2020,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,7.236174835
+2020,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3503.392492
+2020,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,7396.367668
+2020,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,437342.9933
+2020,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,23.16715801
+2020,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1247.129343
+2020,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,53449.55871
+2020,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.2681401123
+2020,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,9201.687862
+2020,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,32166.36435
+2020,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.1787454956
+2020,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,19200.41695
+2020,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,6395.659287
+2020,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,4.825085608
+2020,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1491.887509
+2020,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1281.522976
+2020,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,55618.60949
+2020,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,180.4384341
+2020,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,850.1103514
+2020,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,15501.3093
+2020,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,2.413419385
+2020,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,367.0267199
+2020,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,5386.168063
+2020,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.787733215
+2020,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,9552.929117
+2020,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2.756168189
+2020,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,515.9443428
+2020,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1635.840428
+2020,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,4518.160864
+2020,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.08913423462
+2020,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,20.81339666
+2020,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,774.3284709
+2020,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,121.8542664
+2020,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,210.6115804
+2020,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1801.370657
+2020,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,3.270938861
+2020,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,7.767181433
+2020,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1327.325008
+2020,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1307.833463
+2020,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,20315.89067
+2020,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,30.19683791
+2020,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,414.0736874
+2020,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,2182.417042
+2020,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.5362875244
+2020,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,131.614805
+2020,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,2745.041182
+2020,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.08938286133
+2020,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2151.973057
+2020,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,64.31571513
+2020,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,4.466744666
+2020,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2251.212082
+2020,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1597.865
+2020,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,58820.37955
+2020,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,50.17085509
+2020,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,836.1581165
+2020,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,5482.113394
+2020,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2010.043932
+2020,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,14919.26488
+2020,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,12803.71181
+2020,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,8342.886976
+2020,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.787435455
+2020,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1718.519952
+2020,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1577.795932
+2020,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,14350.20487
+2020,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,33.89612129
+2020,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,449.1396439
+2020,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1419.475815
+2020,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,885.1384546
+2020,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,13230.27126
+2020,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,4296.189317
+2020,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2226.189053
+2020,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,348.840998
+2020,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,973.9360678
+2020,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2674.339519
+2020,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,16.31000812
+2020,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,3.568997168
+2020,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,328.028821
+2020,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,212.9780932
+2020,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,324.273178
+2020,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,567.2964945
+2020,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,646.7490936
+2020,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,236.7847623
+2020,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,940.4444957
+2020,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2133.114451
+2020,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,15.18400705
+2020,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,142.8058531
+2020,Amazônia,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,34.05774602
+2020,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,55.04141986
+2020,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,285.1227604
+2020,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,1.698019702
+2020,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,5.181649396
+2020,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2578.579034
+2020,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1692.471421
+2020,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,141305.4393
+2020,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,152.3469611
+2020,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1959.935001
+2020,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,31537.07832
+2020,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,1.251419202
+2020,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1040.730551
+2020,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,22307.97295
+2020,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.519590094
+2020,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,18636.32135
+2020,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,161.6670348
+2020,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,52.43096329
+2020,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,4834.04434
+2020,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2733.760714
+2020,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,329554.3992
+2020,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,195.0419189
+2020,Amazônia,Pará,Outubro,10,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.08882848511
+2020,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,2132.929485
+2020,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,60982.867
+2020,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,2.949705591
+2020,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,6690.287138
+2020,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,60116.31218
+2020,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,2.681376019
+2020,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,76268.78813
+2020,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2291.151386
+2020,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,18.04477859
+2020,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,4040.548129
+2020,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3377.98688
+2020,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,634087.7757
+2020,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,1250.539759
+2020,Amazônia,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.2653757324
+2020,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1730.851575
+2020,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,177626.2011
+2020,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,1.162006445
+2020,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,15126.68393
+2020,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,49572.80601
+2020,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.787461877
+2020,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,63895.69254
+2020,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,15909.40149
+2020,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3.184499731
+2020,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,1.325884796
+2020,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,38.53964133
+2020,Cerrado,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2.033012714
+2020,Cerrado,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,0.4417871704
+2020,Cerrado,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,110.1492996
+2020,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,79.37643198
+2020,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,171.5156661
+2020,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,119.2208346
+2020,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,8051.049153
+2020,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,7.705436969
+2020,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,2.473296405
+2020,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,141.4456712
+2020,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2478.664027
+2020,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,1919.049
+2020,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2491.285582
+2020,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,0.8832713501
+2020,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,5.739997217
+2020,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,118.261847
+2020,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,3.451740308
+2020,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,13.42271384
+2020,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,10.8561311
+2020,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,48.95655337
+2020,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,0.1768824219
+2020,Cerrado,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,7.429058038
+2020,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,0.8826455078
+2020,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,7.600892206
+2020,Cerrado,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.1765290466
+2020,Cerrado,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,4.587672668
+2020,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2.479071954
+2020,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,102.7550175
+2020,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,34.58458084
+2020,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1778.237511
+2020,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,42.51273002
+2020,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,1.063400269
+2020,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,15.75360423
+2020,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,251.015985
+2020,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,377.3572297
+2020,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1527.326883
+2020,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,4.159340442
+2020,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,15.37957467
+2020,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,60.12348364
+2020,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,522.2649892
+2020,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,14.14591902
+2020,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,4.508724268
+2020,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,82.56601664
+2020,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,101.5960079
+2020,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1686.290047
+2020,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,4.07116427
+2020,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,7.599179126
+2020,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,153.0240199
+2020,Cerrado,Pará,Maio,5,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,10.95776192
+2020,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1.413202325
+2020,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,18.91573969
+2020,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,206.0933727
+2020,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.7940136719
+2020,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3.626066211
+2020,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1.771918384
+2020,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,10.70775786
+2020,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,559.390486
+2020,Cerrado,Pará,Novembro,11,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,4.416423584
+2020,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,58.71886241
+2020,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,116.3689596
+2020,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,25.10494744
+2020,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,135.2077694
+2020,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,20.00930295
+2020,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,4.958563818
+2020,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,162.7754551
+2020,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,8848.105843
+2020,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.08842963867
+2020,Cerrado,Pará,Outubro,10,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,1.589377191
+2020,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,971.5646652
+2020,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,3464.298363
+2020,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,5586.597935
+2020,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1802.324105
+2020,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,413.9596614
+2020,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,323.194908
+2020,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,812.5931413
+2020,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,35250.18685
+2020,Cerrado,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,21.46675909
+2020,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1236.36173
+2020,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,13488.91705
+2020,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,16833.39183
+2020,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,7459.963103
+2021,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,216.3168943
+2021,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,869.9067954
+2021,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3768.00097
+2021,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,18.12545963
+2021,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,4.552995422
+2021,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,341.2924823
+2021,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,249.338841
+2021,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,129.0673556
+2021,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,419.4066622
+2021,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,7.716650793
+2021,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,12.50051072
+2021,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1983.952697
+2021,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,8180.424113
+2021,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,296670.4717
+2021,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,81.26024705
+2021,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,587.5181568
+2021,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,32777.43833
+2021,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,9918.032067
+2021,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,10216.09189
+2021,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.5362363892
+2021,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,21760.84554
+2021,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,19739.28349
+2021,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.429913068
+2021,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,143.4246879
+2021,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,191.457571
+2021,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,6580.643133
+2021,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,41.72915698
+2021,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,484.5145334
+2021,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,3067.85609
+2021,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,16.53649048
+2021,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,26.98642014
+2021,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,2663.899895
+2021,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,2.324027698
+2021,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2662.533057
+2021,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,14.03125359
+2021,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,0.08934002686
+2021,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,267.8870289
+2021,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,374.268932
+2021,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,17985.97267
+2021,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,141.7398039
+2021,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,187.2261186
+2021,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1934.628876
+2021,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.7150880188
+2021,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,92.31372047
+2021,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,1824.721746
+2021,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2325.998047
+2021,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,3.103623999
+2021,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,0.3572189331
+2021,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,246.7410529
+2021,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,505.0255041
+2021,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,16217.65713
+2021,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,202.2463826
+2021,Amazônia,Pará,Janeiro,1,Antrópico,Área não vegetada,Outros,Praia e Duna,Praia e Duna,Praia e Duna,0.08939283447
+2021,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,428.5467642
+2021,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1987.853951
+2021,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,8.938311829
+2021,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,95.17717195
+2021,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,5299.425838
+2021,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.2681468872
+2021,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1762.847761
+2021,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,3.374101575
+2021,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.429948364
+2021,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1143.925423
+2021,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2993.489971
+2021,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,41997.46819
+2021,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,372.3737112
+2021,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,484.7321472
+2021,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,5000.322583
+2021,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1193.384161
+2021,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,9203.892954
+2021,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,8064.418891
+2021,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,3359.314093
+2021,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,569.7574381
+2021,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3270.056588
+2021,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,16867.04094
+2021,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,57.19552503
+2021,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,46.6499865
+2021,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,913.8532602
+2021,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,901.5770129
+2021,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,1643.295782
+2021,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2935.303152
+2021,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2389.065235
+2021,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,462.3145047
+2021,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1208.090744
+2021,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,8099.264885
+2021,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,53.37148579
+2021,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,144.9297358
+2021,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,533.2573965
+2021,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,276.3111405
+2021,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,3177.362665
+2021,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,984.6052687
+2021,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,1259.866501
+2021,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,279.2373257
+2021,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2216.005656
+2021,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,5272.282169
+2021,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,37.5443586
+2021,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,15.7074163
+2021,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,550.7358459
+2021,Amazônia,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,267.9802572
+2021,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,247.5147961
+2021,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1121.301905
+2021,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,1.876442206
+2021,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,21.96743959
+2021,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,893.6996818
+2021,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2686.08541
+2021,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,55369.09923
+2021,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,103.2282883
+2021,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,963.9308564
+2021,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,11275.52128
+2021,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,6.167723157
+2021,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,552.2922173
+2021,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,11260.80209
+2021,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,4.64806579
+2021,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,15640.05567
+2021,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,186.3527019
+2021,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,11.78840232
+2021,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1698.795266
+2021,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3758.603989
+2021,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,99350.35325
+2021,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,196.7196534
+2021,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,766.5273255
+2021,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,13835.87441
+2021,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,1.072544196
+2021,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1603.413882
+2021,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,28444.96392
+2021,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.8044775085
+2021,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,34148.50692
+2021,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,188.7203337
+2021,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,13.83952495
+2021,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1310.057123
+2021,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1983.368181
+2021,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,231950.2595
+2021,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,317.9401537
+2021,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,486.5434306
+2021,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,28346.73349
+2021,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,4.29058092
+2021,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,3030.852738
+2021,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,18540.30966
+2021,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,4.379547864
+2021,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,21162.9034
+2021,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,3447.373913
+2021,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,5.312443573
+2021,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,164.143468
+2021,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,276.6155169
+2021,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,5968.392109
+2021,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,2.74581897
+2021,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,129.7147113
+2021,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1783.688106
+2021,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,619.6722157
+2021,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2855.902023
+2021,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,18.66814205
+2021,Cerrado,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,2.477166803
+2021,Cerrado,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.3538813416
+2021,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,0.4423950012
+2021,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,94.61757249
+2021,Cerrado,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2.744285785
+2021,Cerrado,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,102.5707
+2021,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,19.17862399
+2021,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,46.86629726
+2021,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,63.95703032
+2021,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2038.368416
+2021,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,24.5332495
+2021,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.2655099426
+2021,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,39.11448544
+2021,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,260.0758044
+2021,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,401.8435851
+2021,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1234.086735
+2021,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,6.372856256
+2021,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,64.42055043
+2021,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,55.4594884
+2021,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,465.4134981
+2021,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,10.18534089
+2021,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.3535630493
+2021,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,19.30699513
+2021,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,86.75437355
+2021,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,209.963743
+2021,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,762.2774576
+2021,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3.010735919
+2021,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,14.91551542
+2021,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,74.16475179
+2021,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,88.44368892
+2021,Cerrado,Pará,Maio,5,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,14.75425585
+2021,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,12.12829074
+2021,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,39.51116127
+2021,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,0.9708488586
+2021,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,181.7057324
+2021,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3.094944489
+2021,Cerrado,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2.388228906
+2021,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1.237473706
+2021,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,0.5303452637
+2021,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,21.3253257
+2021,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,774.6202017
+2021,Cerrado,Pará,Outubro,10,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.08852540894
+2021,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,45.96169264
+2021,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,910.1476881
+2021,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,2414.555544
+2021,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,113.9299039
+2021,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3.984891632
+2021,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3.276454059
+2021,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,35.20769595
+2021,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3033.411949
+2021,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.2652907471
+2021,Cerrado,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.8829828796
+2021,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,132.9376979
+2021,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,725.8044239
+2021,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,165.4805761
+2021,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1369.319866
+2022,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,31.87212708
+2022,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,222.8922867
+2022,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2044.412968
+2022,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,10.22193294
+2022,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,0.4456498352
+2022,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,37.50945198
+2022,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,137.7805065
+2022,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,167.3294357
+2022,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,245.8457883
+2022,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,279.4355133
+2022,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1494.013072
+2022,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1426.516609
+2022,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,649549.4124
+2022,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,108.0095645
+2022,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,586.1100299
+2022,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,90691.30717
+2022,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.5363384094
+2022,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,15862.14155
+2022,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,32741.89231
+2022,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.787479474
+2022,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,37172.33747
+2022,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,19565.05314
+2022,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,13.93098315
+2022,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,759.5169609
+2022,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1151.888178
+2022,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,68349.98159
+2022,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,75.60023569
+2022,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,693.4508269
+2022,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,20559.77309
+2022,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,5.988920288
+2022,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,95.16378385
+2022,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,2563.423924
+2022,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.8938933105
+2022,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,3624.232735
+2022,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,35.11499374
+2022,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,0.9823824951
+2022,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,209.3961072
+2022,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1794.209809
+2022,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,6185.149908
+2022,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,19.61474944
+2022,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,10.80674999
+2022,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,295.3625604
+2022,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,33.98825241
+2022,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,302.8891117
+2022,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,107.1580593
+2022,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,0.4456831787
+2022,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.786996008
+2022,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,572.4687508
+2022,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,483.8235408
+2022,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,16848.51113
+2022,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,81.7072134
+2022,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,254.9161747
+2022,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1277.549343
+2022,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,1.787777148
+2022,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,96.4170315
+2022,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,2363.067556
+2022,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1768.708498
+2022,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,21.23854028
+2022,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,372.9147672
+2022,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,246.2999591
+2022,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,30764.58323
+2022,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,8.39049754
+2022,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,143.1429094
+2022,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1071.424592
+2022,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1515.033586
+2022,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,11764.67134
+2022,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,7744.481128
+2022,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2779.79069
+2022,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,610.4586217
+2022,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2568.276705
+2022,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,23304.11167
+2022,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,386.7550644
+2022,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,169.0601638
+2022,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,730.2836361
+2022,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,454.3981982
+2022,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,5998.0299
+2022,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1550.345909
+2022,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2029.735956
+2022,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,194.7008229
+2022,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1024.83123
+2022,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,10337.57721
+2022,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,79.76246804
+2022,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,28.73222004
+2022,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,397.6737901
+2022,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,671.7519509
+2022,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,1199.336867
+2022,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,469.3222933
+2022,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2184.48385
+2022,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,74.3415287
+2022,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,765.7860383
+2022,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2421.986691
+2022,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,55.55334649
+2022,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,12.66503574
+2022,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,107.8417287
+2022,Amazônia,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,7.518451075
+2022,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,16.11926181
+2022,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,54.65410992
+2022,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,81.52771804
+2022,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,902.5882131
+2022,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2292.057221
+2022,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,161050.0669
+2022,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,86.93663541
+2022,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1322.190981
+2022,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,43504.39385
+2022,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,2.234478564
+2022,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,496.1686707
+2022,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,20224.28412
+2022,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,5770.002478
+2022,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,229.3189026
+2022,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,133.2274253
+2022,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1628.230192
+2022,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,4051.44092
+2022,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,291360.0781
+2022,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,238.3519674
+2022,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1727.921293
+2022,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,50808.51728
+2022,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,8.938593683
+2022,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,7204.217601
+2022,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,45691.43303
+2022,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,9.295309778
+2022,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,56250.64624
+2022,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2775.075446
+2022,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,34.11747227
+2022,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2685.429669
+2022,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,5689.249341
+2022,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,723486.7915
+2022,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,116.7728902
+2022,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1581.395539
+2022,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,167263.3748
+2022,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,0.9832435059
+2022,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,13852.47336
+2022,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,59612.12709
+2022,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.966317316
+2022,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,18026.92966
+2022,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,14251.79055
+2022,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1.858568463
+2022,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,23.25040727
+2022,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3.978377753
+2022,Cerrado,Pará,Abril,4,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,1.503832892
+2022,Cerrado,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,0.1770356873
+2022,Cerrado,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.530153064
+2022,Cerrado,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,5.660612799
+2022,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,151.2587644
+2022,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,97.16157539
+2022,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,242.8891263
+2022,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,12483.35187
+2022,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,41.64723816
+2022,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,413.9598783
+2022,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2396.936239
+2022,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,330.8220174
+2022,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2879.58115
+2022,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,0.973735199
+2022,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,27.1729638
+2022,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,3.712121124
+2022,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,3.894540234
+2022,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,0.7938697937
+2022,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,32.92302261
+2022,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1.590370355
+2022,Cerrado,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.5301233276
+2022,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.08848652954
+2022,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,19.55167681
+2022,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,39.33920219
+2022,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1154.365139
+2022,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,3.896903223
+2022,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,8.14164906
+2022,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,31.21410844
+2022,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,336.2401744
+2022,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,467.7750706
+2022,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,986.347359
+2022,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3.186134216
+2022,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,47.0251649
+2022,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,317.3450327
+2022,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,14.25948068
+2022,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,11.77058514
+2022,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,5.835276007
+2022,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,68.23069656
+2022,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,9.452179199
+2022,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,522.1897458
+2022,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1.415897186
+2022,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,20.86861332
+2022,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,257.108089
+2022,Cerrado,Pará,Maio,5,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,3.89092182
+2022,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,6.54274165
+2022,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,35.0162038
+2022,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,38.54560885
+2022,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,870.6701868
+2022,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3.354783112
+2022,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,0.9728268188
+2022,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,125.8049196
+2022,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,10.43353641
+2022,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,100.5164482
+2022,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,107.5418766
+2022,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,48.30160054
+2022,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.3535597717
+2022,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,9.819207031
+2022,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,107.5336844
+2022,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1617.042948
+2022,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,273.4506899
+2022,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1396.678727
+2022,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,3319.963989
+2022,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,231.4394413
+2022,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,120.2532636
+2022,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,207.9657445
+2022,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,583.8228337
+2022,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,8402.643221
+2022,Cerrado,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,0.7970889648
+2022,Cerrado,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,15.29605593
+2022,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,3133.833463
+2022,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,10573.98185
+2022,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,21245.01528
+2022,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1168.327446
+2023,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3.482967218
+2023,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2.557684143
+2023,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1567.866738
+2023,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,13.75815718
+2023,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1122.265752
+2023,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,12.77647065
+2023,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,136.710623
+2023,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,2173.786151
+2023,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,0.7148766174
+2023,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,18.12708719
+2023,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1546.162745
+2023,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2808.230231
+2023,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,314578.4783
+2023,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,153.9739166
+2023,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,1840.40289
+2023,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,63528.55064
+2023,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,2.771126264
+2023,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,7730.332926
+2023,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,42387.10687
+2023,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,0.8937634583
+2023,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,31696.77741
+2023,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,15230.98209
+2023,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,21.17045424
+2023,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,2238.846564
+2023,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1712.527254
+2023,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,207244.9692
+2023,Amazônia,Pará,Dezembro,12,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,434.5197514
+2023,Amazônia,Pará,Dezembro,12,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.178676001
+2023,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,32390.84751
+2023,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,292777.8442
+2023,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,44.78351634
+2023,Amazônia,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,2182.10302
+2023,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,77668.16853
+2023,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,7.687311267
+2023,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,40150.87169
+2023,Amazônia,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,380.037082
+2023,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,3.394548828
+2023,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,51.37050545
+2023,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,125.0034982
+2023,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,9808.343193
+2023,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,64.0300174
+2023,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,44.58121143
+2023,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,4521.370951
+2023,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,130.0163471
+2023,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,178.0436869
+2023,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,754.8595937
+2023,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,62.15686372
+2023,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,335.6910123
+2023,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,349.8599599
+2023,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,31487.47553
+2023,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,69.80250671
+2023,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,426.1650565
+2023,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,10761.19012
+2023,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,2.323892187
+2023,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,346.1669624
+2023,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,3223.07256
+2023,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,1.96652077
+2023,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,3715.155315
+2023,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,15.53871467
+2023,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,327.3997015
+2023,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1106.089928
+2023,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,30415.82648
+2023,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,0.4464513916
+2023,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,44.66358173
+2023,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,4393.811368
+2023,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,391.0309625
+2023,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,4215.651128
+2023,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,7897.431434
+2023,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2855.232674
+2023,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1.965715448
+2023,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,108.0139185
+2023,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,123.6535119
+2023,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,10779.96633
+2023,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,13.58133534
+2023,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1263.863911
+2023,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,341.9651436
+2023,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,865.8111291
+2023,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,5122.116443
+2023,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,4457.519342
+2023,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,209.4204639
+2023,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,379.0074063
+2023,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3829.054312
+2023,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,23.94124255
+2023,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,17.23571337
+2023,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,340.935515
+2023,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,179.2755853
+2023,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,156.994156
+2023,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,3919.453458
+2023,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,50.66624601
+2023,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,31.09211522
+2023,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,17.63846216
+2023,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1484.187691
+2023,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,8.754948743
+2023,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,836.4874757
+2023,Amazônia,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,6.146182709
+2023,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,438.7869527
+2023,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1101.045144
+2023,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,10.63493413
+2023,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,1093.751069
+2023,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1672.56234
+2023,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2553.262285
+2023,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,422698.7471
+2023,Amazônia,Pará,Novembro,11,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,989.1183397
+2023,Amazônia,Pará,Novembro,11,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,0.08939678345
+2023,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,26890.51235
+2023,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,330957.9036
+2023,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,21.09543427
+2023,Amazônia,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,5874.987595
+2023,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,75636.02039
+2023,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,3.75425733
+2023,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,48020.44633
+2023,Amazônia,Pará,Novembro,11,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,3577.483465
+2023,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,403.6338803
+2023,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1866.86994
+2023,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3780.212956
+2023,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,446349.1615
+2023,Amazônia,Pará,Outubro,10,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,398.5897422
+2023,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,10423.1337
+2023,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,260239.3451
+2023,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,1.340808606
+2023,Amazônia,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,16571.4624
+2023,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,123455.15
+2023,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,2.323731812
+2023,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,163204.8831
+2023,Amazônia,Pará,Outubro,10,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,6478.484887
+2023,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,76.54869235
+2023,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,4420.170269
+2023,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,3814.862938
+2023,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,427098.5251
+2023,Amazônia,Pará,Setembro,9,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,310.5025838
+2023,Amazônia,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Praia e Duna,Praia e Duna,Praia e Duna,0.08939273682
+2023,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,2467.751094
+2023,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,79604.84505
+2023,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,5.363217365
+2023,Amazônia,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,8947.361352
+2023,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,75349.64102
+2023,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,28.15595871
+2023,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,78404.04639
+2023,Amazônia,Pará,Setembro,9,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,6956.39526
+2023,Cerrado,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1.414255664
+2023,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1.949260034
+2023,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,4.424702783
+2023,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,22.8414178
+2023,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1005.159327
+2023,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,2.214141748
+2023,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,12.92351354
+2023,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,36.10851451
+2023,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,192.1879396
+2023,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,20.15616527
+2023,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,337.8655462
+2023,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1.940773157
+2023,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,2.561630328
+2023,Cerrado,Pará,Dezembro,12,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,102.8387483
+2023,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,8.737256683
+2023,Cerrado,Pará,Dezembro,12,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,448.6730638
+2023,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,935.9769441
+2023,Cerrado,Pará,Dezembro,12,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,8.58105108
+2023,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,15.44957953
+2023,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.3542166809
+2023,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,3.541444092
+2023,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,20.34225328
+2023,Cerrado,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.4420333801
+2023,Cerrado,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,3.713288501
+2023,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,6.807291528
+2023,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,18.38137673
+2023,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,16.72486909
+2023,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,677.9363678
+2023,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,47.56105268
+2023,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,43.90697382
+2023,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,15.30229686
+2023,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,138.3974734
+2023,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,154.8004504
+2023,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,369.8266581
+2023,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.707309729
+2023,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,120.1212655
+2023,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,41.61857646
+2023,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,820.9413536
+2023,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,14.79089072
+2023,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,9.019629761
+2023,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,202.7135527
+2023,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,132.7696153
+2023,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,234.5059643
+2023,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1.062540717
+2023,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,6.817652338
+2023,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,13.07668143
+2023,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,269.8636472
+2023,Cerrado,Pará,Maio,5,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,7.510559521
+2023,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,1.859077405
+2023,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,58.13824066
+2023,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,0.1770357422
+2023,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,47.14139368
+2023,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,3.181572925
+2023,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,2.746062012
+2023,Cerrado,Pará,Novembro,11,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,127.4742753
+2023,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,45.35188481
+2023,Cerrado,Pará,Novembro,11,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,91.87549246
+2023,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,168.4096255
+2023,Cerrado,Pará,Novembro,11,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,43.50440781
+2023,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,14.32707881
+2023,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,23.17215168
+2023,Cerrado,Pará,Outubro,10,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1026.817061
+2023,Cerrado,Pará,Outubro,10,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,15.45503089
+2023,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,97.57590959
+2023,Cerrado,Pará,Outubro,10,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,240.2078311
+2023,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,234.0301411
+2023,Cerrado,Pará,Outubro,10,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,223.8245246
+2023,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1.505260364
+2023,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,26.00595611
+2023,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,116.0904343
+2023,Cerrado,Pará,Setembro,9,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,1973.217969
+2023,Cerrado,Pará,Setembro,9,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,2.033248236
+2023,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,73.39651533
+2023,Cerrado,Pará,Setembro,9,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,473.4085893
+2023,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,165.1765079
+2023,Cerrado,Pará,Setembro,9,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,666.6244996
+2024,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3.216849243
+2024,Amazônia,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,135.9566684
+2024,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,4.288789954
+2024,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,34.48556512
+2024,Amazônia,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,8.666409259
+2024,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,48.78274873
+2024,Amazônia,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,234.3577886
+2024,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,28.22078717
+2024,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,843.1988596
+2024,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2712.239101
+2024,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,519817.4655
+2024,Amazônia,Pará,Agosto,8,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,223.2109664
+2024,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,593.0878957
+2024,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,252016.7873
+2024,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,29.13898489
+2024,Amazônia,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,17487.10081
+2024,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,33159.0685
+2024,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,6.703781
+2024,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,56161.53668
+2024,Amazônia,Pará,Agosto,8,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,27265.47613
+2024,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,26.25715932
+2024,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1474.818028
+2024,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1893.002117
+2024,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,66307.56482
+2024,Amazônia,Pará,Fevereiro,2,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,132.8314603
+2024,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,2798.267206
+2024,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,75007.77497
+2024,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,3.396671112
+2024,Amazônia,Pará,Fevereiro,2,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,482.3109279
+2024,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,6651.549289
+2024,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,6202.58758
+2024,Amazônia,Pará,Fevereiro,2,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,76.4963549
+2024,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,107.8871298
+2024,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,1510.732481
+2024,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2030.382575
+2024,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,150655.918
+2024,Amazônia,Pará,Janeiro,1,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,331.6738039
+2024,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,11132.49279
+2024,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,116553.1267
+2024,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,9.475022614
+2024,Amazônia,Pará,Janeiro,1,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,361.5382727
+2024,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,24107.74384
+2024,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Apicum,Apicum,Apicum,3.933188556
+2024,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,7383.124682
+2024,Amazônia,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,340.4476466
+2024,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,30.36198803
+2024,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,736.4974335
+2024,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,762.6572047
+2024,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,69786.20533
+2024,Amazônia,Pará,Julho,7,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,144.593803
+2024,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,138.7104717
+2024,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,9025.673192
+2024,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Florestal,Mangue,Mangue,Mangue,1.340877197
+2024,Amazônia,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,3841.064442
+2024,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,4997.005839
+2024,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,8296.387637
+2024,Amazônia,Pará,Julho,7,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,11599.81356
+2024,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Perene,Dendê,5.624147687
+2024,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,174.2927719
+2024,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,2014.123204
+2024,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,15446.59996
+2024,Amazônia,Pará,Junho,6,Antrópico,Agropecuária,Silvicultura,Silvicultura,Silvicultura,Silvicultura,107.4286726
+2024,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,263.2026133
+2024,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,11673.30674
+2024,Amazônia,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,447.1775903
+2024,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,992.7440568
+2024,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1286.315576
+2024,Amazônia,Pará,Junho,6,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,768.7220943
+2024,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,45.9118046
+2024,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,1.429367529
+2024,Amazônia,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2059.223774
+2024,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,4.556807251
+2024,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,211.8471506
+2024,Amazônia,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,74.92238177
+2024,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,128.4353691
+2024,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,177.1129991
+2024,Amazônia,Pará,Maio,5,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,2887.396563
+2024,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,134.9920596
+2024,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,522.6570783
+2024,Amazônia,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,9091.506266
+2024,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Floresta Alagável,Floresta Alagável,Floresta Alagável,86.83829764
+2024,Amazônia,Pará,Março,3,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,6563.601969
+2024,Amazônia,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,41.00553023
+2024,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,248.1936195
+2024,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,1172.041813
+2024,Amazônia,Pará,Março,3,Natural,Formação Natural não Florestal,Outros,Afloramento Rochoso,Afloramento Rochoso,Afloramento Rochoso,13.13751296
+2024,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,9.80443623
+2024,Cerrado,Pará,Abril,4,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,6.271741211
+2024,Cerrado,Pará,Abril,4,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,8.218469
+2024,Cerrado,Pará,Abril,4,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,0.2651112305
+2024,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,12.11234833
+2024,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,101.8744448
+2024,Cerrado,Pará,Agosto,8,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,4381.559568
+2024,Cerrado,Pará,Agosto,8,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,14.23944514
+2024,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,759.242494
+2024,Cerrado,Pará,Agosto,8,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,1622.996396
+2024,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,1444.272237
+2024,Cerrado,Pará,Agosto,8,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,753.9478644
+2024,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3.181250671
+2024,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,8.306590002
+2024,Cerrado,Pará,Fevereiro,2,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,4.772082031
+2024,Cerrado,Pará,Janeiro,1,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,1.060783069
+2024,Cerrado,Pará,Janeiro,1,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,0.970180072
+2024,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,36.16650493
+2024,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,29.74301176
+2024,Cerrado,Pará,Julho,7,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,2865.994879
+2024,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,0.1771378967
+2024,Cerrado,Pará,Julho,7,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,10.79985676
+2024,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,105.3834113
+2024,Cerrado,Pará,Julho,7,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,611.2597148
+2024,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,643.6828069
+2024,Cerrado,Pará,Julho,7,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,767.6347529
+2024,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,3.274006702
+2024,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,0.1769723999
+2024,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,11.14292328
+2024,Cerrado,Pará,Junho,6,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,771.981678
+2024,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Mineração,Mineração,Mineração,25.06469706
+2024,Cerrado,Pará,Junho,6,Antrópico,Área não vegetada,Outros,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,Outras Áreas não Vegetadas,4.597472888
+2024,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,10.25368218
+2024,Cerrado,Pará,Junho,6,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,96.54023687
+2024,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,301.9395772
+2024,Cerrado,Pará,Junho,6,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,443.3210538
+2024,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Outras Lavouras Temporárias,0.3539464661
+2024,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Agricultura,Agricultura,Lavoura Temporária,Soja,0.4424746826
+2024,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,26.86893218
+2024,Cerrado,Pará,Maio,5,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,106.5158774
+2024,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Florestal,Formação Florestal,Formação Florestal,Formação Florestal,18.75959266
+2024,Cerrado,Pará,Maio,5,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,43.14020901
+2024,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,Campo Alagado e Área Pantanosa,129.1851702
+2024,Cerrado,Pará,Maio,5,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,40.95509808
+2024,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,Mosaico de Usos,1.504802148
+2024,Cerrado,Pará,Março,3,Antrópico,Agropecuária,Pastagem,Pastagem,Pastagem,Pastagem,44.33937855
+2024,Cerrado,Pará,Março,3,Natural,Floresta,Formação Savânica,Formação Savânica,Formação Savânica,Formação Savânica,0.1767420166
+2024,Cerrado,Pará,Março,3,Natural,Formação Natural não Florestal,Formação Campestre,Formação Campestre,Formação Campestre,Formação Campestre,14.60535552

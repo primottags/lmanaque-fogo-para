@@ -1,0 +1,145 @@
+regiao_integracao,mes,mes_nome,media_ha_2019_2025,pct_do_ano,faixa_risco
+Araguaia,1,jan,2175.9,0.2,baixo
+Araguaia,2,fev,2202.0,0.2,baixo
+Araguaia,3,mar,1095.2,0.1,baixo
+Araguaia,4,abr,1651.8,0.2,baixo
+Araguaia,5,mai,4392.1,0.4,baixo
+Araguaia,6,jun,12165.0,1.2,baixo
+Araguaia,7,jul,26354.8,2.6,baixo
+Araguaia,8,ago,226274.1,22.0,muito alto
+Araguaia,9,set,535815.5,52.1,muito alto
+Araguaia,10,out,184394.7,17.9,alto
+Araguaia,11,nov,28412.3,2.8,baixo
+Araguaia,12,dez,3763.8,0.4,baixo
+Baixo Amazonas,1,jan,31733.9,8.2,atenção
+Baixo Amazonas,2,fev,15604.4,4.0,atenção
+Baixo Amazonas,3,mar,2875.4,0.7,baixo
+Baixo Amazonas,4,abr,1296.9,0.3,baixo
+Baixo Amazonas,5,mai,1210.6,0.3,baixo
+Baixo Amazonas,6,jun,1594.2,0.4,baixo
+Baixo Amazonas,7,jul,4767.5,1.2,baixo
+Baixo Amazonas,8,ago,9106.6,2.3,baixo
+Baixo Amazonas,9,set,42618.3,11.0,alto
+Baixo Amazonas,10,out,113309.4,29.1,muito alto
+Baixo Amazonas,11,nov,93408.4,24.0,muito alto
+Baixo Amazonas,12,dez,71548.5,18.4,alto
+Carajás,1,jan,765.9,0.8,baixo
+Carajás,2,fev,713.3,0.8,baixo
+Carajás,3,mar,87.3,0.1,baixo
+Carajás,4,abr,300.5,0.3,baixo
+Carajás,5,mai,2299.1,2.4,baixo
+Carajás,6,jun,5222.0,5.5,atenção
+Carajás,7,jul,5676.4,6.0,atenção
+Carajás,8,ago,15384.8,16.2,alto
+Carajás,9,set,39460.9,41.6,muito alto
+Carajás,10,out,14942.9,15.7,alto
+Carajás,11,nov,8463.6,8.9,atenção
+Carajás,12,dez,1587.0,1.7,baixo
+Guajará,1,jan,2.8,0.9,baixo
+Guajará,2,fev,50.0,15.9,alto
+Guajará,3,mar,0.0,0.0,baixo
+Guajará,4,abr,0.0,0.0,baixo
+Guajará,5,mai,0.1,0.0,baixo
+Guajará,6,jun,0.4,0.1,baixo
+Guajará,7,jul,4.0,1.3,baixo
+Guajará,8,ago,22.2,7.1,atenção
+Guajará,9,set,13.7,4.4,atenção
+Guajará,10,out,33.7,10.7,alto
+Guajará,11,nov,102.1,32.5,muito alto
+Guajará,12,dez,85.1,27.1,muito alto
+Guamá,1,jan,890.1,5.2,atenção
+Guamá,2,fev,554.8,3.3,baixo
+Guamá,3,mar,7.6,0.0,baixo
+Guamá,4,abr,4.8,0.0,baixo
+Guamá,5,mai,23.1,0.1,baixo
+Guamá,6,jun,110.6,0.7,baixo
+Guamá,7,jul,229.9,1.4,baixo
+Guamá,8,ago,536.6,3.2,baixo
+Guamá,9,set,1530.6,9.0,atenção
+Guamá,10,out,3618.7,21.3,muito alto
+Guamá,11,nov,4443.1,26.1,muito alto
+Guamá,12,dez,5047.4,29.7,muito alto
+Lago de Tucuruí,1,jan,2970.4,4.5,atenção
+Lago de Tucuruí,2,fev,1515.4,2.3,baixo
+Lago de Tucuruí,3,mar,50.8,0.1,baixo
+Lago de Tucuruí,4,abr,86.5,0.1,baixo
+Lago de Tucuruí,5,mai,105.7,0.2,baixo
+Lago de Tucuruí,6,jun,979.3,1.5,baixo
+Lago de Tucuruí,7,jul,1817.2,2.8,baixo
+Lago de Tucuruí,8,ago,5515.3,8.4,atenção
+Lago de Tucuruí,9,set,11172.1,17.0,alto
+Lago de Tucuruí,10,out,15037.4,22.9,muito alto
+Lago de Tucuruí,11,nov,20062.5,30.5,muito alto
+Lago de Tucuruí,12,dez,6434.4,9.8,atenção
+Marajó,1,jan,9363.3,3.9,baixo
+Marajó,2,fev,854.2,0.4,baixo
+Marajó,3,mar,95.0,0.0,baixo
+Marajó,4,abr,72.8,0.0,baixo
+Marajó,5,mai,135.9,0.1,baixo
+Marajó,6,jun,1678.7,0.7,baixo
+Marajó,7,jul,4842.3,2.0,baixo
+Marajó,8,ago,21952.7,9.1,atenção
+Marajó,9,set,45941.8,19.1,alto
+Marajó,10,out,67980.9,28.2,muito alto
+Marajó,11,nov,60257.2,25.0,muito alto
+Marajó,12,dez,27928.6,11.6,alto
+Rio Caeté,1,jan,3435.9,8.1,atenção
+Rio Caeté,2,fev,857.7,2.0,baixo
+Rio Caeté,3,mar,12.7,0.0,baixo
+Rio Caeté,4,abr,20.0,0.0,baixo
+Rio Caeté,5,mai,12.9,0.0,baixo
+Rio Caeté,6,jun,51.2,0.1,baixo
+Rio Caeté,7,jul,97.4,0.2,baixo
+Rio Caeté,8,ago,454.0,1.1,baixo
+Rio Caeté,9,set,1919.1,4.5,atenção
+Rio Caeté,10,out,7098.0,16.7,alto
+Rio Caeté,11,nov,15242.8,35.8,muito alto
+Rio Caeté,12,dez,13386.2,31.4,muito alto
+Rio Capim,1,jan,8614.6,5.9,atenção
+Rio Capim,2,fev,3321.1,2.3,baixo
+Rio Capim,3,mar,779.8,0.5,baixo
+Rio Capim,4,abr,804.1,0.5,baixo
+Rio Capim,5,mai,577.4,0.4,baixo
+Rio Capim,6,jun,2433.5,1.7,baixo
+Rio Capim,7,jul,2934.9,2.0,baixo
+Rio Capim,8,ago,5130.3,3.5,baixo
+Rio Capim,9,set,16751.8,11.4,alto
+Rio Capim,10,out,31105.7,21.2,muito alto
+Rio Capim,11,nov,44140.2,30.1,muito alto
+Rio Capim,12,dez,29980.6,20.5,muito alto
+Tapajós,1,jan,1258.1,0.3,baixo
+Tapajós,2,fev,1039.1,0.3,baixo
+Tapajós,3,mar,265.2,0.1,baixo
+Tapajós,4,abr,115.1,0.0,baixo
+Tapajós,5,mai,644.5,0.2,baixo
+Tapajós,6,jun,2269.2,0.5,baixo
+Tapajós,7,jul,15744.7,3.8,baixo
+Tapajós,8,ago,153378.4,37.2,muito alto
+Tapajós,9,set,133581.7,32.4,muito alto
+Tapajós,10,out,77774.0,18.8,alto
+Tapajós,11,nov,21587.0,5.2,atenção
+Tapajós,12,dez,5091.7,1.2,baixo
+Tocantins,1,jan,7849.5,7.0,atenção
+Tocantins,2,fev,1630.7,1.5,baixo
+Tocantins,3,mar,503.4,0.4,baixo
+Tocantins,4,abr,338.5,0.3,baixo
+Tocantins,5,mai,767.8,0.7,baixo
+Tocantins,6,jun,4314.0,3.8,baixo
+Tocantins,7,jul,5570.4,5.0,atenção
+Tocantins,8,ago,7094.6,6.3,atenção
+Tocantins,9,set,15993.7,14.2,alto
+Tocantins,10,out,22478.5,20.0,muito alto
+Tocantins,11,nov,29226.6,26.0,muito alto
+Tocantins,12,dez,16579.7,14.8,alto
+Xingu,1,jan,21651.6,4.0,atenção
+Xingu,2,fev,6479.2,1.2,baixo
+Xingu,3,mar,1228.4,0.2,baixo
+Xingu,4,abr,275.6,0.1,baixo
+Xingu,5,mai,515.7,0.1,baixo
+Xingu,6,jun,1300.7,0.2,baixo
+Xingu,7,jul,9444.4,1.8,baixo
+Xingu,8,ago,136205.6,25.4,muito alto
+Xingu,9,set,150874.0,28.1,muito alto
+Xingu,10,out,93440.3,17.4,alto
+Xingu,11,nov,76298.3,14.2,alto
+Xingu,12,dez,38473.4,7.2,atenção

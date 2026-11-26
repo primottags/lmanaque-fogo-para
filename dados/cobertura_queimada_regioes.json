@@ -1,0 +1,418 @@
+{
+ "Araguaia": {
+  "1985_2025": {
+   "pasto": 54.5,
+   "floresta": 25.3,
+   "campo natural": 10.8,
+   "cerrado (savana)": 4.1,
+   "mosaico de roça e pasto": 2.9,
+   "campo alagado": 2.0,
+   "lavoura": 0.3,
+   "outros": 0.1
+  },
+  "2016_2025": {
+   "pasto": 47.6,
+   "floresta": 31.5,
+   "campo natural": 10.4,
+   "cerrado (savana)": 3.8,
+   "mosaico de roça e pasto": 3.3,
+   "campo alagado": 2.3,
+   "lavoura": 1.0,
+   "outros": 0.0
+  },
+  "1985_1994": {
+   "pasto": 52.5,
+   "floresta": 22.6,
+   "campo natural": 13.6,
+   "cerrado (savana)": 5.0,
+   "mosaico de roça e pasto": 3.7,
+   "campo alagado": 2.2,
+   "outros": 0.3,
+   "lavoura": 0.0
+  }
+ },
+ "Baixo Amazonas": {
+  "1985_2025": {
+   "campo natural": 42.6,
+   "floresta": 21.7,
+   "pasto": 18.1,
+   "campo alagado": 9.4,
+   "mosaico de roça e pasto": 4.3,
+   "cerrado (savana)": 3.2,
+   "lavoura": 0.5,
+   "outros": 0.1
+  },
+  "2016_2025": {
+   "campo natural": 42.2,
+   "floresta": 24.3,
+   "pasto": 17.3,
+   "campo alagado": 8.4,
+   "mosaico de roça e pasto": 4.5,
+   "cerrado (savana)": 2.7,
+   "lavoura": 0.6,
+   "outros": 0.0
+  },
+  "1985_1994": {
+   "campo natural": 37.0,
+   "floresta": 32.0,
+   "campo alagado": 11.4,
+   "pasto": 9.7,
+   "mosaico de roça e pasto": 5.5,
+   "cerrado (savana)": 3.9,
+   "lavoura": 0.2,
+   "outros": 0.2
+  }
+ },
+ "Carajás": {
+  "1985_2025": {
+   "pasto": 67.8,
+   "floresta": 25.4,
+   "mosaico de roça e pasto": 2.9,
+   "campo natural": 2.5,
+   "campo alagado": 0.6,
+   "outros": 0.4,
+   "lavoura": 0.2,
+   "cerrado (savana)": 0.1
+  },
+  "2016_2025": {
+   "pasto": 63.1,
+   "floresta": 25.6,
+   "campo natural": 5.2,
+   "mosaico de roça e pasto": 3.9,
+   "campo alagado": 0.9,
+   "lavoura": 0.9,
+   "outros": 0.2,
+   "cerrado (savana)": 0.1
+  },
+  "1985_1994": {
+   "pasto": 54.0,
+   "floresta": 39.1,
+   "campo natural": 3.1,
+   "mosaico de roça e pasto": 2.6,
+   "campo alagado": 0.6,
+   "outros": 0.5,
+   "cerrado (savana)": 0.1,
+   "lavoura": 0.0
+  }
+ },
+ "Guajará": {
+  "1985_2025": {
+   "floresta": 46.9,
+   "pasto": 30.8,
+   "mosaico de roça e pasto": 15.3,
+   "lavoura": 4.4,
+   "outros": 1.2,
+   "cerrado (savana)": 0.5,
+   "campo alagado": 0.4,
+   "campo natural": 0.4
+  },
+  "2016_2025": {
+   "floresta": 49.6,
+   "pasto": 37.0,
+   "mosaico de roça e pasto": 10.7,
+   "outros": 1.0,
+   "cerrado (savana)": 0.6,
+   "lavoura": 0.5,
+   "campo natural": 0.3,
+   "campo alagado": 0.3
+  },
+  "1985_1994": {
+   "floresta": 48.0,
+   "mosaico de roça e pasto": 20.9,
+   "pasto": 15.1,
+   "lavoura": 13.2,
+   "outros": 1.9,
+   "campo natural": 0.5,
+   "campo alagado": 0.3,
+   "cerrado (savana)": 0.0
+  }
+ },
+ "Guamá": {
+  "1985_2025": {
+   "pasto": 54.7,
+   "floresta": 31.5,
+   "mosaico de roça e pasto": 6.8,
+   "campo alagado": 4.1,
+   "campo natural": 1.8,
+   "lavoura": 0.5,
+   "outros": 0.4,
+   "cerrado (savana)": 0.2
+  },
+  "2016_2025": {
+   "pasto": 59.2,
+   "floresta": 21.3,
+   "mosaico de roça e pasto": 8.8,
+   "campo alagado": 5.3,
+   "campo natural": 2.8,
+   "lavoura": 1.9,
+   "outros": 0.4,
+   "cerrado (savana)": 0.2
+  },
+  "1985_1994": {
+   "floresta": 57.3,
+   "pasto": 26.7,
+   "mosaico de roça e pasto": 9.5,
+   "campo alagado": 3.7,
+   "campo natural": 1.8,
+   "outros": 0.6,
+   "cerrado (savana)": 0.2,
+   "lavoura": 0.1
+  }
+ },
+ "Lago de Tucuruí": {
+  "1985_2025": {
+   "pasto": 70.1,
+   "floresta": 23.5,
+   "mosaico de roça e pasto": 3.5,
+   "campo alagado": 1.2,
+   "campo natural": 0.6,
+   "cerrado (savana)": 0.5,
+   "outros": 0.3,
+   "lavoura": 0.3
+  },
+  "2016_2025": {
+   "pasto": 76.7,
+   "floresta": 15.0,
+   "mosaico de roça e pasto": 5.2,
+   "lavoura": 1.2,
+   "campo alagado": 1.1,
+   "campo natural": 0.4,
+   "cerrado (savana)": 0.3,
+   "outros": 0.2
+  },
+  "1985_1994": {
+   "pasto": 55.8,
+   "floresta": 34.2,
+   "mosaico de roça e pasto": 5.5,
+   "campo alagado": 1.7,
+   "campo natural": 1.1,
+   "cerrado (savana)": 1.0,
+   "outros": 0.5,
+   "lavoura": 0.0
+  }
+ },
+ "Marajó": {
+  "1985_2025": {
+   "campo alagado": 85.1,
+   "floresta": 6.2,
+   "pasto": 4.9,
+   "campo natural": 2.0,
+   "mosaico de roça e pasto": 1.6,
+   "cerrado (savana)": 0.1,
+   "lavoura": 0.1,
+   "outros": 0.0
+  },
+  "2016_2025": {
+   "campo alagado": 73.9,
+   "pasto": 10.6,
+   "floresta": 10.2,
+   "mosaico de roça e pasto": 3.4,
+   "campo natural": 1.5,
+   "cerrado (savana)": 0.2,
+   "lavoura": 0.2,
+   "outros": 0.0
+  },
+  "1985_1994": {
+   "campo alagado": 93.2,
+   "floresta": 4.0,
+   "campo natural": 2.0,
+   "mosaico de roça e pasto": 0.4,
+   "pasto": 0.2,
+   "outros": 0.1,
+   "cerrado (savana)": 0.0,
+   "lavoura": 0.0
+  }
+ },
+ "Rio Caeté": {
+  "1985_2025": {
+   "pasto": 59.5,
+   "floresta": 31.1,
+   "campo alagado": 4.9,
+   "mosaico de roça e pasto": 3.1,
+   "campo natural": 0.7,
+   "outros": 0.5,
+   "lavoura": 0.2,
+   "cerrado (savana)": 0.0
+  },
+  "2016_2025": {
+   "pasto": 67.1,
+   "floresta": 24.8,
+   "campo alagado": 3.6,
+   "mosaico de roça e pasto": 3.2,
+   "campo natural": 0.6,
+   "lavoura": 0.4,
+   "outros": 0.3,
+   "cerrado (savana)": 0.0
+  },
+  "1985_1994": {
+   "floresta": 61.4,
+   "pasto": 19.9,
+   "campo alagado": 9.1,
+   "mosaico de roça e pasto": 7.0,
+   "outros": 1.4,
+   "campo natural": 1.1,
+   "cerrado (savana)": 0.1,
+   "lavoura": 0.0
+  }
+ },
+ "Rio Capim": {
+  "1985_2025": {
+   "pasto": 56.0,
+   "floresta": 35.6,
+   "mosaico de roça e pasto": 6.2,
+   "lavoura": 1.5,
+   "campo natural": 0.3,
+   "campo alagado": 0.2,
+   "outros": 0.1,
+   "cerrado (savana)": 0.1
+  },
+  "2016_2025": {
+   "pasto": 45.7,
+   "floresta": 43.5,
+   "mosaico de roça e pasto": 6.9,
+   "lavoura": 3.5,
+   "campo natural": 0.2,
+   "campo alagado": 0.2,
+   "outros": 0.1,
+   "cerrado (savana)": 0.0
+  },
+  "1985_1994": {
+   "pasto": 49.2,
+   "floresta": 38.8,
+   "mosaico de roça e pasto": 10.4,
+   "campo natural": 0.6,
+   "lavoura": 0.3,
+   "campo alagado": 0.3,
+   "outros": 0.2,
+   "cerrado (savana)": 0.2
+  }
+ },
+ "Tapajós": {
+  "1985_2025": {
+   "pasto": 60.5,
+   "floresta": 22.9,
+   "cerrado (savana)": 6.9,
+   "mosaico de roça e pasto": 6.5,
+   "campo natural": 2.0,
+   "campo alagado": 0.8,
+   "outros": 0.3,
+   "lavoura": 0.1
+  },
+  "2016_2025": {
+   "pasto": 58.2,
+   "floresta": 24.3,
+   "cerrado (savana)": 8.0,
+   "mosaico de roça e pasto": 7.3,
+   "campo natural": 1.5,
+   "campo alagado": 0.5,
+   "lavoura": 0.1,
+   "outros": 0.1
+  },
+  "1985_1994": {
+   "floresta": 38.4,
+   "pasto": 30.4,
+   "mosaico de roça e pasto": 17.1,
+   "cerrado (savana)": 6.8,
+   "campo natural": 3.3,
+   "campo alagado": 2.8,
+   "outros": 1.1,
+   "lavoura": 0.0
+  }
+ },
+ "Tocantins": {
+  "1985_2025": {
+   "pasto": 32.5,
+   "campo alagado": 31.6,
+   "floresta": 25.8,
+   "mosaico de roça e pasto": 5.7,
+   "campo natural": 2.6,
+   "lavoura": 1.2,
+   "outros": 0.4,
+   "cerrado (savana)": 0.3
+  },
+  "2016_2025": {
+   "floresta": 32.2,
+   "pasto": 31.9,
+   "campo alagado": 25.4,
+   "mosaico de roça e pasto": 5.3,
+   "campo natural": 3.0,
+   "lavoura": 1.7,
+   "cerrado (savana)": 0.4,
+   "outros": 0.1
+  },
+  "1985_1994": {
+   "campo alagado": 41.0,
+   "floresta": 36.5,
+   "pasto": 11.2,
+   "mosaico de roça e pasto": 7.3,
+   "campo natural": 2.8,
+   "outros": 0.5,
+   "lavoura": 0.4,
+   "cerrado (savana)": 0.3
+  }
+ },
+ "Xingu": {
+  "1985_2025": {
+   "pasto": 56.7,
+   "floresta": 24.6,
+   "mosaico de roça e pasto": 8.0,
+   "cerrado (savana)": 4.6,
+   "campo alagado": 4.0,
+   "campo natural": 1.6,
+   "lavoura": 0.3,
+   "outros": 0.2
+  },
+  "2016_2025": {
+   "pasto": 57.9,
+   "floresta": 24.2,
+   "mosaico de roça e pasto": 10.3,
+   "cerrado (savana)": 3.6,
+   "campo alagado": 2.1,
+   "campo natural": 1.3,
+   "lavoura": 0.5,
+   "outros": 0.1
+  },
+  "1985_1994": {
+   "floresta": 42.4,
+   "pasto": 26.5,
+   "campo alagado": 13.7,
+   "mosaico de roça e pasto": 9.4,
+   "cerrado (savana)": 6.0,
+   "campo natural": 1.5,
+   "outros": 0.5,
+   "lavoura": 0.0
+  }
+ },
+ "Pará": {
+  "1985_2025": {
+   "pasto": 47.6,
+   "floresta": 24.1,
+   "campo natural": 10.9,
+   "campo alagado": 9.7,
+   "mosaico de roça e pasto": 4.1,
+   "cerrado (savana)": 3.0,
+   "lavoura": 0.4,
+   "outros": 0.2
+  },
+  "2016_2025": {
+   "pasto": 43.8,
+   "floresta": 26.8,
+   "campo alagado": 10.1,
+   "campo natural": 9.9,
+   "mosaico de roça e pasto": 5.4,
+   "cerrado (savana)": 3.1,
+   "lavoura": 0.9,
+   "outros": 0.1
+  },
+  "1985_1994": {
+   "pasto": 38.9,
+   "floresta": 29.2,
+   "campo natural": 13.2,
+   "campo alagado": 10.3,
+   "mosaico de roça e pasto": 4.9,
+   "cerrado (savana)": 3.1,
+   "outros": 0.3,
+   "lavoura": 0.1
+  }
+ }
+}

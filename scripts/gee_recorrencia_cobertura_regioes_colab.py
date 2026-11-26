@@ -11,8 +11,9 @@ try:
 except Exception:
     ee.Authenticate(); ee.Initialize(project=PROJETO)
 
-MUNICIPIOS_ASSET = 'projects/mapbiomas-workspace/AUXILIAR/municipios-2016'  # [NÃO VERIFICADO]
-CAMPO_CODIGO = 'CD_GEOCMU'
+# Limites municipais: malha oficial do IBGE (API de malhas v3), Pará inteiro com divisão por município.
+IBGE_MALHA = ('https://servicodados.ibge.gov.br/api/v3/malhas/estados/15'
+              '?intrarregiao=municipio&qualidade=intermediaria&formato=application/vnd.geo%2Bjson')
 PASTA_DRIVE = 'almanaque_fogo'
 ANO_INICIAL, ANO_FINAL = 1985, 2025
 
@@ -188,14 +189,15 @@ REGIOES = {
 }
 
 cod2reg = {c: r for r, cs in REGIOES.items() for c in cs}
-dic = ee.Dictionary(cod2reg)
-municipios = (ee.FeatureCollection(MUNICIPIOS_ASSET)
-    .map(lambda f: ee.Feature(f.geometry(), {'cod_ibge': ee.String(ee.Number.parse(ee.String(f.get(CAMPO_CODIGO))).format('%d'))}))
-    .filter(ee.Filter.inList('cod_ibge', list(cod2reg)))
-    .map(lambda f: f.set('regiao', dic.get(f.get('cod_ibge')))))
+import requests
+malha = requests.get(IBGE_MALHA, timeout=120).json()
+municipios = ee.FeatureCollection([
+    ee.Feature(ee.Geometry(f['geometry']),
+               {'cod_ibge': str(f['properties']['codarea']), 'regiao': cod2reg.get(str(f['properties']['codarea']))})
+    for f in malha['features'] if str(f['properties']['codarea']) in cod2reg])
 n = municipios.size().getInfo()
 print('Municípios do Pará encontrados (deve ser 144):', n)
-assert n == 144, 'Asset de municípios não bateu; trocar MUNICIPIOS_ASSET/CAMPO_CODIGO.'
+assert n == 144, 'A malha do IBGE não trouxe os 144 municípios.'
 
 regioes = ee.FeatureCollection([
     ee.Feature(municipios.filter(ee.Filter.eq('regiao', r)).geometry().dissolve(100), {'regiao': r})

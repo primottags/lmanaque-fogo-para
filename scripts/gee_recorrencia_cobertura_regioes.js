@@ -20,8 +20,8 @@
 // Se o Console acusar erro aqui, suba a malha municipal do IBGE do Pará
 // (PA_Municipios_2022.shp) em Assets > NEW > Shape files e troque as duas
 // linhas abaixo pelo caminho do seu asset e pelo campo 'CD_MUN'.
-var MUNICIPIOS_ASSET = 'projects/mapbiomas-workspace/AUXILIAR/municipios-2016';
-var CAMPO_CODIGO = 'CD_GEOCMU';
+var MUNICIPIOS_ASSET = 'users/SEU_USUARIO/PA_Municipios_2022'; // suba a malha IBGE do Pará como asset (o asset do MapBiomas não está público)
+var CAMPO_CODIGO = 'CD_MUN';
 
 var PASTA_DRIVE = 'almanaque_fogo';
 var ANO_INICIAL = 1985;

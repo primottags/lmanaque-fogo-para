@@ -1,0 +1,287 @@
+{
+ "Araguaia": {
+  "area_total_ha": 17491638,
+  "ja_queimou_ha": 10081690,
+  "pct_ja_queimou": 57.6,
+  "pct_3_ou_mais": 36.5,
+  "pct_10_ou_mais": 4.2,
+  "media_vezes_onde_queimou": 4.3,
+  "maximo_vezes": 41,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Santa Maria das Barreiras",
+    77.7
+   ],
+   [
+    "Bannach",
+    70.8
+   ],
+   [
+    "Santana do Araguaia",
+    69.8
+   ]
+  ]
+ },
+ "Baixo Amazonas": {
+  "area_total_ha": 31726443,
+  "ja_queimou_ha": 3379736,
+  "pct_ja_queimou": 10.7,
+  "pct_3_ou_mais": 4.5,
+  "pct_10_ou_mais": 1.4,
+  "media_vezes_onde_queimou": 4.2,
+  "maximo_vezes": 41,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Monte Alegre",
+    15.2
+   ],
+   [
+    "Curuá",
+    12.3
+   ],
+   [
+    "Mojuí dos Campos",
+    11.9
+   ]
+  ]
+ },
+ "Carajás": {
+  "area_total_ha": 4492886,
+  "ja_queimou_ha": 2546252,
+  "pct_ja_queimou": 56.7,
+  "pct_3_ou_mais": 24.4,
+  "pct_10_ou_mais": 0.8,
+  "media_vezes_onde_queimou": 2.8,
+  "maximo_vezes": 41,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Curionópolis",
+    47.3
+   ],
+   [
+    "Brejo Grande do Araguaia",
+    47.1
+   ],
+   [
+    "Eldorado do Carajás",
+    41.9
+   ]
+  ]
+ },
+ "Guajará": {
+  "area_total_ha": 182777,
+  "ja_queimou_ha": 10748,
+  "pct_ja_queimou": 5.9,
+  "pct_3_ou_mais": 0.7,
+  "pct_10_ou_mais": 0.0,
+  "media_vezes_onde_queimou": 1.6,
+  "maximo_vezes": 24,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Santa Bárbara do Pará",
+    0.9
+   ],
+   [
+    "Belém",
+    0.8
+   ],
+   [
+    "Benevides",
+    0.8
+   ]
+  ]
+ },
+ "Guamá": {
+  "area_total_ha": 1157396,
+  "ja_queimou_ha": 475500,
+  "pct_ja_queimou": 41.1,
+  "pct_3_ou_mais": 10.8,
+  "pct_10_ou_mais": 0.4,
+  "media_vezes_onde_queimou": 2.1,
+  "maximo_vezes": 33,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "São Domingos do Capim",
+    21.0
+   ],
+   [
+    "Santa Maria do Pará",
+    19.9
+   ],
+   [
+    "São Miguel do Guamá",
+    17.3
+   ]
+  ]
+ },
+ "Lago de Tucuruí": {
+  "area_total_ha": 4007666,
+  "ja_queimou_ha": 1797632,
+  "pct_ja_queimou": 44.9,
+  "pct_3_ou_mais": 13.8,
+  "pct_10_ou_mais": 0.4,
+  "media_vezes_onde_queimou": 2.3,
+  "maximo_vezes": 37,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Breu Branco",
+    33.4
+   ],
+   [
+    "Goianésia do Pará",
+    23.6
+   ],
+   [
+    "Nova Ipixuna",
+    22.7
+   ]
+  ]
+ },
+ "Marajó": {
+  "area_total_ha": 10713224,
+  "ja_queimou_ha": 1395342,
+  "pct_ja_queimou": 13.0,
+  "pct_3_ou_mais": 5.5,
+  "pct_10_ou_mais": 2.0,
+  "media_vezes_onde_queimou": 5.2,
+  "maximo_vezes": 41,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Santa Cruz do Arari",
+    32.7
+   ],
+   [
+    "Ponta de Pedras",
+    30.3
+   ],
+   [
+    "Cachoeira do Arari",
+    26.7
+   ]
+  ]
+ },
+ "Rio Caeté": {
+  "area_total_ha": 1673437,
+  "ja_queimou_ha": 712472,
+  "pct_ja_queimou": 42.6,
+  "pct_3_ou_mais": 12.7,
+  "pct_10_ou_mais": 0.7,
+  "media_vezes_onde_queimou": 2.4,
+  "maximo_vezes": 33,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Cachoeira do Piriá",
+    24.3
+   ],
+   [
+    "Bonito",
+    20.6
+   ],
+   [
+    "Peixe-Boi",
+    16.4
+   ]
+  ]
+ },
+ "Rio Capim": {
+  "area_total_ha": 6243853,
+  "ja_queimou_ha": 3417720,
+  "pct_ja_queimou": 54.7,
+  "pct_3_ou_mais": 17.8,
+  "pct_10_ou_mais": 0.2,
+  "media_vezes_onde_queimou": 2.3,
+  "maximo_vezes": 36,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Abel Figueiredo",
+    50.6
+   ],
+   [
+    "Garrafão do Norte",
+    35.6
+   ],
+   [
+    "Capitão Poço",
+    31.4
+   ]
+  ]
+ },
+ "Tapajós": {
+  "area_total_ha": 19041500,
+  "ja_queimou_ha": 2666794,
+  "pct_ja_queimou": 14.0,
+  "pct_3_ou_mais": 5.4,
+  "pct_10_ou_mais": 0.1,
+  "media_vezes_onde_queimou": 2.6,
+  "maximo_vezes": 40,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Novo Progresso",
+    13.5
+   ],
+   [
+    "Rurópolis",
+    8.9
+   ],
+   [
+    "Trairão",
+    6.6
+   ]
+  ]
+ },
+ "Tocantins": {
+  "area_total_ha": 3213173,
+  "ja_queimou_ha": 1266717,
+  "pct_ja_queimou": 39.4,
+  "pct_3_ou_mais": 13.3,
+  "pct_10_ou_mais": 2.1,
+  "media_vezes_onde_queimou": 3.0,
+  "maximo_vezes": 41,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Tailândia",
+    18.6
+   ],
+   [
+    "Moju",
+    18.2
+   ],
+   [
+    "Cametá",
+    18.0
+   ]
+  ]
+ },
+ "Xingu": {
+  "area_total_ha": 25188298,
+  "ja_queimou_ha": 3834065,
+  "pct_ja_queimou": 15.2,
+  "pct_3_ou_mais": 4.6,
+  "pct_10_ou_mais": 0.1,
+  "media_vezes_onde_queimou": 2.2,
+  "maximo_vezes": 39,
+  "municipios_mais_recorrentes_pct_3_ou_mais": [
+   [
+    "Placas",
+    10.2
+   ],
+   [
+    "Pacajá",
+    8.5
+   ],
+   [
+    "Uruará",
+    6.2
+   ]
+  ]
+ },
+ "Pará": {
+  "area_total_ha": 125132290,
+  "ja_queimou_ha": 31584667,
+  "pct_ja_queimou": 25.2,
+  "pct_3_ou_mais": 11.3,
+  "pct_10_ou_mais": 1.3,
+  "media_vezes_onde_queimou": 3.4,
+  "maximo_vezes": 41
+ }
+}

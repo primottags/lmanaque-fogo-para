@@ -1,0 +1,145 @@
+cod_ibge,municipio,regiao,area_total_ha,pct_ja_queimou,pct_3_ou_mais,pct_10_ou_mais,media_vezes_onde_queimou
+1500107,Abaetetuba,Tocantins,161718,21.0,6.2,0.8,2.7
+1500131,Abel Figueiredo,Rio Capim,61618,85.3,50.6,0.8,3.4
+1500206,Acará,Tocantins,436397,37.2,8.0,0.6,2.1
+1500305,Afuá,Marajó,837689,1.9,0.5,0.0,2.1
+1500347,Água Azul do Norte,Araguaia,714446,73.0,41.9,2.9,3.6
+1500404,Alenquer,Baixo Amazonas,2375524,15.3,6.9,0.5,3.1
+1500503,Almeirim,Baixo Amazonas,7328241,4.0,1.2,0.1,2.3
+1500602,Altamira,Xingu,16021370,9.7,4.5,0.1,2.9
+1500701,Anajás,Marajó,694319,1.7,0.2,0.0,1.6
+1500800,Ananindeua,Guajará,19130,1.5,0.0,0.0,1.1
+1500859,Anapu,Xingu,1195037,18.4,3.2,0.0,1.7
+1500909,Augusto Corrêa,Rio Caeté,110135,29.0,7.5,0.8,2.3
+1500958,Aurora do Pará,Rio Capim,182063,69.5,25.2,0.3,2.4
+1501006,Aveiro,Tapajós,1714833,8.0,2.5,0.0,2.2
+1501105,Bagre,Marajó,441707,7.0,0.9,0.0,1.6
+1501204,Baião,Tocantins,377472,34.3,9.3,0.8,2.3
+1501253,Bannach,Araguaia,297018,92.3,70.8,10.4,5.2
+1501303,Barcarena,Tocantins,131586,10.0,1.9,0.1,1.9
+1501402,Belém,Guajará,106406,4.1,0.8,0.0,1.9
+1501451,Belterra,Baixo Amazonas,441723,22.3,4.2,0.0,1.8
+1501501,Benevides,Guajará,18868,10.9,0.8,0.0,1.3
+1501576,Bom Jesus do Tocantins,Carajás,283172,59.8,21.4,0.5,2.4
+1501600,Bonito,Rio Caeté,58986,67.6,20.6,0.1,2.1
+1501709,Bragança,Rio Caeté,213207,39.0,10.1,0.8,2.3
+1501725,Brasil Novo,Xingu,639396,27.4,3.3,0.0,1.5
+1501758,Brejo Grande do Araguaia,Carajás,129330,80.1,47.1,0.8,3.3
+1501782,Breu Branco,Lago de Tucuruí,395814,63.0,33.4,2.4,3.4
+1501808,Breves,Marajó,960600,0.2,0.0,0.0,1.1
+1501907,Bujaru,Rio Capim,99809,38.1,8.0,0.2,1.9
+1501956,Cachoeira do Piriá,Rio Caeté,243106,65.3,24.3,0.3,2.4
+1502004,Cachoeira do Arari,Marajó,311378,46.3,26.7,10.0,6.6
+1502103,Cametá,Tocantins,309555,30.7,18.0,7.2,6.3
+1502152,Canaã dos Carajás,Carajás,316202,58.7,35.8,2.6,3.9
+1502202,Capanema,Rio Caeté,62507,54.9,14.4,0.3,2.1
+1502301,Capitão Poço,Rio Capim,291478,69.0,31.4,1.0,2.9
+1502400,Castanhal,Guamá,103471,45.4,10.1,0.1,1.9
+1502509,Chaves,Marajó,1258794,20.0,6.7,0.3,2.5
+1502608,Colares,Guamá,38564,14.3,4.0,0.4,2.4
+1502707,Conceição do Araguaia,Araguaia,585458,79.5,60.6,11.4,5.6
+1502756,Concórdia do Pará,Rio Capim,70448,58.2,15.0,0.3,2.0
+1502764,Cumaru do Norte,Araguaia,1716012,80.4,51.9,3.4,4.0
+1502772,Curionópolis,Carajás,238213,79.9,47.3,1.2,3.4
+1502806,Curralinho,Marajó,363475,3.9,3.1,2.1,10.4
+1502855,Curuá,Baixo Amazonas,143683,33.8,12.3,0.5,2.6
+1502905,Curuçá,Guamá,67635,21.7,5.0,0.7,2.3
+1502939,Dom Eliseu,Rio Capim,528778,66.4,23.1,0.1,2.3
+1502954,Eldorado do Carajás,Carajás,296965,79.8,41.9,2.2,3.3
+1503002,Faro,Baixo Amazonas,1182345,1.8,0.5,0.0,2.2
+1503044,Floresta do Araguaia,Araguaia,345706,82.0,58.6,10.7,5.3
+1503077,Garrafão do Norte,Rio Capim,161561,80.1,35.6,0.3,2.7
+1503093,Goianésia do Pará,Lago de Tucuruí,705553,51.3,23.6,0.5,2.8
+1503101,Gurupá,Marajó,860730,5.8,1.4,0.1,2.1
+1503200,Igarapé-Açu,Guamá,79060,51.3,12.9,0.4,2.1
+1503309,Igarapé-Miri,Tocantins,200572,23.7,10.7,6.4,6.8
+1503408,Inhangapi,Guamá,47446,32.7,5.9,0.0,1.7
+1503457,Ipixuna do Pará,Rio Capim,523861,50.0,15.2,0.2,2.2
+1503507,Irituia,Rio Capim,138945,64.3,19.6,0.2,2.2
+1503606,Itaituba,Tapajós,6231367,10.1,3.4,0.1,2.4
+1503705,Itupiranga,Lago de Tucuruí,791440,45.1,10.7,0.0,1.9
+1503754,Jacareacanga,Tapajós,5353324,6.5,2.1,0.1,2.4
+1503804,Jacundá,Lago de Tucuruí,201774,57.4,18.9,0.5,2.3
+1503903,Juruti,Baixo Amazonas,834065,16.0,2.1,0.0,1.6
+1504000,Limoeiro do Ajuru,Tocantins,149782,3.4,2.5,1.3,7.6
+1504059,Mãe do Rio,Rio Capim,47071,66.8,18.7,0.2,2.1
+1504109,Magalhães Barata,Guamá,32409,25.1,4.8,0.2,1.9
+1504208,Marabá,Carajás,1519255,46.0,15.5,0.4,2.4
+1504307,Maracanã,Guamá,81223,30.3,8.3,1.1,2.5
+1504406,Marapanim,Guamá,80864,33.8,9.0,1.2,2.5
+1504422,Marituba,Guajará,10309,4.1,0.1,0.0,1.2
+1504455,Medicilândia,Xingu,830937,18.5,2.2,0.0,1.5
+1504505,Melgaço,Marajó,680703,2.0,0.3,0.0,1.7
+1504604,Mocajuba,Tocantins,87405,44.6,17.5,5.1,4.0
+1504703,Moju,Tocantins,913696,54.3,18.2,1.8,2.8
+1504752,Mojuí dos Campos,Baixo Amazonas,501124,62.9,11.9,0.1,1.8
+1504802,Monte Alegre,Baixo Amazonas,1823028,25.0,15.2,3.5,5.0
+1504901,Muaná,Marajó,378025,27.1,23.5,19.2,15.9
+1504950,Nova Esperança do Piriá,Rio Capim,281901,80.8,27.8,0.2,2.4
+1504976,Nova Ipixuna,Lago de Tucuruí,157082,63.6,22.7,0.5,2.4
+1505007,Nova Timboteua,Rio Caeté,49159,53.6,15.9,0.7,2.3
+1505031,Novo Progresso,Tapajós,3832500,30.5,13.5,0.4,2.8
+1505064,Novo Repartimento,Lago de Tucuruí,1546450,35.7,5.0,0.0,1.6
+1505106,Óbidos,Baixo Amazonas,2814058,16.8,11.3,5.7,7.4
+1505205,Oeiras do Pará,Marajó,386861,25.1,7.4,0.8,2.5
+1505304,Oriximiná,Baixo Amazonas,10809231,3.5,2.5,1.7,9.9
+1505403,Ourém,Rio Capim,56414,59.9,21.3,0.3,2.4
+1505437,Ourilândia do Norte,Araguaia,1447224,46.1,16.5,5.5,3.9
+1505486,Pacajá,Xingu,1188316,42.6,8.5,0.0,1.8
+1505494,Palestina do Pará,Carajás,98755,72.8,33.2,0.1,2.6
+1505502,Paragominas,Rio Capim,1943192,36.8,7.1,0.0,1.8
+1505536,Parauapebas,Carajás,691439,28.3,7.6,0.4,2.3
+1505551,Pau D'Arco,Araguaia,167728,74.4,53.0,7.2,4.9
+1505601,Peixe-Boi,Rio Caeté,45174,52.5,16.4,1.4,2.5
+1505635,Piçarra,Carajás,332769,79.9,39.1,0.5,2.8
+1505650,Placas,Xingu,720362,41.4,10.2,0.0,1.9
+1505700,Ponta de Pedras,Marajó,337823,43.3,30.3,20.2,13.3
+1505809,Portel,Marajó,2549875,12.9,3.3,0.3,2.2
+1505908,Porto de Moz,Xingu,1750119,16.1,4.6,0.1,2.1
+1506005,Prainha,Baixo Amazonas,1485210,28.2,9.6,0.8,2.7
+1506104,Primavera,Rio Caeté,25966,45.5,15.3,1.3,2.6
+1506112,Quatipuru,Rio Caeté,30362,21.6,8.5,1.3,3.2
+1506138,Redenção,Araguaia,384001,84.8,61.9,9.0,5.1
+1506161,Rio Maria,Araguaia,413367,83.5,56.2,1.9,3.8
+1506187,Rondon do Pará,Rio Capim,828384,62.8,23.7,0.1,2.4
+1506195,Rurópolis,Tapajós,705388,29.3,8.9,0.0,2.2
+1506203,Salinópolis,Rio Caeté,22614,14.0,2.1,0.2,1.8
+1506302,Salvaterra,Marajó,92230,30.8,19.3,13.2,10.4
+1506351,Santa Bárbara do Pará,Guajará,28063,12.9,0.9,0.0,1.4
+1506401,Santa Cruz do Arari,Marajó,108229,62.5,32.7,2.7,3.6
+1506500,Santa Izabel do Pará,Guamá,72164,24.4,2.9,0.0,1.5
+1506559,Santa Luzia do Pará,Rio Caeté,135213,41.3,9.9,0.4,2.1
+1506583,Santa Maria das Barreiras,Araguaia,1037276,91.4,77.7,16.4,6.5
+1506609,Santa Maria do Pará,Guamá,45935,62.1,19.9,0.2,2.2
+1506708,Santana do Araguaia,Araguaia,1163985,86.7,69.8,8.8,5.4
+1506807,Santarém,Baixo Amazonas,1797794,18.9,2.5,0.2,1.6
+1506906,Santarém Novo,Rio Caeté,23123,45.6,16.1,2.6,2.9
+1507003,Santo Antônio do Tauá,Guamá,53917,20.8,2.2,0.0,1.5
+1507102,São Caetano de Odivelas,Guamá,46643,27.2,5.3,0.5,2.0
+1507151,São Domingos do Araguaia,Carajás,139900,73.8,25.8,0.1,2.3
+1507201,São Domingos do Capim,Guamá,169311,63.4,21.0,0.4,2.3
+1507300,São Félix do Xingu,Araguaia,8457215,36.9,19.5,1.3,3.4
+1507409,São Francisco do Pará,Guamá,48063,50.6,12.7,0.1,2.0
+1507458,São Geraldo do Araguaia,Carajás,318322,73.3,29.5,0.5,2.5
+1507466,São João da Ponta,Guamá,19621,31.9,6.8,0.2,1.9
+1507474,São João de Pirabas,Rio Caeté,67294,26.1,6.7,0.4,2.2
+1507508,São João do Araguaia,Carajás,128564,71.6,33.3,2.5,3.1
+1507607,São Miguel do Guamá,Guamá,110067,58.3,17.3,0.2,2.2
+1507706,São Sebastião da Boa Vista,Marajó,163989,2.9,0.9,0.4,3.5
+1507755,Sapucaia,Araguaia,130275,72.6,30.6,0.1,2.5
+1507805,Senador José Porfírio,Xingu,1448277,8.7,1.6,0.0,1.8
+1507904,Soure,Marajó,286798,30.4,9.8,1.6,2.9
+1507953,Tailândia,Tocantins,444991,55.1,18.6,0.5,2.4
+1507961,Terra Alta,Guamá,20630,44.5,9.2,0.4,1.9
+1507979,Terra Santa,Baixo Amazonas,190418,25.1,10.8,1.8,3.4
+1508001,Tomé-Açu,Rio Capim,516865,44.9,9.7,0.1,1.9
+1508035,Tracuateua,Rio Caeté,87227,36.7,12.0,3.4,3.4
+1508050,Trairão,Tapajós,1204087,14.6,6.6,0.1,2.8
+1508084,Tucumã,Araguaia,252320,85.6,59.3,3.6,4.2
+1508100,Tucuruí,Lago de Tucuruí,209553,29.6,7.7,0.1,2.1
+1508126,Ulianópolis,Rio Capim,511463,71.6,30.7,0.5,2.7
+1508159,Uruará,Xingu,1084000,37.7,6.2,0.0,1.7
+1508209,Vigia,Guamá,40374,27.3,6.5,0.7,2.2
+1508308,Viseu,Rio Caeté,499365,35.4,9.8,0.6,2.3
+1508357,Vitória do Xingu,Xingu,310482,37.4,5.6,0.1,1.7
+1508407,Xinguara,Araguaia,379606,80.6,42.5,0.6,3.0

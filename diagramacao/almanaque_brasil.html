@@ -1,0 +1,281 @@
+<title>Almanaque do Fogo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: almanaque de bolso — capa curta, a "roda do fogo" (12 regiões × 12 meses) como peça central, depois uma ficha por região em duas colunas no desktop e uma no celular. */
+:root{
+  --papel:#ECEDE7; --folha:#F7F7F3; --tinta:#1B1E1A; --tinta-2:#4C524A; --linha:#C9CCC2;
+  --rio:#1F4D45;
+  --r1:#DADCD2; --r2:#E6B449; --r3:#D4652A; --r4:#8C2114; --r-txt-claro:#FFF8F0; --r-txt-escuro:#1B1E1A;
+  --c-pasto:#C7AE4C; --c-flor:#2E6A3D; --c-alag:#3F8CA2; --c-campo:#9DB463; --c-cerr:#8A7434; --c-mos:#D29A6D; --c-lav:#E3D37A; --c-out:#9A9D95;
+  --f-tit:"Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
+  --f-txt:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-num:"IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --papel:#131512; --folha:#1C1F1B; --tinta:#E9EAE3; --tinta-2:#A7ADA3; --linha:#353A33; --rio:#7FC2B2;
+  --r1:#272A25; --r2:#8A6A1E; --r3:#9E3C16; --r4:#FF7B45; --r-txt-claro:#FFF6EE; --r-txt-escuro:#E9EAE3;
+  --c-pasto:#B79E3F; --c-flor:#4C9A5E; --c-alag:#5AA6BC; --c-campo:#97AF5B; --c-cerr:#A48C45; --c-mos:#C98F62; --c-lav:#CFC06A; --c-out:#7D8079;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --papel:#131512; --folha:#1C1F1B; --tinta:#E9EAE3; --tinta-2:#A7ADA3; --linha:#353A33; --rio:#7FC2B2;
+  --r1:#272A25; --r2:#8A6A1E; --r3:#9E3C16; --r4:#FF7B45; --r-txt-claro:#FFF6EE; --r-txt-escuro:#E9EAE3;
+  --c-pasto:#B79E3F; --c-flor:#4C9A5E; --c-alag:#5AA6BC; --c-campo:#97AF5B; --c-cerr:#A48C45; --c-mos:#C98F62; --c-lav:#CFC06A; --c-out:#7D8079;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.6 var(--f-txt);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 3rem}
+.pag{max-width:1120px;margin:0 auto}
+h1,h2,h3,h4{font-family:var(--f-tit);text-wrap:balance;margin:0;line-height:1.05}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--r3);outline-offset:2px}
+strong{font-weight:700}
+
+/* capa */
+.capa{padding-block:3.5rem 2rem;display:grid;gap:1.5rem;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;border-bottom:2px solid var(--tinta)}
+.capa .selo{font:500 .8rem/1 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:var(--rio);margin:0 0 1rem}
+.capa h1{font-size:clamp(2.6rem,8vw,5.6rem);font-weight:800;letter-spacing:-.02em}
+.capa h1 span{display:block;color:var(--r3)}
+.capa .sub{margin:0;font-size:1.15rem;max-width:38ch;color:var(--tinta-2)}
+.capa .sub strong{color:var(--tinta)}
+@media (max-width:760px){.capa{grid-template-columns:1fr;padding-block:2.5rem 1.5rem}}
+
+/* seções */
+section{padding-block:2.5rem 1rem}
+.sec-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1.5rem;margin-bottom:1.25rem}
+.sec-cab h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+.sec-cab p{margin:0;max-width:60ch;color:var(--tinta-2)}
+.texto{max-width:66ch}
+.texto p{margin:0 0 1rem}
+
+/* legenda */
+.legenda{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.legenda li{display:flex;align-items:center;gap:.5rem}
+.legenda i{width:1.4rem;height:1rem;border-radius:2px;display:inline-block}
+.legenda small{color:var(--tinta-2);font-family:var(--f-num);font-size:.78rem}
+
+/* roda do fogo */
+.tab-wrap{overflow-x:auto;background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:.75rem}
+.roda{border-collapse:separate;border-spacing:3px;width:100%;min-width:640px;font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.roda thead th{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2);font-weight:500;padding:.25rem 0}
+.roda tbody th{font:700 .95rem/1.2 var(--f-txt);text-align:left;padding-right:.75rem;white-space:nowrap}
+.roda tbody th a{text-decoration:none;border-bottom:1px solid var(--linha)}
+.roda tbody th a:hover{border-color:var(--tinta)}
+.roda tr.grp th{font:500 .72rem/1 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:var(--rio);padding:.9rem 0 .3rem}
+.roda td{height:2.1rem;text-align:center;font-size:.74rem;border-radius:3px}
+td.r1,li.r1{background:var(--r1);color:var(--tinta-2)}
+td.r2,li.r2{background:var(--r2);color:var(--r-txt-escuro)}
+td.r3,li.r3{background:var(--r3);color:var(--r-txt-claro)}
+td.r4,li.r4{background:var(--r4);color:var(--r-txt-claro)}
+.legenda .r1{background:var(--r1);border:1px solid var(--linha)}.legenda .r2{background:var(--r2)}.legenda .r3{background:var(--r3)}.legenda .r4{background:var(--r4)}
+.nota{font-size:.88rem;color:var(--tinta-2);margin:.75rem 0 0}
+
+/* Pará inteiro */
+.para{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.para > div{background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:1.1rem 1.2rem;min-width:0}
+.para .big{font:800 clamp(2.2rem,5vw,3rem)/1 var(--f-tit);color:var(--r3)}
+.para p{margin:.4rem 0 0;font-size:.98rem}
+@media (max-width:760px){.para{grid-template-columns:1fr}}
+
+/* fichas por região */
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+@media (max-width:860px){.grade{grid-template-columns:1fr}}
+.regiao{background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:1.25rem 1.25rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;min-width:0;scroll-margin-top:1rem}
+.rg-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem;border-bottom:1px solid var(--linha);padding-bottom:.6rem}
+.rg-cab h3{font-size:1.7rem;font-weight:800}
+.pico{margin:0;font-family:var(--f-num);font-size:.8rem;color:var(--tinta-2);text-align:right}
+.pico b{color:var(--r3);font-size:.95rem;letter-spacing:.02em}
+.pico span{display:block}
+.ano{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.ano li{border-radius:3px;padding:.35rem 0 .3rem;text-align:center;display:flex;flex-direction:column;gap:.1rem;min-width:0}
+.ano .m{font-size:.62rem;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+.ano .p{font-size:.72rem}
+.lead{margin:0;font-size:1.06rem}
+.apoio{margin:0;color:var(--tinta-2);font-size:.98rem}
+.fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:0;border-block:1px solid var(--linha);padding-block:.7rem}
+.fatos div{min-width:0}
+.fatos dt{font:500 .68rem/1.25 var(--f-num);text-transform:uppercase;letter-spacing:.06em;color:var(--tinta-2)}
+.fatos dd{margin:.2rem 0 0;font:800 1.45rem/1.1 var(--f-tit);font-variant-numeric:tabular-nums}
+.fatos small{font:500 .72rem var(--f-num);color:var(--tinta-2);margin-left:.15rem}
+.oque h4{font:500 .7rem/1 var(--f-num);text-transform:uppercase;letter-spacing:.08em;color:var(--tinta-2);margin-bottom:.45rem}
+.oque h4 span{opacity:.7;margin-left:.4rem}
+.cob{display:flex;height:.85rem;border-radius:3px;overflow:hidden;gap:2px}
+.cob span{display:block;min-width:2px}
+.cob-leg{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.92rem}
+.cob-leg li{display:flex;align-items:center;gap:.4rem}
+.cob-leg i{width:.8rem;height:.8rem;border-radius:2px;display:inline-block}
+.cob-leg b{font-family:var(--f-num);font-size:.85rem;font-weight:500}
+.c-pasto{background:var(--c-pasto)}.c-flor{background:var(--c-flor)}.c-alag{background:var(--c-alag)}.c-campo{background:var(--c-campo)}.c-cerr{background:var(--c-cerr)}.c-mos{background:var(--c-mos)}.c-lav{background:var(--c-lav)}.c-out{background:var(--c-out)}
+.mun{margin:0;font-size:.92rem;color:var(--tinta-2)}
+.mun span{font-weight:700;color:var(--tinta)}
+@media (max-width:420px){.ano .m{font-size:.55rem}.ano .p{font-size:.62rem}.fatos dd{font-size:1.2rem}}
+
+.guajara{background:var(--folha);border:1px dashed var(--linha);border-radius:6px;padding:1rem 1.2rem;margin-top:1.25rem;max-width:66ch}
+.guajara h3{font-size:1.3rem;margin-bottom:.35rem}
+.guajara p{margin:0}
+
+footer.fontes{margin-top:3rem;border-top:2px solid var(--tinta);padding-top:1.25rem;font-size:.9rem;color:var(--tinta-2);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 2rem}
+footer.fontes h2{font-size:1.1rem;color:var(--tinta);margin-bottom:.4rem}
+footer.fontes p{margin:0 0 .5rem}
+@media (max-width:760px){footer.fontes{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.roda td{transition:transform .15s}.roda td:hover{transform:scale(1.08)}}
+
+.escolha{display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.escolha label{font:500 .75rem/1 var(--f-num);letter-spacing:.1em;text-transform:uppercase;color:var(--rio)}
+.escolha select{font:800 1.5rem/1.2 var(--f-tit);color:var(--tinta);background:var(--folha);border:2px solid var(--tinta);border-radius:6px;padding:.45rem .75rem;max-width:100%}
+.escolha select:focus-visible{outline:3px solid var(--r3);outline-offset:2px}
+.escolha .sub{margin-top:.5rem}
+.aviso{margin:0;font-size:.88rem;color:var(--tinta-2);font-style:italic}
+.barras{display:flex;align-items:flex-end;gap:4px;height:5.5rem}
+.barras div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px;min-width:0}
+.barras span{width:100%;background:var(--r3);border-radius:2px 2px 0 0;display:block}
+.barras small{font:500 .65rem var(--f-num);color:var(--tinta-2)}
+.para .big{text-transform:none}
+</style>
+<div class="pag">
+<header class="capa">
+  <div>
+    <p class="selo">Brasil · 27 estados · 2019–2025</p>
+    <h1>Almanaque<span>do Fogo</span></h1>
+  </div>
+  <div class="escolha">
+    <label for="uf">Escolha o estado</label>
+    <select id="uf"></select>
+    <p class="sub">Em que mês o fogo costuma chegar em cada região, e quanto queima. <strong>Para se preparar antes da época do fogo.</strong></p>
+  </div>
+</header>
+
+<section aria-labelledby="ler">
+  <div class="sec-cab"><h2 id="ler">Como ler</h2></div>
+  <div class="texto"><p>Cada quadradinho é um mês. O número é a parte do fogo do ano que cai naquele mês, em média de 2019 a 2025. A cor diz o tamanho do risco:</p></div>
+  <ul class="legenda">
+    <li><i class="r4"></i>muito alto <small>20% ou mais</small></li>
+    <li><i class="r3"></i>alto <small>10 a 20%</small></li>
+    <li><i class="r2"></i>atenção <small>4 a 10%</small></li>
+    <li><i class="r1"></i>baixo <small>menos de 4%</small></li>
+  </ul>
+</section>
+
+<section aria-labelledby="t-estado">
+  <div class="sec-cab"><h2 id="t-estado">—</h2><p id="t-estado-sub"></p></div>
+  <div class="para" id="resumo"></div>
+</section>
+
+<section aria-labelledby="roda">
+  <div class="sec-cab"><h2 id="roda">A roda do fogo</h2><p id="roda-sub"></p></div>
+  <div id="roda-tab"></div>
+  <p class="nota" id="roda-nota"></p>
+</section>
+
+<div id="grupos"></div>
+
+<footer class="fontes">
+  <div>
+    <h2>De onde vêm os números</h2>
+    <p><strong>Calendário:</strong> MapBiomas Monitor do Fogo (Sentinel-2, 10 m), área queimada por mês em todos os municípios do Brasil, 2019 a 2025.</p>
+    <p><strong>Quantas vezes já queimou e o que queima</strong> (por enquanto só no Pará): MapBiomas Fogo Coleção 5.1 (Landsat, 30 m, 1985–2025) cruzado com MapBiomas Cobertura e Uso, Coleção 11.</p>
+  </div>
+  <div>
+    <h2>Regiões e autoria</h2>
+    <p>Regiões Geográficas Intermediárias do IBGE (2017). No Pará, Regiões de Integração (Decreto Estadual 1.066/2008, redação do Decreto 2.146/2022).</p>
+    <p>Organização, análise e texto: Priscila Motta Gadelha Silva, Engenheira Cartógrafa e Agrimensora. Dados abertos do MapBiomas.</p>
+    <p>Os textos descrevem quando e onde o fogo acontece. Não substituem as orientações dos órgãos ambientais e da Defesa Civil.</p>
+  </div>
+</footer>
+</div>
+
+<script>
+const UFS={AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins'};
+const M=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const ML=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const FX={'muito alto':'r4','alto':'r3','atenção':'r2','baixo':'r1'};
+const COR={'pasto':'c-pasto','floresta':'c-flor','campo alagado':'c-alag','campo natural':'c-campo','cerrado (savana)':'c-cerr','mosaico de roça e pasto':'c-mos','lavoura':'c-lav','outros':'c-out'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const pf=x=>x<10?String(Math.round(x*10)/10).replace('.',','):String(Math.round(x));
+const nf=x=>Math.round(x).toLocaleString('pt-BR');
+const ha=x=>x>=1e6?(pf(x/1e6)+' milhões de hectares').replace(/^1 milhões/,'1 milhão'):x>=1e3?pf(x/1e3)+' mil hectares':nf(x)+' hectares';
+const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+let CAL,EX;
+
+function grupo(r){const i=M.indexOf(r.mes_pico);return i>=5&&i<=8?'cedo':(i>=9||i===0)?'tardio':'outro';}
+function listaMeses(r,f){return M.filter(m=>r.faixa_mensal[m]===f);}
+function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)">'+M.map((m,i)=>`<li class="${FX[r.faixa_mensal[m]]}" title="${ML[i]}: ${pf(r.pct_mensal[m])}% do fogo do ano"><span class="m">${m}</span><span class="p">${pf(r.pct_mensal[m])}</span></li>`).join('')+'</ol>';}
+function cob(d){const e=Object.entries(d);return `<div class="cob" role="img" aria-label="O que queima">${e.filter(([k,v])=>v>=.5).map(([k,v])=>`<span class="${COR[k]||'c-out'}" style="flex:${v}" title="${esc(k)}: ${pf(v)}%"></span>`).join('')}</div><ul class="cob-leg">${e.slice(0,3).map(([k,v])=>`<li><i class="${COR[k]||'c-out'}"></i>${esc(k)} <b>${pf(v)}%</b></li>`).join('')}</ul>`;}
+function juntar(l){l=l.map(m=>ML[M.indexOf(m)]);return l.length>1?l.slice(0,-1).join(', ')+' e '+l.at(-1):l[0];}
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function textoAuto(nome,r){
+  const i=M.indexOf(r.mes_pico),p=r.pct_mensal[r.mes_pico],n=r.pico_em_quantos_anos.split('/')[0];
+  const ma=listaMeses(r,'muito alto').filter(m=>m!==r.mes_pico),al=listaMeses(r,'alto'),at=listaMeses(r,'atenção');
+  let lead=`**O mês mais perigoso é ${ML[i]}** (${pf(p)}% do fogo do ano), e foi o pior mês em ${n} de 7 anos.`;
+  if(ma.length) lead+=` ${cap(juntar(ma))} também ${ma.length>1?'têm':'tem'} risco muito alto.`;
+  if(al.length) lead+=` ${cap(juntar(al))} ${al.length>1?'têm':'tem'} risco alto.`;
+  if(at.length) lead+=` ${cap(juntar(at))} ${at.length>1?'pedem':'pede'} atenção.`;
+  const mun=r.municipios_que_mais_queimam.map(x=>x[0]);
+  const apoio=`Em média, ${ha(r.media_anual_ha)} queimados por ano; o pior ano foi ${r.ano_mais_queimado}. ${mun.length>1?mun.slice(0,-1).join(', ')+' e '+mun.at(-1)+' são os municípios':mun[0]+' é o município'} com mais área queimada.`;
+  return {lead,apoio};
+}
+function card(uf,nome,r){
+  const pouco=r.media_anual_ha<1000;
+  const t=(uf==='PA'&&EX.textos[nome])?EX.textos[nome]:textoAuto(nome,r);
+  const rec=uf==='PA'?EX.recorrencia[nome]:null, c=uf==='PA'?EX.cobertura[nome]:null;
+  const i=M.indexOf(r.mes_pico),n=r.pico_em_quantos_anos.split('/')[0];
+  return `<article class="regiao" id="${slug(nome)}">
+  <header class="rg-cab"><h3>${esc(nome)}</h3><p class="pico">pico em <b>${ML[i]}</b><span>pior mês em ${n} de 7 anos</span></p></header>
+  ${ano(r)}
+  ${pouco?'<p class="aviso">Região com pouco fogo: o calendário serve só como referência.</p>':''}
+  <p class="lead">${md(t.lead)}</p>
+  <p class="apoio">${md(t.apoio)}</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>${nf(r.media_anual_ha)} <small>ha</small></dd></div>
+    ${rec?`<div><dt>já queimou desde 1985</dt><dd>${pf(rec.pct_ja_queimou)}<small>% da terra</small></dd></div><div><dt>queimou 3 vezes ou mais</dt><dd>${pf(rec.pct_3_ou_mais)}<small>% da terra</small></dd></div>`:`<div><dt>pior ano</dt><dd>${r.ano_mais_queimado}</dd></div><div><dt>municípios</dt><dd>${r.n_municipios}</dd></div>`}
+  </dl>
+  ${c?`<div class="oque"><h4>O que queima <span>2016–2025</span></h4>${cob(c)}</div>`:''}
+</article>`;
+}
+function roda(uf,regs,grupos){
+  let h='<div class="tab-wrap"><table class="roda"><thead><tr><th></th>'+M.map(m=>`<th scope="col">${m}</th>`).join('')+'</tr></thead><tbody>';
+  for(const [g,tit] of [['cedo','Fogo cedo'],['tardio','Fogo tardio'],['outro','Outra época']]){
+    const lst=grupos[g]; if(!lst.length) continue;
+    h+=`<tr class="grp"><th colspan="13" scope="colgroup">${tit}</th></tr>`;
+    for(const nome of lst){const r=regs[nome];h+=`<tr><th scope="row"><a href="#${slug(nome)}">${esc(nome)}</a></th>`+M.map(m=>`<td class="${FX[r.faixa_mensal[m]]}"><span>${pf(r.pct_mensal[m])}</span></td>`).join('')+'</tr>';}
+  }
+  return h+'</tbody></table></div>';
+}
+const TIT={cedo:['Fogo cedo','Pico entre junho e setembro.'],tardio:['Fogo tardio','Pico entre outubro e janeiro.'],outro:['Outra época','Pico entre fevereiro e maio.']};
+function render(uf){
+  const E=CAL[uf], est=E.estado, regs=E.regioes, BR=CAL.BR.estado;
+  document.getElementById('t-estado').textContent=UFS[uf];
+  document.getElementById('t-estado-sub').textContent=`${Object.keys(regs).length} ${E.tipo_regiao.startsWith('Regiões de Integração')?'Regiões de Integração':'regiões intermediárias do IBGE'}.`;
+  const pctBR=100*est.media_anual_ha/BR.media_anual_ha;
+  const i=M.indexOf(est.mes_pico);
+  let res=`<div><div class="big">${ML[i]}</div><p>é o mês com mais fogo no estado (${pf(est.pct_mensal[est.mes_pico])}% do ano). Foi o pior mês em ${est.pico_em_quantos_anos.split('/')[0]} de 7 anos.</p></div>
+  <div><div class="big">${ha(est.media_anual_ha).replace(' de hectares','').replace(' hectares','')}</div><p>de hectares queimados por ano, em média. É ${pf(pctBR)}% de todo o fogo do Brasil.</p></div>`;
+  if(uf==='PA'){const P=EX.recorrencia['Pará'],C=EX.cobertura['Pará'];res+=`<div><p style="margin:0 0 .6rem"><strong>${pf(P.pct_ja_queimou)}%</strong> do território já queimou desde 1985. <strong>O que queima</strong> nos últimos 10 anos:</p>${cob(C)}</div>`;}
+  else res+=`<div><p style="margin:0 0 .6rem"><strong>Ano a ano</strong> (mil hectares)</p>${anos(est.anual_ha)}</div>`;
+  document.getElementById('resumo').innerHTML=res;
+  const fogo=Object.keys(regs).filter(n=>regs[n].media_anual_ha>=1000);
+  const pouco=Object.keys(regs).filter(n=>regs[n].media_anual_ha<1000);
+  const ord=l=>l.sort((a,b)=>regs[b].media_anual_ha-regs[a].media_anual_ha);
+  const grupos={cedo:[],tardio:[],outro:[]}; fogo.forEach(n=>grupos[grupo(regs[n])].push(n)); Object.values(grupos).forEach(ord);
+  document.getElementById('roda-sub').textContent='Regiões mês a mês. Toque no nome para ir à ficha.';
+  document.getElementById('roda-tab').innerHTML=fogo.length?roda(uf,regs,grupos):'<p class="nota">Nenhuma região deste estado passa de mil hectares queimados por ano.</p>';
+  document.getElementById('roda-nota').textContent=pouco.length?`Com menos de mil hectares por ano e fora da roda: ${pouco.join(', ')}.`:'';
+  const all={cedo:[],tardio:[],outro:[]}; Object.keys(regs).forEach(n=>all[grupo(regs[n])].push(n)); Object.values(all).forEach(ord);
+  document.getElementById('grupos').innerHTML=Object.entries(all).filter(([g,l])=>l.length).map(([g,l])=>`<section aria-labelledby="g-${g}"><div class="sec-cab"><h2 id="g-${g}">${TIT[g][0]}</h2><p>${TIT[g][1]}</p></div><div class="grade">${l.map(n=>card(uf,n,regs[n])).join('')}</div></section>`).join('');
+  document.title=`Almanaque do Fogo · ${UFS[uf]}`;
+}
+function anos(a){const e=Object.entries(a),mx=Math.max(...e.map(x=>x[1]));return '<div class="barras">'+e.map(([y,v])=>`<div title="${y}: ${nf(v)} ha"><span style="height:${Math.max(2,100*v/mx)}%"></span><small>${String(y).slice(2)}</small></div>`).join('')+'</div>';}
+(async()=>{
+  [CAL,EX]=await Promise.all([fetch('calendario_fogo_BR.json').then(r=>r.json()),fetch('extras_PA.json').then(r=>r.json())]);
+  const sel=document.getElementById('uf');
+  sel.innerHTML=Object.keys(UFS).sort((a,b)=>UFS[a].localeCompare(UFS[b],'pt')).map(u=>`<option value="${u}">${UFS[u]}</option>`).join('');
+  let uf='PA'; const h=location.hash.slice(1).toUpperCase(); if(UFS[h]) uf=h;
+  else{try{const s=localStorage.getItem('uf');if(UFS[s])uf=s;}catch(e){}}
+  sel.value=uf; render(uf);
+  sel.addEventListener('change',()=>{const u=sel.value;try{localStorage.setItem('uf',u)}catch(e){};history.replaceState(null,'','#'+u.toLowerCase());render(u);window.scrollTo({top:0});});
+  addEventListener('hashchange',()=>{const u=location.hash.slice(1).toUpperCase();if(UFS[u]){sel.value=u;render(u);}});
+})();
+</script>

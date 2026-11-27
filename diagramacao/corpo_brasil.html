@@ -1,0 +1,145 @@
+<div class="pag">
+<header class="capa">
+  <div>
+    <p class="selo">Brasil · 27 estados · 2019–2025</p>
+    <h1>Almanaque<span>do Fogo</span></h1>
+  </div>
+  <div class="escolha">
+    <label for="uf">Escolha o estado</label>
+    <select id="uf"></select>
+    <p class="sub">Em que mês o fogo costuma chegar em cada região, e quanto queima. <strong>Para se preparar antes da época do fogo.</strong></p>
+  </div>
+</header>
+
+<section aria-labelledby="ler">
+  <div class="sec-cab"><h2 id="ler">Como ler</h2></div>
+  <div class="texto"><p>Cada quadradinho é um mês. O número é a parte do fogo do ano que cai naquele mês, em média de 2019 a 2025. A cor diz o tamanho do risco:</p></div>
+  <ul class="legenda">
+    <li><i class="r4"></i>muito alto <small>20% ou mais</small></li>
+    <li><i class="r3"></i>alto <small>10 a 20%</small></li>
+    <li><i class="r2"></i>atenção <small>4 a 10%</small></li>
+    <li><i class="r1"></i>baixo <small>menos de 4%</small></li>
+  </ul>
+</section>
+
+<section aria-labelledby="t-estado">
+  <div class="sec-cab"><h2 id="t-estado">—</h2><p id="t-estado-sub"></p></div>
+  <div class="para" id="resumo"></div>
+</section>
+
+<section aria-labelledby="roda">
+  <div class="sec-cab"><h2 id="roda">A roda do fogo</h2><p id="roda-sub"></p></div>
+  <div id="roda-tab"></div>
+  <p class="nota" id="roda-nota"></p>
+</section>
+
+<div id="grupos"></div>
+
+<footer class="fontes">
+  <div>
+    <h2>De onde vêm os números</h2>
+    <p><strong>Calendário:</strong> MapBiomas Monitor do Fogo (Sentinel-2, 10 m), área queimada por mês em todos os municípios do Brasil, 2019 a 2025.</p>
+    <p><strong>Quantas vezes já queimou e o que queima</strong> (por enquanto só no Pará): MapBiomas Fogo Coleção 5.1 (Landsat, 30 m, 1985–2025) cruzado com MapBiomas Cobertura e Uso, Coleção 11.</p>
+  </div>
+  <div>
+    <h2>Regiões e autoria</h2>
+    <p>Regiões Geográficas Intermediárias do IBGE (2017). No Pará, Regiões de Integração (Decreto Estadual 1.066/2008, redação do Decreto 2.146/2022).</p>
+    <p>Organização, análise e texto: Priscila Motta Gadelha Silva, Engenheira Cartógrafa e Agrimensora. Dados abertos do MapBiomas.</p>
+    <p>Os textos descrevem quando e onde o fogo acontece. Não substituem as orientações dos órgãos ambientais e da Defesa Civil.</p>
+  </div>
+</footer>
+</div>
+
+<script>
+const UFS={AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins'};
+const M=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const ML=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const FX={'muito alto':'r4','alto':'r3','atenção':'r2','baixo':'r1'};
+const COR={'pasto':'c-pasto','floresta':'c-flor','campo alagado':'c-alag','campo natural':'c-campo','cerrado (savana)':'c-cerr','mosaico de roça e pasto':'c-mos','lavoura':'c-lav','outros':'c-out'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const pf=x=>x<10?String(Math.round(x*10)/10).replace('.',','):String(Math.round(x));
+const nf=x=>Math.round(x).toLocaleString('pt-BR');
+const ha=x=>x>=1e6?(pf(x/1e6)+' milhões de hectares').replace(/^1 milhões/,'1 milhão'):x>=1e3?pf(x/1e3)+' mil hectares':nf(x)+' hectares';
+const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+let CAL,EX;
+
+function grupo(r){const i=M.indexOf(r.mes_pico);return i>=5&&i<=8?'cedo':(i>=9||i===0)?'tardio':'outro';}
+function listaMeses(r,f){return M.filter(m=>r.faixa_mensal[m]===f);}
+function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)">'+M.map((m,i)=>`<li class="${FX[r.faixa_mensal[m]]}" title="${ML[i]}: ${pf(r.pct_mensal[m])}% do fogo do ano"><span class="m">${m}</span><span class="p">${pf(r.pct_mensal[m])}</span></li>`).join('')+'</ol>';}
+function cob(d){const e=Object.entries(d);return `<div class="cob" role="img" aria-label="O que queima">${e.filter(([k,v])=>v>=.5).map(([k,v])=>`<span class="${COR[k]||'c-out'}" style="flex:${v}" title="${esc(k)}: ${pf(v)}%"></span>`).join('')}</div><ul class="cob-leg">${e.slice(0,3).map(([k,v])=>`<li><i class="${COR[k]||'c-out'}"></i>${esc(k)} <b>${pf(v)}%</b></li>`).join('')}</ul>`;}
+function juntar(l){l=l.map(m=>ML[M.indexOf(m)]);return l.length>1?l.slice(0,-1).join(', ')+' e '+l.at(-1):l[0];}
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function textoAuto(nome,r){
+  const i=M.indexOf(r.mes_pico),p=r.pct_mensal[r.mes_pico],n=r.pico_em_quantos_anos.split('/')[0];
+  const ma=listaMeses(r,'muito alto').filter(m=>m!==r.mes_pico),al=listaMeses(r,'alto'),at=listaMeses(r,'atenção');
+  let lead=`**O mês mais perigoso é ${ML[i]}** (${pf(p)}% do fogo do ano), e foi o pior mês em ${n} de 7 anos.`;
+  if(ma.length) lead+=` ${cap(juntar(ma))} também ${ma.length>1?'têm':'tem'} risco muito alto.`;
+  if(al.length) lead+=` ${cap(juntar(al))} ${al.length>1?'têm':'tem'} risco alto.`;
+  if(at.length) lead+=` ${cap(juntar(at))} ${at.length>1?'pedem':'pede'} atenção.`;
+  const mun=r.municipios_que_mais_queimam.map(x=>x[0]);
+  const apoio=`Em média, ${ha(r.media_anual_ha)} queimados por ano; o pior ano foi ${r.ano_mais_queimado}. ${mun.length>1?mun.slice(0,-1).join(', ')+' e '+mun.at(-1)+' são os municípios':mun[0]+' é o município'} com mais área queimada.`;
+  return {lead,apoio};
+}
+function card(uf,nome,r){
+  const pouco=r.media_anual_ha<1000;
+  const t=(uf==='PA'&&EX.textos[nome])?EX.textos[nome]:textoAuto(nome,r);
+  const rec=uf==='PA'?EX.recorrencia[nome]:null, c=uf==='PA'?EX.cobertura[nome]:null;
+  const i=M.indexOf(r.mes_pico),n=r.pico_em_quantos_anos.split('/')[0];
+  return `<article class="regiao" id="${slug(nome)}">
+  <header class="rg-cab"><h3>${esc(nome)}</h3><p class="pico">pico em <b>${ML[i]}</b><span>pior mês em ${n} de 7 anos</span></p></header>
+  ${ano(r)}
+  ${pouco?'<p class="aviso">Região com pouco fogo: o calendário serve só como referência.</p>':''}
+  <p class="lead">${md(t.lead)}</p>
+  <p class="apoio">${md(t.apoio)}</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>${nf(r.media_anual_ha)} <small>ha</small></dd></div>
+    ${rec?`<div><dt>já queimou desde 1985</dt><dd>${pf(rec.pct_ja_queimou)}<small>% da terra</small></dd></div><div><dt>queimou 3 vezes ou mais</dt><dd>${pf(rec.pct_3_ou_mais)}<small>% da terra</small></dd></div>`:`<div><dt>pior ano</dt><dd>${r.ano_mais_queimado}</dd></div><div><dt>municípios</dt><dd>${r.n_municipios}</dd></div>`}
+  </dl>
+  ${c?`<div class="oque"><h4>O que queima <span>2016–2025</span></h4>${cob(c)}</div>`:''}
+</article>`;
+}
+function roda(uf,regs,grupos){
+  let h='<div class="tab-wrap"><table class="roda"><thead><tr><th></th>'+M.map(m=>`<th scope="col">${m}</th>`).join('')+'</tr></thead><tbody>';
+  for(const [g,tit] of [['cedo','Fogo cedo'],['tardio','Fogo tardio'],['outro','Outra época']]){
+    const lst=grupos[g]; if(!lst.length) continue;
+    h+=`<tr class="grp"><th colspan="13" scope="colgroup">${tit}</th></tr>`;
+    for(const nome of lst){const r=regs[nome];h+=`<tr><th scope="row"><a href="#${slug(nome)}">${esc(nome)}</a></th>`+M.map(m=>`<td class="${FX[r.faixa_mensal[m]]}"><span>${pf(r.pct_mensal[m])}</span></td>`).join('')+'</tr>';}
+  }
+  return h+'</tbody></table></div>';
+}
+const TIT={cedo:['Fogo cedo','Pico entre junho e setembro.'],tardio:['Fogo tardio','Pico entre outubro e janeiro.'],outro:['Outra época','Pico entre fevereiro e maio.']};
+function render(uf){
+  const E=CAL[uf], est=E.estado, regs=E.regioes, BR=CAL.BR.estado;
+  document.getElementById('t-estado').textContent=UFS[uf];
+  document.getElementById('t-estado-sub').textContent=`${Object.keys(regs).length} ${E.tipo_regiao.startsWith('Regiões de Integração')?'Regiões de Integração':'regiões intermediárias do IBGE'}.`;
+  const pctBR=100*est.media_anual_ha/BR.media_anual_ha;
+  const i=M.indexOf(est.mes_pico);
+  let res=`<div><div class="big">${ML[i]}</div><p>é o mês com mais fogo no estado (${pf(est.pct_mensal[est.mes_pico])}% do ano). Foi o pior mês em ${est.pico_em_quantos_anos.split('/')[0]} de 7 anos.</p></div>
+  <div><div class="big">${ha(est.media_anual_ha).replace(' de hectares','').replace(' hectares','')}</div><p>de hectares queimados por ano, em média. É ${pf(pctBR)}% de todo o fogo do Brasil.</p></div>`;
+  if(uf==='PA'){const P=EX.recorrencia['Pará'],C=EX.cobertura['Pará'];res+=`<div><p style="margin:0 0 .6rem"><strong>${pf(P.pct_ja_queimou)}%</strong> do território já queimou desde 1985. <strong>O que queima</strong> nos últimos 10 anos:</p>${cob(C)}</div>`;}
+  else res+=`<div><p style="margin:0 0 .6rem"><strong>Ano a ano</strong> (mil hectares)</p>${anos(est.anual_ha)}</div>`;
+  document.getElementById('resumo').innerHTML=res;
+  const fogo=Object.keys(regs).filter(n=>regs[n].media_anual_ha>=1000);
+  const pouco=Object.keys(regs).filter(n=>regs[n].media_anual_ha<1000);
+  const ord=l=>l.sort((a,b)=>regs[b].media_anual_ha-regs[a].media_anual_ha);
+  const grupos={cedo:[],tardio:[],outro:[]}; fogo.forEach(n=>grupos[grupo(regs[n])].push(n)); Object.values(grupos).forEach(ord);
+  document.getElementById('roda-sub').textContent='Regiões mês a mês. Toque no nome para ir à ficha.';
+  document.getElementById('roda-tab').innerHTML=fogo.length?roda(uf,regs,grupos):'<p class="nota">Nenhuma região deste estado passa de mil hectares queimados por ano.</p>';
+  document.getElementById('roda-nota').textContent=pouco.length?`Com menos de mil hectares por ano e fora da roda: ${pouco.join(', ')}.`:'';
+  const all={cedo:[],tardio:[],outro:[]}; Object.keys(regs).forEach(n=>all[grupo(regs[n])].push(n)); Object.values(all).forEach(ord);
+  document.getElementById('grupos').innerHTML=Object.entries(all).filter(([g,l])=>l.length).map(([g,l])=>`<section aria-labelledby="g-${g}"><div class="sec-cab"><h2 id="g-${g}">${TIT[g][0]}</h2><p>${TIT[g][1]}</p></div><div class="grade">${l.map(n=>card(uf,n,regs[n])).join('')}</div></section>`).join('');
+  document.title=`Almanaque do Fogo · ${UFS[uf]}`;
+}
+function anos(a){const e=Object.entries(a),mx=Math.max(...e.map(x=>x[1]));return '<div class="barras">'+e.map(([y,v])=>`<div title="${y}: ${nf(v)} ha"><span style="height:${Math.max(2,100*v/mx)}%"></span><small>${String(y).slice(2)}</small></div>`).join('')+'</div>';}
+(async()=>{
+  [CAL,EX]=await Promise.all([fetch('calendario_fogo_BR.json').then(r=>r.json()),fetch('extras_PA.json').then(r=>r.json())]);
+  const sel=document.getElementById('uf');
+  sel.innerHTML=Object.keys(UFS).sort((a,b)=>UFS[a].localeCompare(UFS[b],'pt')).map(u=>`<option value="${u}">${UFS[u]}</option>`).join('');
+  let uf='PA'; const h=location.hash.slice(1).toUpperCase(); if(UFS[h]) uf=h;
+  else{try{const s=localStorage.getItem('uf');if(UFS[s])uf=s;}catch(e){}}
+  sel.value=uf; render(uf);
+  sel.addEventListener('change',()=>{const u=sel.value;try{localStorage.setItem('uf',u)}catch(e){};history.replaceState(null,'','#'+u.toLowerCase());render(u);window.scrollTo({top:0});});
+  addEventListener('hashchange',()=>{const u=location.hash.slice(1).toUpperCase();if(UFS[u]){sel.value=u;render(u);}});
+})();
+</script>

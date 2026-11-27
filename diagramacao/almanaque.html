@@ -1,0 +1,334 @@
+<title>Almanaque do Fogo do Pará</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: almanaque de bolso — capa curta, a "roda do fogo" (12 regiões × 12 meses) como peça central, depois uma ficha por região em duas colunas no desktop e uma no celular. */
+:root{
+  --papel:#ECEDE7; --folha:#F7F7F3; --tinta:#1B1E1A; --tinta-2:#4C524A; --linha:#C9CCC2;
+  --rio:#1F4D45;
+  --r1:#DADCD2; --r2:#E6B449; --r3:#D4652A; --r4:#8C2114; --r-txt-claro:#FFF8F0; --r-txt-escuro:#1B1E1A;
+  --c-pasto:#C7AE4C; --c-flor:#2E6A3D; --c-alag:#3F8CA2; --c-campo:#9DB463; --c-cerr:#8A7434; --c-mos:#D29A6D; --c-lav:#E3D37A; --c-out:#9A9D95;
+  --f-tit:"Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
+  --f-txt:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-num:"IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --papel:#131512; --folha:#1C1F1B; --tinta:#E9EAE3; --tinta-2:#A7ADA3; --linha:#353A33; --rio:#7FC2B2;
+  --r1:#272A25; --r2:#8A6A1E; --r3:#9E3C16; --r4:#FF7B45; --r-txt-claro:#FFF6EE; --r-txt-escuro:#E9EAE3;
+  --c-pasto:#B79E3F; --c-flor:#4C9A5E; --c-alag:#5AA6BC; --c-campo:#97AF5B; --c-cerr:#A48C45; --c-mos:#C98F62; --c-lav:#CFC06A; --c-out:#7D8079;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --papel:#131512; --folha:#1C1F1B; --tinta:#E9EAE3; --tinta-2:#A7ADA3; --linha:#353A33; --rio:#7FC2B2;
+  --r1:#272A25; --r2:#8A6A1E; --r3:#9E3C16; --r4:#FF7B45; --r-txt-claro:#FFF6EE; --r-txt-escuro:#E9EAE3;
+  --c-pasto:#B79E3F; --c-flor:#4C9A5E; --c-alag:#5AA6BC; --c-campo:#97AF5B; --c-cerr:#A48C45; --c-mos:#C98F62; --c-lav:#CFC06A; --c-out:#7D8079;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.6 var(--f-txt);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 3rem}
+.pag{max-width:1120px;margin:0 auto}
+h1,h2,h3,h4{font-family:var(--f-tit);text-wrap:balance;margin:0;line-height:1.05}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--r3);outline-offset:2px}
+strong{font-weight:700}
+
+/* capa */
+.capa{padding-block:3.5rem 2rem;display:grid;gap:1.5rem;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;border-bottom:2px solid var(--tinta)}
+.capa .selo{font:500 .8rem/1 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:var(--rio);margin:0 0 1rem}
+.capa h1{font-size:clamp(2.6rem,8vw,5.6rem);font-weight:800;letter-spacing:-.02em}
+.capa h1 span{display:block;color:var(--r3)}
+.capa .sub{margin:0;font-size:1.15rem;max-width:38ch;color:var(--tinta-2)}
+.capa .sub strong{color:var(--tinta)}
+@media (max-width:760px){.capa{grid-template-columns:1fr;padding-block:2.5rem 1.5rem}}
+
+/* seções */
+section{padding-block:2.5rem 1rem}
+.sec-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1.5rem;margin-bottom:1.25rem}
+.sec-cab h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+.sec-cab p{margin:0;max-width:60ch;color:var(--tinta-2)}
+.texto{max-width:66ch}
+.texto p{margin:0 0 1rem}
+
+/* legenda */
+.legenda{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.legenda li{display:flex;align-items:center;gap:.5rem}
+.legenda i{width:1.4rem;height:1rem;border-radius:2px;display:inline-block}
+.legenda small{color:var(--tinta-2);font-family:var(--f-num);font-size:.78rem}
+
+/* roda do fogo */
+.tab-wrap{overflow-x:auto;background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:.75rem}
+.roda{border-collapse:separate;border-spacing:3px;width:100%;min-width:640px;font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.roda thead th{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2);font-weight:500;padding:.25rem 0}
+.roda tbody th{font:700 .95rem/1.2 var(--f-txt);text-align:left;padding-right:.75rem;white-space:nowrap}
+.roda tbody th a{text-decoration:none;border-bottom:1px solid var(--linha)}
+.roda tbody th a:hover{border-color:var(--tinta)}
+.roda tr.grp th{font:500 .72rem/1 var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:var(--rio);padding:.9rem 0 .3rem}
+.roda td{height:2.1rem;text-align:center;font-size:.74rem;border-radius:3px}
+td.r1,li.r1{background:var(--r1);color:var(--tinta-2)}
+td.r2,li.r2{background:var(--r2);color:var(--r-txt-escuro)}
+td.r3,li.r3{background:var(--r3);color:var(--r-txt-claro)}
+td.r4,li.r4{background:var(--r4);color:var(--r-txt-claro)}
+.legenda .r1{background:var(--r1);border:1px solid var(--linha)}.legenda .r2{background:var(--r2)}.legenda .r3{background:var(--r3)}.legenda .r4{background:var(--r4)}
+.nota{font-size:.88rem;color:var(--tinta-2);margin:.75rem 0 0}
+
+/* Pará inteiro */
+.para{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.para > div{background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:1.1rem 1.2rem;min-width:0}
+.para .big{font:800 clamp(2.2rem,5vw,3rem)/1 var(--f-tit);color:var(--r3)}
+.para p{margin:.4rem 0 0;font-size:.98rem}
+@media (max-width:760px){.para{grid-template-columns:1fr}}
+
+/* fichas por região */
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+@media (max-width:860px){.grade{grid-template-columns:1fr}}
+.regiao{background:var(--folha);border:1px solid var(--linha);border-radius:6px;padding:1.25rem 1.25rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;min-width:0;scroll-margin-top:1rem}
+.rg-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem;border-bottom:1px solid var(--linha);padding-bottom:.6rem}
+.rg-cab h3{font-size:1.7rem;font-weight:800}
+.pico{margin:0;font-family:var(--f-num);font-size:.8rem;color:var(--tinta-2);text-align:right}
+.pico b{color:var(--r3);font-size:.95rem;letter-spacing:.02em}
+.pico span{display:block}
+.ano{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.ano li{border-radius:3px;padding:.35rem 0 .3rem;text-align:center;display:flex;flex-direction:column;gap:.1rem;min-width:0}
+.ano .m{font-size:.62rem;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+.ano .p{font-size:.72rem}
+.lead{margin:0;font-size:1.06rem}
+.apoio{margin:0;color:var(--tinta-2);font-size:.98rem}
+.fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:0;border-block:1px solid var(--linha);padding-block:.7rem}
+.fatos div{min-width:0}
+.fatos dt{font:500 .68rem/1.25 var(--f-num);text-transform:uppercase;letter-spacing:.06em;color:var(--tinta-2)}
+.fatos dd{margin:.2rem 0 0;font:800 1.45rem/1.1 var(--f-tit);font-variant-numeric:tabular-nums}
+.fatos small{font:500 .72rem var(--f-num);color:var(--tinta-2);margin-left:.15rem}
+.oque h4{font:500 .7rem/1 var(--f-num);text-transform:uppercase;letter-spacing:.08em;color:var(--tinta-2);margin-bottom:.45rem}
+.oque h4 span{opacity:.7;margin-left:.4rem}
+.cob{display:flex;height:.85rem;border-radius:3px;overflow:hidden;gap:2px}
+.cob span{display:block;min-width:2px}
+.cob-leg{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.92rem}
+.cob-leg li{display:flex;align-items:center;gap:.4rem}
+.cob-leg i{width:.8rem;height:.8rem;border-radius:2px;display:inline-block}
+.cob-leg b{font-family:var(--f-num);font-size:.85rem;font-weight:500}
+.c-pasto{background:var(--c-pasto)}.c-flor{background:var(--c-flor)}.c-alag{background:var(--c-alag)}.c-campo{background:var(--c-campo)}.c-cerr{background:var(--c-cerr)}.c-mos{background:var(--c-mos)}.c-lav{background:var(--c-lav)}.c-out{background:var(--c-out)}
+.mun{margin:0;font-size:.92rem;color:var(--tinta-2)}
+.mun span{font-weight:700;color:var(--tinta)}
+@media (max-width:420px){.ano .m{font-size:.55rem}.ano .p{font-size:.62rem}.fatos dd{font-size:1.2rem}}
+
+.guajara{background:var(--folha);border:1px dashed var(--linha);border-radius:6px;padding:1rem 1.2rem;margin-top:1.25rem;max-width:66ch}
+.guajara h3{font-size:1.3rem;margin-bottom:.35rem}
+.guajara p{margin:0}
+
+footer.fontes{margin-top:3rem;border-top:2px solid var(--tinta);padding-top:1.25rem;font-size:.9rem;color:var(--tinta-2);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 2rem}
+footer.fontes h2{font-size:1.1rem;color:var(--tinta);margin-bottom:.4rem}
+footer.fontes p{margin:0 0 .5rem}
+@media (max-width:760px){footer.fontes{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.roda td{transition:transform .15s}.roda td:hover{transform:scale(1.08)}}
+</style>
+
+<div class="pag">
+<header class="capa">
+  <div>
+    <p class="selo">Pará · 12 regiões de integração · 2019–2025</p>
+    <h1>Almanaque<span>do Fogo</span></h1>
+  </div>
+  <p class="sub">Em que mês o fogo costuma chegar em cada canto do Pará, quantas vezes a terra já queimou e o que queima. <strong>Para se preparar antes da época do fogo.</strong></p>
+</header>
+
+<section aria-labelledby="ler">
+  <div class="sec-cab"><h2 id="ler">Como ler</h2></div>
+  <div class="texto">
+    <p>O Pará não tem uma época de fogo só. No sul e no sudoeste, a terra seca primeiro e o fogo chega em <strong>agosto e setembro</strong>. No norte, no nordeste e no Marajó, a chuva demora mais a ir embora e o fogo vem depois, de <strong>outubro a dezembro</strong>, às vezes chegando a janeiro.</p>
+    <p>Cada quadradinho é um mês. O número é a parte do fogo do ano que cai naquele mês, em média de 2019 a 2025. A cor diz o tamanho do risco:</p>
+  </div>
+  <ul class="legenda">
+    <li><i class="r4"></i>muito alto <small>20% ou mais</small></li>
+    <li><i class="r3"></i>alto <small>10 a 20%</small></li>
+    <li><i class="r2"></i>atenção <small>4 a 10%</small></li>
+    <li><i class="r1"></i>baixo <small>menos de 4%</small></li>
+  </ul>
+</section>
+
+<section aria-labelledby="roda">
+  <div class="sec-cab"><h2 id="roda">A roda do fogo</h2><p>As 11 regiões com fogo, mês a mês. Toque no nome para ir à ficha da região.</p></div>
+  <div class="tab-wrap"><table class="roda"><thead><tr><th></th><th scope="col">jan</th><th scope="col">fev</th><th scope="col">mar</th><th scope="col">abr</th><th scope="col">mai</th><th scope="col">jun</th><th scope="col">jul</th><th scope="col">ago</th><th scope="col">set</th><th scope="col">out</th><th scope="col">nov</th><th scope="col">dez</th></tr></thead><tbody><tr class="grp"><th colspan="13" scope="colgroup">Fogo cedo</th></tr><tr><th scope="row"><a href="#araguaia">Araguaia</a></th><td class="r1"><span>0,2</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>0,4</span></td><td class="r1"><span>1,2</span></td><td class="r1"><span>2,6</span></td><td class="r4"><span>22</span></td><td class="r4"><span>52</span></td><td class="r3"><span>18</span></td><td class="r1"><span>2,8</span></td><td class="r1"><span>0,4</span></td></tr><tr><th scope="row"><a href="#tapajos">Tapajós</a></th><td class="r1"><span>0,3</span></td><td class="r1"><span>0,3</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>0,5</span></td><td class="r1"><span>3,8</span></td><td class="r4"><span>37</span></td><td class="r4"><span>32</span></td><td class="r3"><span>19</span></td><td class="r2"><span>5,2</span></td><td class="r1"><span>1,2</span></td></tr><tr><th scope="row"><a href="#xingu">Xingu</a></th><td class="r2"><span>4</span></td><td class="r1"><span>1,2</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>1,8</span></td><td class="r4"><span>25</span></td><td class="r4"><span>28</span></td><td class="r3"><span>17</span></td><td class="r3"><span>14</span></td><td class="r2"><span>7,2</span></td></tr><tr><th scope="row"><a href="#carajas">Carajás</a></th><td class="r1"><span>0,8</span></td><td class="r1"><span>0,8</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,3</span></td><td class="r1"><span>2,4</span></td><td class="r2"><span>5,5</span></td><td class="r2"><span>6</span></td><td class="r3"><span>16</span></td><td class="r4"><span>42</span></td><td class="r3"><span>16</span></td><td class="r2"><span>8,9</span></td><td class="r1"><span>1,7</span></td></tr><tr class="grp"><th colspan="13" scope="colgroup">Fogo tardio</th></tr><tr><th scope="row"><a href="#baixoamazonas">Baixo Amazonas</a></th><td class="r2"><span>8,2</span></td><td class="r2"><span>4</span></td><td class="r1"><span>0,7</span></td><td class="r1"><span>0,3</span></td><td class="r1"><span>0,3</span></td><td class="r1"><span>0,4</span></td><td class="r1"><span>1,2</span></td><td class="r1"><span>2,3</span></td><td class="r3"><span>11</span></td><td class="r4"><span>29</span></td><td class="r4"><span>24</span></td><td class="r3"><span>18</span></td></tr><tr><th scope="row"><a href="#marajo">Marajó</a></th><td class="r1"><span>3,9</span></td><td class="r1"><span>0,4</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,7</span></td><td class="r1"><span>2</span></td><td class="r2"><span>9,1</span></td><td class="r3"><span>19</span></td><td class="r4"><span>28</span></td><td class="r4"><span>25</span></td><td class="r3"><span>12</span></td></tr><tr><th scope="row"><a href="#lagodetucurui">Lago de Tucuruí</a></th><td class="r2"><span>4,5</span></td><td class="r1"><span>2,3</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>1,5</span></td><td class="r1"><span>2,8</span></td><td class="r2"><span>8,4</span></td><td class="r3"><span>17</span></td><td class="r4"><span>23</span></td><td class="r4"><span>30</span></td><td class="r2"><span>9,8</span></td></tr><tr><th scope="row"><a href="#tocantins">Tocantins</a></th><td class="r2"><span>7</span></td><td class="r1"><span>1,5</span></td><td class="r1"><span>0,4</span></td><td class="r1"><span>0,3</span></td><td class="r1"><span>0,7</span></td><td class="r1"><span>3,8</span></td><td class="r2"><span>5</span></td><td class="r2"><span>6,3</span></td><td class="r3"><span>14</span></td><td class="r4"><span>20</span></td><td class="r4"><span>26</span></td><td class="r3"><span>15</span></td></tr><tr><th scope="row"><a href="#riocapim">Rio Capim</a></th><td class="r2"><span>5,9</span></td><td class="r1"><span>2,3</span></td><td class="r1"><span>0,5</span></td><td class="r1"><span>0,5</span></td><td class="r1"><span>0,4</span></td><td class="r1"><span>1,7</span></td><td class="r1"><span>2</span></td><td class="r1"><span>3,5</span></td><td class="r3"><span>11</span></td><td class="r4"><span>21</span></td><td class="r4"><span>30</span></td><td class="r4"><span>20</span></td></tr><tr><th scope="row"><a href="#riocaete">Rio Caeté</a></th><td class="r2"><span>8,1</span></td><td class="r1"><span>2</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,2</span></td><td class="r1"><span>1,1</span></td><td class="r2"><span>4,5</span></td><td class="r3"><span>17</span></td><td class="r4"><span>36</span></td><td class="r4"><span>31</span></td></tr><tr><th scope="row"><a href="#guama">Guamá</a></th><td class="r2"><span>5,2</span></td><td class="r1"><span>3,3</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0</span></td><td class="r1"><span>0,1</span></td><td class="r1"><span>0,7</span></td><td class="r1"><span>1,4</span></td><td class="r1"><span>3,2</span></td><td class="r2"><span>9</span></td><td class="r4"><span>21</span></td><td class="r4"><span>26</span></td><td class="r4"><span>30</span></td></tr></tbody></table></div>
+  <p class="nota">Guajará (região metropolitana de Belém) queima muito pouco, cerca de 300 hectares por ano, e fica fora da roda.</p>
+</section>
+
+<section aria-labelledby="pa">
+  <div class="sec-cab"><h2 id="pa">O Pará inteiro</h2></div>
+  <div class="para">
+    <div><div class="big">25%</div><p>do território já pegou fogo pelo menos uma vez de 1985 a 2025.</p></div>
+    <div><div class="big">11%</div><p>queimou 3 vezes ou mais nesses 41 anos. É onde o fogo volta.</p></div>
+    <div><p style="margin:0 0 .6rem"><strong>O que queima</strong> nos últimos 10 anos: pasto 44%, floresta 27%.</p><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:43.8" title="pasto: 44%"></span><span class="c-flor" style="flex:26.8" title="floresta: 27%"></span><span class="c-alag" style="flex:10.1" title="campo alagado: 10%"></span><span class="c-campo" style="flex:9.9" title="campo natural: 9,9%"></span><span class="c-mos" style="flex:5.4" title="mosaico de roça e pasto: 5,4%"></span><span class="c-cerr" style="flex:3.1" title="cerrado (savana): 3,1%"></span><span class="c-lav" style="flex:0.9" title="lavoura: 0,9%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>44%</b></li><li><i class="c-flor"></i>floresta <b>27%</b></li><li><i class="c-alag"></i>campo alagado <b>10%</b></li></ul></div>
+  </div>
+</section>
+
+<section aria-labelledby="cedo">
+  <div class="sec-cab"><h2 id="cedo">Fogo cedo: agosto e setembro</h2><p>Sul e sudoeste do Pará.</p></div>
+  <div class="grade">
+<article class="regiao" id="araguaia">
+  <header class="rg-cab"><h3>Araguaia</h3><p class="pico">pico em <b>setembro</b><span>pior mês em 6 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r1" title="janeiro: 0,2% do fogo do ano"><span class="m">jan</span><span class="p">0,2</span></li><li class="r1" title="fevereiro: 0,2% do fogo do ano"><span class="m">fev</span><span class="p">0,2</span></li><li class="r1" title="março: 0,1% do fogo do ano"><span class="m">mar</span><span class="p">0,1</span></li><li class="r1" title="abril: 0,2% do fogo do ano"><span class="m">abr</span><span class="p">0,2</span></li><li class="r1" title="maio: 0,4% do fogo do ano"><span class="m">mai</span><span class="p">0,4</span></li><li class="r1" title="junho: 1,2% do fogo do ano"><span class="m">jun</span><span class="p">1,2</span></li><li class="r1" title="julho: 2,6% do fogo do ano"><span class="m">jul</span><span class="p">2,6</span></li><li class="r4" title="agosto: 22% do fogo do ano"><span class="m">ago</span><span class="p">22</span></li><li class="r4" title="setembro: 52% do fogo do ano"><span class="m">set</span><span class="p">52</span></li><li class="r3" title="outubro: 18% do fogo do ano"><span class="m">out</span><span class="p">18</span></li><li class="r1" title="novembro: 2,8% do fogo do ano"><span class="m">nov</span><span class="p">2,8</span></li><li class="r1" title="dezembro: 0,4% do fogo do ano"><span class="m">dez</span><span class="p">0,4</span></li></ol>
+  <p class="lead"><strong>O mês mais perigoso é setembro.</strong> Só ele junta metade de todo o fogo do ano (52%), e foi o pior mês em 6 de cada 7 anos. Agosto (22%) e outubro (18%) completam a época. De novembro a julho o fogo é raro.</p>
+  <p class="apoio">É a região que mais queima no Pará: em média 1 milhão de hectares por ano, e quase 3 milhões em 2024. São Félix do Xingu, Cumaru do Norte e Ourilândia do Norte são os municípios com mais área queimada.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>1.028.697 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>58<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>36<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:47.6" title="pasto: 48%"></span><span class="c-flor" style="flex:31.5" title="floresta: 32%"></span><span class="c-campo" style="flex:10.4" title="campo natural: 10%"></span><span class="c-cerr" style="flex:3.8" title="cerrado (savana): 3,8%"></span><span class="c-mos" style="flex:3.3" title="mosaico de roça e pasto: 3,3%"></span><span class="c-alag" style="flex:2.3" title="campo alagado: 2,3%"></span><span class="c-lav" style="flex:1.0" title="lavoura: 1%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>48%</b></li><li><i class="c-flor"></i>floresta <b>32%</b></li><li><i class="c-campo"></i>campo natural <b>10%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> São Félix do Xingu, Cumaru do Norte, Ourilândia do Norte. <span>Onde o fogo mais volta:</span> Santa Maria das Barreiras, Bannach, Santana do Araguaia.</p>
+</article>
+<article class="regiao" id="tapajos">
+  <header class="rg-cab"><h3>Tapajós</h3><p class="pico">pico em <b>agosto</b><span>pior mês em 5 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r1" title="janeiro: 0,3% do fogo do ano"><span class="m">jan</span><span class="p">0,3</span></li><li class="r1" title="fevereiro: 0,3% do fogo do ano"><span class="m">fev</span><span class="p">0,3</span></li><li class="r1" title="março: 0,1% do fogo do ano"><span class="m">mar</span><span class="p">0,1</span></li><li class="r1" title="abril: 0% do fogo do ano"><span class="m">abr</span><span class="p">0</span></li><li class="r1" title="maio: 0,2% do fogo do ano"><span class="m">mai</span><span class="p">0,2</span></li><li class="r1" title="junho: 0,5% do fogo do ano"><span class="m">jun</span><span class="p">0,5</span></li><li class="r1" title="julho: 3,8% do fogo do ano"><span class="m">jul</span><span class="p">3,8</span></li><li class="r4" title="agosto: 37% do fogo do ano"><span class="m">ago</span><span class="p">37</span></li><li class="r4" title="setembro: 32% do fogo do ano"><span class="m">set</span><span class="p">32</span></li><li class="r3" title="outubro: 19% do fogo do ano"><span class="m">out</span><span class="p">19</span></li><li class="r2" title="novembro: 5,2% do fogo do ano"><span class="m">nov</span><span class="p">5,2</span></li><li class="r1" title="dezembro: 1,2% do fogo do ano"><span class="m">dez</span><span class="p">1,2</span></li></ol>
+  <p class="lead"><strong>O fogo chega cedo, em agosto</strong> (37% do ano), e segue forte em setembro (32%) e outubro (19%). Agosto foi o pior mês em 5 de 7 anos. Novembro ainda pede atenção.</p>
+  <p class="apoio">Média de 413 mil hectares por ano, com 1,2 milhão em 2024. Novo Progresso, Itaituba e Jacareacanga lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>412.749 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>14<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>5,4<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:58.2" title="pasto: 58%"></span><span class="c-flor" style="flex:24.3" title="floresta: 24%"></span><span class="c-cerr" style="flex:8.0" title="cerrado (savana): 8%"></span><span class="c-mos" style="flex:7.3" title="mosaico de roça e pasto: 7,3%"></span><span class="c-campo" style="flex:1.5" title="campo natural: 1,5%"></span><span class="c-alag" style="flex:0.5" title="campo alagado: 0,5%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>58%</b></li><li><i class="c-flor"></i>floresta <b>24%</b></li><li><i class="c-cerr"></i>cerrado (savana) <b>8%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Novo Progresso, Itaituba, Jacareacanga. <span>Onde o fogo mais volta:</span> Novo Progresso, Rurópolis, Trairão.</p>
+</article>
+<article class="regiao" id="xingu">
+  <header class="rg-cab"><h3>Xingu</h3><p class="pico">pico em <b>setembro</b><span>pior mês em 3 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 4% do fogo do ano"><span class="m">jan</span><span class="p">4</span></li><li class="r1" title="fevereiro: 1,2% do fogo do ano"><span class="m">fev</span><span class="p">1,2</span></li><li class="r1" title="março: 0,2% do fogo do ano"><span class="m">mar</span><span class="p">0,2</span></li><li class="r1" title="abril: 0,1% do fogo do ano"><span class="m">abr</span><span class="p">0,1</span></li><li class="r1" title="maio: 0,1% do fogo do ano"><span class="m">mai</span><span class="p">0,1</span></li><li class="r1" title="junho: 0,2% do fogo do ano"><span class="m">jun</span><span class="p">0,2</span></li><li class="r1" title="julho: 1,8% do fogo do ano"><span class="m">jul</span><span class="p">1,8</span></li><li class="r4" title="agosto: 25% do fogo do ano"><span class="m">ago</span><span class="p">25</span></li><li class="r4" title="setembro: 28% do fogo do ano"><span class="m">set</span><span class="p">28</span></li><li class="r3" title="outubro: 17% do fogo do ano"><span class="m">out</span><span class="p">17</span></li><li class="r3" title="novembro: 14% do fogo do ano"><span class="m">nov</span><span class="p">14</span></li><li class="r2" title="dezembro: 7,2% do fogo do ano"><span class="m">dez</span><span class="p">7,2</span></li></ol>
+  <p class="lead"><strong>Agosto e setembro são os meses mais perigosos</strong> (25% e 28%), mas o fogo aqui dura mais que no Araguaia: outubro e novembro ainda são altos, e dezembro e janeiro pedem atenção.</p>
+  <p class="apoio">Média de 536 mil hectares por ano, mais de 1 milhão em 2024. Altamira responde pela maior parte, seguida de Pacajá e Uruará.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>536.187 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>15<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>4,6<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:57.9" title="pasto: 58%"></span><span class="c-flor" style="flex:24.2" title="floresta: 24%"></span><span class="c-mos" style="flex:10.3" title="mosaico de roça e pasto: 10%"></span><span class="c-cerr" style="flex:3.6" title="cerrado (savana): 3,6%"></span><span class="c-alag" style="flex:2.1" title="campo alagado: 2,1%"></span><span class="c-campo" style="flex:1.3" title="campo natural: 1,3%"></span><span class="c-lav" style="flex:0.5" title="lavoura: 0,5%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>58%</b></li><li><i class="c-flor"></i>floresta <b>24%</b></li><li><i class="c-mos"></i>mosaico de roça e pasto <b>10%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Altamira, Pacajá, Uruará. <span>Onde o fogo mais volta:</span> Placas, Pacajá, Uruará.</p>
+</article>
+<article class="regiao" id="carajas">
+  <header class="rg-cab"><h3>Carajás</h3><p class="pico">pico em <b>setembro</b><span>pior mês em 4 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r1" title="janeiro: 0,8% do fogo do ano"><span class="m">jan</span><span class="p">0,8</span></li><li class="r1" title="fevereiro: 0,8% do fogo do ano"><span class="m">fev</span><span class="p">0,8</span></li><li class="r1" title="março: 0,1% do fogo do ano"><span class="m">mar</span><span class="p">0,1</span></li><li class="r1" title="abril: 0,3% do fogo do ano"><span class="m">abr</span><span class="p">0,3</span></li><li class="r1" title="maio: 2,4% do fogo do ano"><span class="m">mai</span><span class="p">2,4</span></li><li class="r2" title="junho: 5,5% do fogo do ano"><span class="m">jun</span><span class="p">5,5</span></li><li class="r2" title="julho: 6% do fogo do ano"><span class="m">jul</span><span class="p">6</span></li><li class="r3" title="agosto: 16% do fogo do ano"><span class="m">ago</span><span class="p">16</span></li><li class="r4" title="setembro: 42% do fogo do ano"><span class="m">set</span><span class="p">42</span></li><li class="r3" title="outubro: 16% do fogo do ano"><span class="m">out</span><span class="p">16</span></li><li class="r2" title="novembro: 8,9% do fogo do ano"><span class="m">nov</span><span class="p">8,9</span></li><li class="r1" title="dezembro: 1,7% do fogo do ano"><span class="m">dez</span><span class="p">1,7</span></li></ol>
+  <p class="lead"><strong>Setembro é o pico</strong> (42% do ano). A época começa mais cedo que nas outras regiões: junho e julho já pedem atenção, agosto e outubro são altos, e novembro ainda tem fogo.</p>
+  <p class="apoio">Média de 95 mil hectares por ano. Marabá, Parauapebas e Canaã dos Carajás lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>94.904 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>57<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>24<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:63.1" title="pasto: 63%"></span><span class="c-flor" style="flex:25.6" title="floresta: 26%"></span><span class="c-campo" style="flex:5.2" title="campo natural: 5,2%"></span><span class="c-mos" style="flex:3.9" title="mosaico de roça e pasto: 3,9%"></span><span class="c-alag" style="flex:0.9" title="campo alagado: 0,9%"></span><span class="c-lav" style="flex:0.9" title="lavoura: 0,9%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>63%</b></li><li><i class="c-flor"></i>floresta <b>26%</b></li><li><i class="c-campo"></i>campo natural <b>5,2%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Marabá, Parauapebas, Canaã dos Carajás. <span>Onde o fogo mais volta:</span> Curionópolis, Brejo Grande do Araguaia, Eldorado do Carajás.</p>
+</article>
+  </div>
+</section>
+
+<section aria-labelledby="tardio">
+  <div class="sec-cab"><h2 id="tardio">Fogo tardio: outubro a dezembro</h2><p>Norte, nordeste e Marajó.</p></div>
+  <div class="grade">
+<article class="regiao" id="baixoamazonas">
+  <header class="rg-cab"><h3>Baixo Amazonas</h3><p class="pico">pico em <b>outubro</b><span>pior mês em 6 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 8,2% do fogo do ano"><span class="m">jan</span><span class="p">8,2</span></li><li class="r2" title="fevereiro: 4% do fogo do ano"><span class="m">fev</span><span class="p">4</span></li><li class="r1" title="março: 0,7% do fogo do ano"><span class="m">mar</span><span class="p">0,7</span></li><li class="r1" title="abril: 0,3% do fogo do ano"><span class="m">abr</span><span class="p">0,3</span></li><li class="r1" title="maio: 0,3% do fogo do ano"><span class="m">mai</span><span class="p">0,3</span></li><li class="r1" title="junho: 0,4% do fogo do ano"><span class="m">jun</span><span class="p">0,4</span></li><li class="r1" title="julho: 1,2% do fogo do ano"><span class="m">jul</span><span class="p">1,2</span></li><li class="r1" title="agosto: 2,3% do fogo do ano"><span class="m">ago</span><span class="p">2,3</span></li><li class="r3" title="setembro: 11% do fogo do ano"><span class="m">set</span><span class="p">11</span></li><li class="r4" title="outubro: 29% do fogo do ano"><span class="m">out</span><span class="p">29</span></li><li class="r4" title="novembro: 24% do fogo do ano"><span class="m">nov</span><span class="p">24</span></li><li class="r3" title="dezembro: 18% do fogo do ano"><span class="m">dez</span><span class="p">18</span></li></ol>
+  <p class="lead"><strong>Outubro é o mês mais perigoso</strong> (29%), e foi o pior mês em 6 de 7 anos. Novembro (24%) vem logo atrás, e o fogo segue em dezembro (18%) e chega a janeiro e fevereiro.</p>
+  <p class="apoio">Média de 389 mil hectares por ano; o pior ano foi 2023, com mais de 1 milhão. Oriximiná, Óbidos e Prainha lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>389.074 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>11<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>4,5<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-campo" style="flex:42.2" title="campo natural: 42%"></span><span class="c-flor" style="flex:24.3" title="floresta: 24%"></span><span class="c-pasto" style="flex:17.3" title="pasto: 17%"></span><span class="c-alag" style="flex:8.4" title="campo alagado: 8,4%"></span><span class="c-mos" style="flex:4.5" title="mosaico de roça e pasto: 4,5%"></span><span class="c-cerr" style="flex:2.7" title="cerrado (savana): 2,7%"></span><span class="c-lav" style="flex:0.6" title="lavoura: 0,6%"></span></div><ul class="cob-leg"><li><i class="c-campo"></i>campo natural <b>42%</b></li><li><i class="c-flor"></i>floresta <b>24%</b></li><li><i class="c-pasto"></i>pasto <b>17%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Oriximiná, Óbidos, Prainha. <span>Onde o fogo mais volta:</span> Monte Alegre, Curuá, Mojuí dos Campos.</p>
+</article>
+<article class="regiao" id="marajo">
+  <header class="rg-cab"><h3>Marajó</h3><p class="pico">pico em <b>outubro</b><span>pior mês em 5 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r1" title="janeiro: 3,9% do fogo do ano"><span class="m">jan</span><span class="p">3,9</span></li><li class="r1" title="fevereiro: 0,4% do fogo do ano"><span class="m">fev</span><span class="p">0,4</span></li><li class="r1" title="março: 0% do fogo do ano"><span class="m">mar</span><span class="p">0</span></li><li class="r1" title="abril: 0% do fogo do ano"><span class="m">abr</span><span class="p">0</span></li><li class="r1" title="maio: 0,1% do fogo do ano"><span class="m">mai</span><span class="p">0,1</span></li><li class="r1" title="junho: 0,7% do fogo do ano"><span class="m">jun</span><span class="p">0,7</span></li><li class="r1" title="julho: 2% do fogo do ano"><span class="m">jul</span><span class="p">2</span></li><li class="r2" title="agosto: 9,1% do fogo do ano"><span class="m">ago</span><span class="p">9,1</span></li><li class="r3" title="setembro: 19% do fogo do ano"><span class="m">set</span><span class="p">19</span></li><li class="r4" title="outubro: 28% do fogo do ano"><span class="m">out</span><span class="p">28</span></li><li class="r4" title="novembro: 25% do fogo do ano"><span class="m">nov</span><span class="p">25</span></li><li class="r3" title="dezembro: 12% do fogo do ano"><span class="m">dez</span><span class="p">12</span></li></ol>
+  <p class="lead"><strong>Outubro e novembro são os meses mais perigosos</strong> (28% e 25%). Setembro e dezembro são altos e agosto já pede atenção.</p>
+  <p class="apoio">Média de 241 mil hectares por ano; o pior ano foi 2023. Portel, Ponta de Pedras e Muaná lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>241.103 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>13<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>5,5<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-alag" style="flex:73.9" title="campo alagado: 74%"></span><span class="c-pasto" style="flex:10.6" title="pasto: 11%"></span><span class="c-flor" style="flex:10.2" title="floresta: 10%"></span><span class="c-mos" style="flex:3.4" title="mosaico de roça e pasto: 3,4%"></span><span class="c-campo" style="flex:1.5" title="campo natural: 1,5%"></span></div><ul class="cob-leg"><li><i class="c-alag"></i>campo alagado <b>74%</b></li><li><i class="c-pasto"></i>pasto <b>11%</b></li><li><i class="c-flor"></i>floresta <b>10%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Portel, Ponta de Pedras, Muaná. <span>Onde o fogo mais volta:</span> Santa Cruz do Arari, Ponta de Pedras, Cachoeira do Arari.</p>
+</article>
+<article class="regiao" id="lagodetucurui">
+  <header class="rg-cab"><h3>Lago de Tucuruí</h3><p class="pico">pico em <b>novembro</b><span>pior mês em 4 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 4,5% do fogo do ano"><span class="m">jan</span><span class="p">4,5</span></li><li class="r1" title="fevereiro: 2,3% do fogo do ano"><span class="m">fev</span><span class="p">2,3</span></li><li class="r1" title="março: 0,1% do fogo do ano"><span class="m">mar</span><span class="p">0,1</span></li><li class="r1" title="abril: 0,1% do fogo do ano"><span class="m">abr</span><span class="p">0,1</span></li><li class="r1" title="maio: 0,2% do fogo do ano"><span class="m">mai</span><span class="p">0,2</span></li><li class="r1" title="junho: 1,5% do fogo do ano"><span class="m">jun</span><span class="p">1,5</span></li><li class="r1" title="julho: 2,8% do fogo do ano"><span class="m">jul</span><span class="p">2,8</span></li><li class="r2" title="agosto: 8,4% do fogo do ano"><span class="m">ago</span><span class="p">8,4</span></li><li class="r3" title="setembro: 17% do fogo do ano"><span class="m">set</span><span class="p">17</span></li><li class="r4" title="outubro: 23% do fogo do ano"><span class="m">out</span><span class="p">23</span></li><li class="r4" title="novembro: 30% do fogo do ano"><span class="m">nov</span><span class="p">30</span></li><li class="r2" title="dezembro: 9,8% do fogo do ano"><span class="m">dez</span><span class="p">9,8</span></li></ol>
+  <p class="lead"><strong>Novembro é o pico</strong> (31%), com outubro logo antes (23%). A época vai de agosto a janeiro.</p>
+  <p class="apoio">Média de 66 mil hectares por ano. Novo Repartimento, Goianésia do Pará e Breu Branco lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>65.747 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>45<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>14<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:76.7" title="pasto: 77%"></span><span class="c-flor" style="flex:15.0" title="floresta: 15%"></span><span class="c-mos" style="flex:5.2" title="mosaico de roça e pasto: 5,2%"></span><span class="c-lav" style="flex:1.2" title="lavoura: 1,2%"></span><span class="c-alag" style="flex:1.1" title="campo alagado: 1,1%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>77%</b></li><li><i class="c-flor"></i>floresta <b>15%</b></li><li><i class="c-mos"></i>mosaico de roça e pasto <b>5,2%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Novo Repartimento, Goianésia do Pará, Breu Branco. <span>Onde o fogo mais volta:</span> Breu Branco, Goianésia do Pará, Nova Ipixuna.</p>
+</article>
+<article class="regiao" id="tocantins">
+  <header class="rg-cab"><h3>Tocantins</h3><p class="pico">pico em <b>novembro</b><span>pior mês em 2 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 7% do fogo do ano"><span class="m">jan</span><span class="p">7</span></li><li class="r1" title="fevereiro: 1,5% do fogo do ano"><span class="m">fev</span><span class="p">1,5</span></li><li class="r1" title="março: 0,4% do fogo do ano"><span class="m">mar</span><span class="p">0,4</span></li><li class="r1" title="abril: 0,3% do fogo do ano"><span class="m">abr</span><span class="p">0,3</span></li><li class="r1" title="maio: 0,7% do fogo do ano"><span class="m">mai</span><span class="p">0,7</span></li><li class="r1" title="junho: 3,8% do fogo do ano"><span class="m">jun</span><span class="p">3,8</span></li><li class="r2" title="julho: 5% do fogo do ano"><span class="m">jul</span><span class="p">5</span></li><li class="r2" title="agosto: 6,3% do fogo do ano"><span class="m">ago</span><span class="p">6,3</span></li><li class="r3" title="setembro: 14% do fogo do ano"><span class="m">set</span><span class="p">14</span></li><li class="r4" title="outubro: 20% do fogo do ano"><span class="m">out</span><span class="p">20</span></li><li class="r4" title="novembro: 26% do fogo do ano"><span class="m">nov</span><span class="p">26</span></li><li class="r3" title="dezembro: 15% do fogo do ano"><span class="m">dez</span><span class="p">15</span></li></ol>
+  <p class="lead"><strong>Novembro é o pico</strong> (26%), mas a época é a mais longa do Pará: começa a pedir atenção em julho e só termina em janeiro.</p>
+  <p class="apoio">Média de 112 mil hectares por ano. Moju, Cametá e Tailândia lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>112.347 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>39<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>13<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-flor" style="flex:32.2" title="floresta: 32%"></span><span class="c-pasto" style="flex:31.9" title="pasto: 32%"></span><span class="c-alag" style="flex:25.4" title="campo alagado: 25%"></span><span class="c-mos" style="flex:5.3" title="mosaico de roça e pasto: 5,3%"></span><span class="c-campo" style="flex:3.0" title="campo natural: 3%"></span><span class="c-lav" style="flex:1.7" title="lavoura: 1,7%"></span></div><ul class="cob-leg"><li><i class="c-flor"></i>floresta <b>32%</b></li><li><i class="c-pasto"></i>pasto <b>32%</b></li><li><i class="c-alag"></i>campo alagado <b>25%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Moju, Cametá, Tailândia. <span>Onde o fogo mais volta:</span> Tailândia, Moju, Cametá.</p>
+</article>
+<article class="regiao" id="riocapim">
+  <header class="rg-cab"><h3>Rio Capim</h3><p class="pico">pico em <b>novembro</b><span>pior mês em 2 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 5,9% do fogo do ano"><span class="m">jan</span><span class="p">5,9</span></li><li class="r1" title="fevereiro: 2,3% do fogo do ano"><span class="m">fev</span><span class="p">2,3</span></li><li class="r1" title="março: 0,5% do fogo do ano"><span class="m">mar</span><span class="p">0,5</span></li><li class="r1" title="abril: 0,5% do fogo do ano"><span class="m">abr</span><span class="p">0,5</span></li><li class="r1" title="maio: 0,4% do fogo do ano"><span class="m">mai</span><span class="p">0,4</span></li><li class="r1" title="junho: 1,7% do fogo do ano"><span class="m">jun</span><span class="p">1,7</span></li><li class="r1" title="julho: 2% do fogo do ano"><span class="m">jul</span><span class="p">2</span></li><li class="r1" title="agosto: 3,5% do fogo do ano"><span class="m">ago</span><span class="p">3,5</span></li><li class="r3" title="setembro: 11% do fogo do ano"><span class="m">set</span><span class="p">11</span></li><li class="r4" title="outubro: 21% do fogo do ano"><span class="m">out</span><span class="p">21</span></li><li class="r4" title="novembro: 30% do fogo do ano"><span class="m">nov</span><span class="p">30</span></li><li class="r4" title="dezembro: 20% do fogo do ano"><span class="m">dez</span><span class="p">20</span></li></ol>
+  <p class="lead"><strong>De outubro a dezembro o risco é muito alto</strong>, com pico em novembro (30%). Setembro é alto e janeiro ainda pede atenção.</p>
+  <p class="apoio">Média de 147 mil hectares por ano, chegando a 402 mil em 2024. Nova Esperança do Piriá, Paragominas e Ulianópolis lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>146.574 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>55<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>18<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:45.7" title="pasto: 46%"></span><span class="c-flor" style="flex:43.5" title="floresta: 44%"></span><span class="c-mos" style="flex:6.9" title="mosaico de roça e pasto: 6,9%"></span><span class="c-lav" style="flex:3.5" title="lavoura: 3,5%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>46%</b></li><li><i class="c-flor"></i>floresta <b>44%</b></li><li><i class="c-mos"></i>mosaico de roça e pasto <b>6,9%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Nova Esperança do Piriá, Paragominas, Ulianópolis. <span>Onde o fogo mais volta:</span> Abel Figueiredo, Garrafão do Norte, Capitão Poço.</p>
+</article>
+<article class="regiao" id="riocaete">
+  <header class="rg-cab"><h3>Rio Caeté</h3><p class="pico">pico em <b>novembro</b><span>pior mês em 3 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 8,1% do fogo do ano"><span class="m">jan</span><span class="p">8,1</span></li><li class="r1" title="fevereiro: 2% do fogo do ano"><span class="m">fev</span><span class="p">2</span></li><li class="r1" title="março: 0% do fogo do ano"><span class="m">mar</span><span class="p">0</span></li><li class="r1" title="abril: 0% do fogo do ano"><span class="m">abr</span><span class="p">0</span></li><li class="r1" title="maio: 0% do fogo do ano"><span class="m">mai</span><span class="p">0</span></li><li class="r1" title="junho: 0,1% do fogo do ano"><span class="m">jun</span><span class="p">0,1</span></li><li class="r1" title="julho: 0,2% do fogo do ano"><span class="m">jul</span><span class="p">0,2</span></li><li class="r1" title="agosto: 1,1% do fogo do ano"><span class="m">ago</span><span class="p">1,1</span></li><li class="r2" title="setembro: 4,5% do fogo do ano"><span class="m">set</span><span class="p">4,5</span></li><li class="r3" title="outubro: 17% do fogo do ano"><span class="m">out</span><span class="p">17</span></li><li class="r4" title="novembro: 36% do fogo do ano"><span class="m">nov</span><span class="p">36</span></li><li class="r4" title="dezembro: 31% do fogo do ano"><span class="m">dez</span><span class="p">31</span></li></ol>
+  <p class="lead"><strong>O fogo é de fim de ano:</strong> novembro (36%) e dezembro (31%) juntam dois terços de tudo o que queima. Outubro é alto e janeiro ainda pede atenção.</p>
+  <p class="apoio">Média de 43 mil hectares por ano. Cachoeira do Piriá, Viseu e Bragança lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>42.588 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>43<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>13<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:67.1" title="pasto: 67%"></span><span class="c-flor" style="flex:24.8" title="floresta: 25%"></span><span class="c-alag" style="flex:3.6" title="campo alagado: 3,6%"></span><span class="c-mos" style="flex:3.2" title="mosaico de roça e pasto: 3,2%"></span><span class="c-campo" style="flex:0.6" title="campo natural: 0,6%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>67%</b></li><li><i class="c-flor"></i>floresta <b>25%</b></li><li><i class="c-alag"></i>campo alagado <b>3,6%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> Cachoeira do Piriá, Viseu, Bragança. <span>Onde o fogo mais volta:</span> Cachoeira do Piriá, Bonito, Peixe-Boi.</p>
+</article>
+<article class="regiao" id="guama">
+  <header class="rg-cab"><h3>Guamá</h3><p class="pico">pico em <b>dezembro</b><span>pior mês em 4 de 7 anos</span></p></header>
+  <ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)"><li class="r2" title="janeiro: 5,2% do fogo do ano"><span class="m">jan</span><span class="p">5,2</span></li><li class="r1" title="fevereiro: 3,3% do fogo do ano"><span class="m">fev</span><span class="p">3,3</span></li><li class="r1" title="março: 0% do fogo do ano"><span class="m">mar</span><span class="p">0</span></li><li class="r1" title="abril: 0% do fogo do ano"><span class="m">abr</span><span class="p">0</span></li><li class="r1" title="maio: 0,1% do fogo do ano"><span class="m">mai</span><span class="p">0,1</span></li><li class="r1" title="junho: 0,7% do fogo do ano"><span class="m">jun</span><span class="p">0,7</span></li><li class="r1" title="julho: 1,4% do fogo do ano"><span class="m">jul</span><span class="p">1,4</span></li><li class="r1" title="agosto: 3,2% do fogo do ano"><span class="m">ago</span><span class="p">3,2</span></li><li class="r2" title="setembro: 9% do fogo do ano"><span class="m">set</span><span class="p">9</span></li><li class="r4" title="outubro: 21% do fogo do ano"><span class="m">out</span><span class="p">21</span></li><li class="r4" title="novembro: 26% do fogo do ano"><span class="m">nov</span><span class="p">26</span></li><li class="r4" title="dezembro: 30% do fogo do ano"><span class="m">dez</span><span class="p">30</span></li></ol>
+  <p class="lead"><strong>É a região com o fogo mais tardio:</strong> dezembro é o mês de pico (30%), com outubro e novembro também muito altos. Janeiro ainda pede atenção.</p>
+  <p class="apoio">Média de 17 mil hectares por ano. São Domingos do Capim, São Miguel do Guamá e Maracanã lideram.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>16.997 <small>ha</small></dd></div>
+    <div><dt>já queimou desde 1985</dt><dd>41<small>% da terra</small></dd></div>
+    <div><dt>queimou 3 vezes ou mais</dt><dd>11<small>% da terra</small></dd></div>
+  </dl>
+  <div class="oque"><h4>O que queima <span>2016–2025</span></h4><div class="cob" role="img" aria-label="O que queima"><span class="c-pasto" style="flex:59.2" title="pasto: 59%"></span><span class="c-flor" style="flex:21.3" title="floresta: 21%"></span><span class="c-mos" style="flex:8.8" title="mosaico de roça e pasto: 8,8%"></span><span class="c-alag" style="flex:5.3" title="campo alagado: 5,3%"></span><span class="c-campo" style="flex:2.8" title="campo natural: 2,8%"></span><span class="c-lav" style="flex:1.9" title="lavoura: 1,9%"></span></div><ul class="cob-leg"><li><i class="c-pasto"></i>pasto <b>59%</b></li><li><i class="c-flor"></i>floresta <b>21%</b></li><li><i class="c-mos"></i>mosaico de roça e pasto <b>8,8%</b></li></ul></div>
+  <p class="mun"><span>Onde mais queima:</span> São Domingos do Capim, São Miguel do Guamá, Maracanã. <span>Onde o fogo mais volta:</span> São Domingos do Capim, Santa Maria do Pará, São Miguel do Guamá.</p>
+</article>
+  </div>
+  <div class="guajara"><h3>Guajará</h3><p>Região metropolitana de Belém, com <strong>muito pouco fogo</strong> (cerca de 300 hectares por ano). Quando acontece, é mais em novembro e dezembro. Pela pequena área, o calendário serve só como referência.</p></div>
+</section>
+
+<footer class="fontes">
+  <div>
+    <h2>De onde vêm os números</h2>
+    <p><strong>Calendário:</strong> MapBiomas Monitor do Fogo (Sentinel-2, 10 m), área queimada por mês nos 144 municípios, 2019 a 2025.</p>
+    <p><strong>Quantas vezes já queimou:</strong> MapBiomas Fogo, Coleção 5.1 (Landsat, 30 m), 1985 a 2025.</p>
+    <p><strong>O que queima:</strong> fogo de cada ano cruzado com a cobertura da terra do mesmo ano, MapBiomas Cobertura e Uso, Coleção 11. "Floresta" é fogo em área que ainda era floresta naquele ano.</p>
+  </div>
+  <div>
+    <h2>Regiões e autoria</h2>
+    <p>Regiões de Integração do Pará: Decreto Estadual 1.066/2008, na redação do Decreto 2.146/2022.</p>
+    <p>Organização, análise e texto: Priscila Motta Gadelha Silva, Engenheira Cartógrafa e Agrimensora. Dados abertos do MapBiomas.</p>
+    <p>Os textos descrevem quando e onde o fogo acontece. Não substituem as orientações dos órgãos ambientais e da Defesa Civil.</p>
+  </div>
+</footer>
+</div>

@@ -175,7 +175,7 @@ footer.fontes p{margin:0 0 .5rem}
   <div>
     <h2>De onde vêm os números</h2>
     <p><strong>Calendário:</strong> MapBiomas Monitor do Fogo (Sentinel-2, 10 m), área queimada por mês em todos os municípios do Brasil, 2019 a 2025.</p>
-    <p><strong>Quantas vezes já queimou e o que queima</strong> (por enquanto só no Pará): MapBiomas Fogo Coleção 5.1 (Landsat, 30 m, 1985–2025) cruzado com MapBiomas Cobertura e Uso, Coleção 11.</p>
+    <p><strong>Quantas vezes já queimou:</strong> MapBiomas Fogo Coleção 5.1 (Landsat, 30 m, 1985–2025). <strong>O que queima</strong> (por enquanto só no Pará): o mesmo fogo cruzado com MapBiomas Cobertura e Uso, Coleção 11.</p>
   </div>
   <div>
     <h2>Regiões e autoria</h2>
@@ -220,7 +220,7 @@ function textoAuto(nome,r){
 function card(uf,nome,r){
   const pouco=r.media_anual_ha<1000;
   const t=(uf==='PA'&&EX.textos[nome])?EX.textos[nome]:textoAuto(nome,r);
-  const rec=uf==='PA'?EX.recorrencia[nome]:null, c=uf==='PA'?EX.cobertura[nome]:null;
+  const rec=(uf==='PA'&&EX.recorrencia[nome])||r.recorrencia||null, c=uf==='PA'?EX.cobertura[nome]:null;
   const i=M.indexOf(r.mes_pico),n=r.pico_em_quantos_anos.split('/')[0];
   return `<article class="regiao" id="${slug(nome)}">
   <header class="rg-cab"><h3>${esc(nome)}</h3><p class="pico">pico em <b>${ML[i]}</b><span>pior mês em ${n} de 7 anos</span></p></header>
@@ -254,7 +254,7 @@ function render(uf){
   let res=`<div><div class="big">${ML[i]}</div><p>é o mês com mais fogo no estado (${pf(est.pct_mensal[est.mes_pico])}% do ano). Foi o pior mês em ${est.pico_em_quantos_anos.split('/')[0]} de 7 anos.</p></div>
   <div><div class="big">${ha(est.media_anual_ha).replace(' de hectares','').replace(' hectares','')}</div><p>de hectares queimados por ano, em média. É ${pf(pctBR)}% de todo o fogo do Brasil.</p></div>`;
   if(uf==='PA'){const P=EX.recorrencia['Pará'],C=EX.cobertura['Pará'];res+=`<div><p style="margin:0 0 .6rem"><strong>${pf(P.pct_ja_queimou)}%</strong> do território já queimou desde 1985. <strong>O que queima</strong> nos últimos 10 anos:</p>${cob(C)}</div>`;}
-  else res+=`<div><p style="margin:0 0 .6rem"><strong>Ano a ano</strong> (mil hectares)</p>${anos(est.anual_ha)}</div>`;
+  else res+=`<div><p style="margin:0 0 .6rem"><strong>${pf(est.recorrencia.pct_ja_queimou)}%</strong> do território já queimou desde 1985, e ${pf(est.recorrencia.pct_3_ou_mais)}% queimou 3 vezes ou mais. <strong>Ano a ano</strong> (mil hectares):</p>${anos(est.anual_ha)}</div>`;
   document.getElementById('resumo').innerHTML=res;
   const fogo=Object.keys(regs).filter(n=>regs[n].media_anual_ha>=1000);
   const pouco=Object.keys(regs).filter(n=>regs[n].media_anual_ha<1000);

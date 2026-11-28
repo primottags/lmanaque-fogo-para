@@ -1,0 +1,441 @@
+cod_uf,classe_id,classe,area_queimada_ha_2019_2025
+11,3,Formação Florestal,955050.57
+11,4,Formação Savânica,77041.85
+11,6,Floresta Alagável,137272.1
+11,9,Silvicultura,24.01
+11,11,Campo Alagado e Área Pantanosa,727710.12
+11,12,Formação Campestre,269767.26
+11,15,Pastagem,2805268.67
+11,19,Lavoura Temporária,175150.24
+11,21,Mosaico de Usos,2962.0
+11,24,Área Urbanizada,216.47
+11,25,Outras Áreas não Vegetadas,5842.12
+11,29,Afloramento Rochoso,29483.95
+11,30,Mineração,9.24
+11,31,Aquicultura,0.09
+11,33,"Rio, Lago e Oceano",557.74
+11,75,Usina Fotovoltaica (beta),15.08
+12,3,Formação Florestal,353138.24
+12,4,Formação Savânica,263.29
+12,6,Floresta Alagável,4280.32
+12,11,Campo Alagado e Área Pantanosa,1520.2
+12,12,Formação Campestre,2467.16
+12,15,Pastagem,1357125.88
+12,19,Lavoura Temporária,3610.81
+12,24,Área Urbanizada,284.68
+12,25,Outras Áreas não Vegetadas,5104.21
+12,33,"Rio, Lago e Oceano",44.48
+13,3,Formação Florestal,1243494.19
+13,4,Formação Savânica,8319.64
+13,6,Floresta Alagável,609034.98
+13,11,Campo Alagado e Área Pantanosa,353907.25
+13,12,Formação Campestre,765580.23
+13,15,Pastagem,4051647.17
+13,19,Lavoura Temporária,2188.94
+13,24,Área Urbanizada,214.3
+13,25,Outras Áreas não Vegetadas,3841.94
+13,29,Afloramento Rochoso,1335.54
+13,30,Mineração,0.35
+13,33,"Rio, Lago e Oceano",3420.37
+14,3,Formação Florestal,957632.8
+14,4,Formação Savânica,7674.23
+14,6,Floresta Alagável,124393.55
+14,9,Silvicultura,7648.31
+14,11,Campo Alagado e Área Pantanosa,1024788.46
+14,12,Formação Campestre,5708542.97
+14,15,Pastagem,578073.22
+14,19,Lavoura Temporária,57418.23
+14,24,Área Urbanizada,247.2
+14,25,Outras Áreas não Vegetadas,681.5
+14,29,Afloramento Rochoso,124436.07
+14,30,Mineração,2.14
+14,33,"Rio, Lago e Oceano",2185.05
+14,36,Lavoura Perene,208.65
+15,3,Formação Florestal,5704780.88
+15,4,Formação Savânica,478933.03
+15,5,Mangue,321.62
+15,6,Floresta Alagável,515857.88
+15,9,Silvicultura,19015.21
+15,11,Campo Alagado e Área Pantanosa,1875813.72
+15,12,Formação Campestre,1534731.5
+15,15,Pastagem,10739052.51
+15,19,Lavoura Temporária,260757.65
+15,21,Mosaico de Usos,7067.61
+15,23,"Praia, Duna e Areal",11.89
+15,24,Área Urbanizada,363.41
+15,25,Outras Áreas não Vegetadas,16422.74
+15,29,Afloramento Rochoso,440200.91
+15,30,Mineração,502.9
+15,31,Aquicultura,0.27
+15,32,Apicum,396.61
+15,33,"Rio, Lago e Oceano",2100.36
+15,36,Lavoura Perene,12573.79
+16,3,Formação Florestal,19716.87
+16,4,Formação Savânica,334.93
+16,5,Mangue,981.98
+16,6,Floresta Alagável,144535.89
+16,9,Silvicultura,12587.21
+16,11,Campo Alagado e Área Pantanosa,1612813.81
+16,12,Formação Campestre,55476.4
+16,15,Pastagem,42527.02
+16,19,Lavoura Temporária,26478.63
+16,24,Área Urbanizada,11.25
+16,25,Outras Áreas não Vegetadas,1562.45
+16,29,Afloramento Rochoso,0.0
+16,30,Mineração,3.58
+16,33,"Rio, Lago e Oceano",231.55
+17,3,Formação Florestal,791515.23
+17,4,Formação Savânica,5354367.44
+17,6,Floresta Alagável,24165.92
+17,9,Silvicultura,9109.32
+17,11,Campo Alagado e Área Pantanosa,4720405.34
+17,12,Formação Campestre,1426339.51
+17,15,Pastagem,1410641.29
+17,19,Lavoura Temporária,400285.87
+17,21,Mosaico de Usos,164330.51
+17,23,"Praia, Duna e Areal",0.09
+17,24,Área Urbanizada,111.37
+17,25,Outras Áreas não Vegetadas,8244.29
+17,29,Afloramento Rochoso,50384.82
+17,30,Mineração,95.38
+17,33,"Rio, Lago e Oceano",220.09
+21,3,Formação Florestal,2082407.14
+21,4,Formação Savânica,4598654.87
+21,5,Mangue,2461.19
+21,6,Floresta Alagável,59219.59
+21,9,Silvicultura,27109.23
+21,11,Campo Alagado e Área Pantanosa,586379.37
+21,12,Formação Campestre,570224.74
+21,15,Pastagem,3009759.78
+21,19,Lavoura Temporária,185896.91
+21,21,Mosaico de Usos,543025.3
+21,23,"Praia, Duna e Areal",23.21
+21,24,Área Urbanizada,339.78
+21,25,Outras Áreas não Vegetadas,12309.11
+21,29,Afloramento Rochoso,1402.88
+21,30,Mineração,165.39
+21,32,Apicum,9988.4
+21,33,"Rio, Lago e Oceano",1689.31
+21,36,Lavoura Perene,1.7
+21,50,Restinga Herbácea,1680.97
+22,3,Formação Florestal,214005.89
+22,4,Formação Savânica,7083980.59
+22,9,Silvicultura,9404.16
+22,11,Campo Alagado e Área Pantanosa,23767.08
+22,12,Formação Campestre,28256.53
+22,15,Pastagem,138476.29
+22,19,Lavoura Temporária,113974.06
+22,21,Mosaico de Usos,268457.81
+22,23,"Praia, Duna e Areal",1.52
+22,24,Área Urbanizada,224.83
+22,25,Outras Áreas não Vegetadas,4683.43
+22,29,Afloramento Rochoso,4707.92
+22,30,Mineração,7.92
+22,33,"Rio, Lago e Oceano",39.19
+22,36,Lavoura Perene,15.55
+22,50,Restinga Herbácea,253.33
+22,75,Usina Fotovoltaica (beta),65.69
+23,3,Formação Florestal,4287.92
+23,4,Formação Savânica,497576.1
+23,5,Mangue,0.09
+23,9,Silvicultura,0.09
+23,12,Formação Campestre,45.68
+23,15,Pastagem,65377.72
+23,19,Lavoura Temporária,7079.8
+23,21,Mosaico de Usos,39707.55
+23,23,"Praia, Duna e Areal",0.54
+23,24,Área Urbanizada,246.94
+23,25,Outras Áreas não Vegetadas,241.21
+23,29,Afloramento Rochoso,8.19
+23,30,Mineração,25.99
+23,33,"Rio, Lago e Oceano",20.11
+23,36,Lavoura Perene,1275.93
+23,50,Restinga Herbácea,11.15
+23,75,Usina Fotovoltaica (beta),474.1
+24,3,Formação Florestal,182.45
+24,4,Formação Savânica,50020.28
+24,5,Mangue,2.67
+24,11,Campo Alagado e Área Pantanosa,31.12
+24,12,Formação Campestre,138.19
+24,15,Pastagem,10983.21
+24,19,Lavoura Temporária,9225.62
+24,21,Mosaico de Usos,9918.28
+24,23,"Praia, Duna e Areal",3.03
+24,24,Área Urbanizada,39.96
+24,25,Outras Áreas não Vegetadas,32.27
+24,29,Afloramento Rochoso,0.09
+24,30,Mineração,0.62
+24,32,Apicum,44.45
+24,33,"Rio, Lago e Oceano",5.51
+24,36,Lavoura Perene,548.33
+24,50,Restinga Herbácea,22.71
+24,75,Usina Fotovoltaica (beta),1.16
+25,3,Formação Florestal,306.25
+25,4,Formação Savânica,139065.56
+25,5,Mangue,2.13
+25,11,Campo Alagado e Área Pantanosa,72.05
+25,12,Formação Campestre,50.6
+25,15,Pastagem,19655.08
+25,19,Lavoura Temporária,5640.87
+25,21,Mosaico de Usos,10053.5
+25,24,Área Urbanizada,104.49
+25,25,Outras Áreas não Vegetadas,28.07
+25,32,Apicum,12.33
+25,33,"Rio, Lago e Oceano",2.93
+25,36,Lavoura Perene,0.18
+25,75,Usina Fotovoltaica (beta),7.81
+26,3,Formação Florestal,802.43
+26,4,Formação Savânica,67491.61
+26,9,Silvicultura,1.51
+26,11,Campo Alagado e Área Pantanosa,97.19
+26,12,Formação Campestre,42.44
+26,15,Pastagem,21318.86
+26,19,Lavoura Temporária,4783.26
+26,21,Mosaico de Usos,14710.63
+26,24,Área Urbanizada,169.54
+26,25,Outras Áreas não Vegetadas,100.72
+26,30,Mineração,4.17
+26,32,Apicum,2.04
+26,33,"Rio, Lago e Oceano",2.57
+26,36,Lavoura Perene,281.65
+27,3,Formação Florestal,68.43
+27,4,Formação Savânica,1585.76
+27,11,Campo Alagado e Área Pantanosa,411.2
+27,15,Pastagem,6925.06
+27,19,Lavoura Temporária,13528.04
+27,21,Mosaico de Usos,3390.32
+27,23,"Praia, Duna e Areal",0.09
+27,24,Área Urbanizada,8.46
+27,25,Outras Áreas não Vegetadas,2.74
+27,33,"Rio, Lago e Oceano",14.26
+27,50,Restinga Herbácea,1.23
+28,3,Formação Florestal,335.84
+28,4,Formação Savânica,2337.63
+28,5,Mangue,1.67
+28,9,Silvicultura,15.46
+28,11,Campo Alagado e Área Pantanosa,685.34
+28,12,Formação Campestre,233.21
+28,15,Pastagem,6962.57
+28,19,Lavoura Temporária,1034.16
+28,21,Mosaico de Usos,4045.13
+28,23,"Praia, Duna e Areal",14.15
+28,24,Área Urbanizada,1.4
+28,25,Outras Áreas não Vegetadas,7.38
+28,29,Afloramento Rochoso,3.95
+28,30,Mineração,0.17
+28,32,Apicum,0.18
+28,33,"Rio, Lago e Oceano",5.01
+28,49,Restinga Arbórea,0.09
+28,50,Restinga Herbácea,7.02
+29,3,Formação Florestal,39169.41
+29,4,Formação Savânica,2963835.33
+29,5,Mangue,0.17
+29,9,Silvicultura,4793.23
+29,11,Campo Alagado e Área Pantanosa,55734.15
+29,12,Formação Campestre,276158.67
+29,15,Pastagem,230027.9
+29,19,Lavoura Temporária,104870.72
+29,21,Mosaico de Usos,262257.35
+29,23,"Praia, Duna e Areal",80.66
+29,24,Área Urbanizada,265.67
+29,25,Outras Áreas não Vegetadas,11809.31
+29,29,Afloramento Rochoso,486.24
+29,30,Mineração,15.65
+29,31,Aquicultura,0.0
+29,32,Apicum,12.37
+29,33,"Rio, Lago e Oceano",327.74
+29,36,Lavoura Perene,9837.41
+29,49,Restinga Arbórea,112.47
+29,50,Restinga Herbácea,7196.21
+29,75,Usina Fotovoltaica (beta),20.03
+31,3,Formação Florestal,114486.99
+31,4,Formação Savânica,549606.9
+31,9,Silvicultura,65635.09
+31,11,Campo Alagado e Área Pantanosa,55711.01
+31,12,Formação Campestre,278537.25
+31,15,Pastagem,489791.58
+31,19,Lavoura Temporária,234800.45
+31,21,Mosaico de Usos,222289.36
+31,24,Área Urbanizada,259.52
+31,25,Outras Áreas não Vegetadas,4444.5
+31,29,Afloramento Rochoso,125599.62
+31,30,Mineração,1137.82
+31,33,"Rio, Lago e Oceano",385.12
+31,36,Lavoura Perene,4811.45
+31,75,Usina Fotovoltaica (beta),19.28
+32,3,Formação Florestal,1337.09
+32,4,Formação Savânica,40.46
+32,5,Mangue,0.17
+32,9,Silvicultura,1897.42
+32,11,Campo Alagado e Área Pantanosa,5790.98
+32,12,Formação Campestre,1746.27
+32,15,Pastagem,18206.77
+32,19,Lavoura Temporária,1175.14
+32,21,Mosaico de Usos,6480.24
+32,23,"Praia, Duna e Areal",6.67
+32,24,Área Urbanizada,32.58
+32,25,Outras Áreas não Vegetadas,99.36
+32,29,Afloramento Rochoso,1012.01
+32,32,Apicum,28.35
+32,33,"Rio, Lago e Oceano",8.59
+32,36,Lavoura Perene,668.89
+32,49,Restinga Arbórea,20.46
+32,50,Restinga Herbácea,335.13
+33,3,Formação Florestal,3595.81
+33,4,Formação Savânica,0.83
+33,5,Mangue,0.25
+33,9,Silvicultura,28.27
+33,11,Campo Alagado e Área Pantanosa,5852.12
+33,12,Formação Campestre,1534.82
+33,15,Pastagem,93555.22
+33,19,Lavoura Temporária,14955.68
+33,21,Mosaico de Usos,39880.1
+33,23,"Praia, Duna e Areal",7.49
+33,24,Área Urbanizada,176.96
+33,25,Outras Áreas não Vegetadas,523.45
+33,29,Afloramento Rochoso,568.72
+33,30,Mineração,3.73
+33,32,Apicum,44.86
+33,33,"Rio, Lago e Oceano",27.59
+33,49,Restinga Arbórea,56.34
+33,50,Restinga Herbácea,94.15
+35,3,Formação Florestal,71355.14
+35,4,Formação Savânica,8065.85
+35,5,Mangue,1.23
+35,9,Silvicultura,14683.48
+35,11,Campo Alagado e Área Pantanosa,32818.27
+35,12,Formação Campestre,7291.57
+35,15,Pastagem,89231.26
+35,19,Lavoura Temporária,627909.94
+35,21,Mosaico de Usos,164419.53
+35,24,Área Urbanizada,268.7
+35,25,Outras Áreas não Vegetadas,1301.83
+35,29,Afloramento Rochoso,1036.82
+35,30,Mineração,90.92
+35,33,"Rio, Lago e Oceano",464.44
+35,36,Lavoura Perene,5558.47
+35,49,Restinga Arbórea,1.06
+35,50,Restinga Herbácea,141.81
+35,75,Usina Fotovoltaica (beta),8.59
+41,3,Formação Florestal,7520.45
+41,4,Formação Savânica,21.14
+41,5,Mangue,6.7
+41,9,Silvicultura,15817.64
+41,11,Campo Alagado e Área Pantanosa,105525.16
+41,12,Formação Campestre,2647.49
+41,15,Pastagem,31026.64
+41,19,Lavoura Temporária,59295.34
+41,21,Mosaico de Usos,36569.07
+41,24,Área Urbanizada,36.71
+41,25,Outras Áreas não Vegetadas,265.0
+41,29,Afloramento Rochoso,523.59
+41,30,Mineração,1.14
+41,33,"Rio, Lago e Oceano",82.77
+41,36,Lavoura Perene,216.22
+41,49,Restinga Arbórea,0.08
+42,3,Formação Florestal,1894.02
+42,9,Silvicultura,6964.46
+42,11,Campo Alagado e Área Pantanosa,3379.57
+42,12,Formação Campestre,84458.12
+42,15,Pastagem,16090.63
+42,19,Lavoura Temporária,7716.55
+42,21,Mosaico de Usos,13621.31
+42,24,Área Urbanizada,2.06
+42,25,Outras Áreas não Vegetadas,143.71
+42,29,Afloramento Rochoso,606.33
+42,32,Apicum,1.75
+42,33,"Rio, Lago e Oceano",0.8
+42,49,Restinga Arbórea,107.46
+42,50,Restinga Herbácea,406.5
+43,3,Formação Florestal,2904.61
+43,9,Silvicultura,8399.22
+43,11,Campo Alagado e Área Pantanosa,16634.68
+43,12,Formação Campestre,251970.32
+43,15,Pastagem,1204.73
+43,19,Lavoura Temporária,5584.05
+43,21,Mosaico de Usos,5732.25
+43,23,"Praia, Duna e Areal",12.34
+43,24,Área Urbanizada,0.7
+43,25,Outras Áreas não Vegetadas,327.42
+43,29,Afloramento Rochoso,272.03
+43,30,Mineração,648.19
+43,33,"Rio, Lago e Oceano",4.61
+43,49,Restinga Arbórea,102.65
+43,50,Restinga Herbácea,357.87
+50,3,Formação Florestal,327178.41
+50,4,Formação Savânica,756015.66
+50,9,Silvicultura,9760.72
+50,11,Campo Alagado e Área Pantanosa,995319.27
+50,12,Formação Campestre,3105791.95
+50,15,Pastagem,274880.67
+50,19,Lavoura Temporária,248805.15
+50,21,Mosaico de Usos,134729.68
+50,24,Área Urbanizada,1199.84
+50,25,Outras Áreas não Vegetadas,629.19
+50,29,Afloramento Rochoso,606.33
+50,30,Mineração,16.35
+50,33,"Rio, Lago e Oceano",29545.3
+50,36,Lavoura Perene,14.56
+51,3,Formação Florestal,4400941.08
+51,4,Formação Savânica,5293101.58
+51,6,Floresta Alagável,445998.15
+51,9,Silvicultura,20918.87
+51,11,Campo Alagado e Área Pantanosa,6105967.64
+51,12,Formação Campestre,3491371.28
+51,15,Pastagem,5063432.84
+51,19,Lavoura Temporária,1513609.09
+51,21,Mosaico de Usos,136416.22
+51,24,Área Urbanizada,179.18
+51,25,Outras Áreas não Vegetadas,21925.8
+51,29,Afloramento Rochoso,399453.79
+51,30,Mineração,883.38
+51,33,"Rio, Lago e Oceano",46458.11
+52,3,Formação Florestal,242510.81
+52,4,Formação Savânica,1474453.93
+52,9,Silvicultura,7061.8
+52,11,Campo Alagado e Área Pantanosa,85376.13
+52,12,Formação Campestre,261228.44
+52,15,Pastagem,510599.78
+52,19,Lavoura Temporária,427374.12
+52,21,Mosaico de Usos,225912.72
+52,24,Área Urbanizada,193.15
+52,25,Outras Áreas não Vegetadas,4219.52
+52,29,Afloramento Rochoso,63843.68
+52,30,Mineração,1142.55
+52,33,"Rio, Lago e Oceano",185.37
+52,36,Lavoura Perene,39.07
+53,3,Formação Florestal,4765.97
+53,4,Formação Savânica,77323.17
+53,9,Silvicultura,247.21
+53,11,Campo Alagado e Área Pantanosa,579.01
+53,12,Formação Campestre,4409.75
+53,15,Pastagem,15342.96
+53,19,Lavoura Temporária,4428.66
+53,21,Mosaico de Usos,4523.76
+53,24,Área Urbanizada,97.55
+53,25,Outras Áreas não Vegetadas,808.65
+53,30,Mineração,176.71
+53,33,"Rio, Lago e Oceano",1.03
+53,36,Lavoura Perene,9.98
+BR,3,Formação Florestal,17545384.94
+BR,4,Formação Savânica,29490111.67
+BR,5,Mangue,3779.85
+BR,6,Floresta Alagável,2064758.38
+BR,9,Silvicultura,241121.9
+BR,11,Campo Alagado e Área Pantanosa,18397090.29
+BR,12,Formação Campestre,18129042.36
+BR,15,Pastagem,31097185.32
+BR,19,Lavoura Temporária,4517578.01
+BR,21,Mosaico de Usos,2320500.22
+BR,23,"Praia, Duna e Areal",161.68
+BR,24,Área Urbanizada,5296.71
+BR,25,Outras Áreas não Vegetadas,105601.91
+BR,29,Afloramento Rochoso,1245973.47
+BR,30,Mineração,4934.29
+BR,31,Aquicultura,0.36
+BR,32,Apicum,10531.34
+BR,33,"Rio, Lago e Oceano",88029.99
+BR,36,Lavoura Perene,36061.85
+BR,49,Restinga Arbórea,400.61
+BR,50,Restinga Herbácea,10508.08
+BR,75,Usina Fotovoltaica (beta),611.74

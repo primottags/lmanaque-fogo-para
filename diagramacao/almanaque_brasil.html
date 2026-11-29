@@ -101,6 +101,12 @@ td.r4,li.r4{background:var(--r4);color:var(--r-txt-claro)}
 .fatos small{font:500 .72rem var(--f-num);color:var(--tinta-2);margin-left:.15rem}
 .oque h4{font:500 .7rem/1 var(--f-num);text-transform:uppercase;letter-spacing:.08em;color:var(--tinta-2);margin-bottom:.45rem}
 .oque h4 span{opacity:.7;margin-left:.4rem}
+.mun{margin-top:1rem}
+.mun-busca{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:end;margin-bottom:1.25rem}
+.mun-busca label{font-weight:700;width:100%}
+.mun-busca input{font:700 1.2rem/1.2 var(--f-tit);color:var(--tinta);background:var(--folha);border:2px solid var(--tinta);border-radius:6px;padding:.5rem .75rem;width:min(100%,26rem)}
+.mun-busca .dica{margin:0;color:var(--tinta-2);font-size:.95rem}
+#mun-ficha .regiao{max-width:44rem}
 .cob{display:flex;height:.85rem;border-radius:3px;overflow:hidden;gap:2px}
 .cob span{display:block;min-width:2px}
 .cob-leg{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.92rem}
@@ -163,6 +169,17 @@ footer.fontes p{margin:0 0 .5rem}
   <div class="para" id="resumo"></div>
 </section>
 
+<section aria-labelledby="t-mun" id="sec-mun" hidden>
+  <div class="sec-cab"><h2 id="t-mun">Seu município</h2><p>O calendário de cada município, com os mesmos dados.</p></div>
+  <div class="mun-busca">
+    <label for="mun">Procure seu município</label>
+    <input id="mun" list="mun-lista" autocomplete="off" placeholder="Digite o nome">
+    <datalist id="mun-lista"></datalist>
+    <p class="dica" id="mun-dica"></p>
+  </div>
+  <div id="mun-ficha" aria-live="polite"></div>
+</section>
+
 <section aria-labelledby="roda">
   <div class="sec-cab"><h2 id="roda">A roda do fogo</h2><p id="roda-sub"></p></div>
   <div id="roda-tab"></div>
@@ -198,7 +215,7 @@ const pf=x=>x<10?String(Math.round(x*10)/10).replace('.',','):String(Math.round(
 const nf=x=>Math.round(x).toLocaleString('pt-BR');
 const ha=x=>x>=1e6?(pf(x/1e6)+' milhões de hectares').replace(/^1 milhões/,'1 milhão'):x>=1e3?pf(x/1e3)+' mil hectares':nf(x)+' hectares';
 const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
-let CAL,EX;
+let CAL,EX;const MUN={};
 
 function grupo(r){const i=M.indexOf(r.mes_pico);return i>=5&&i<=8?'cedo':(i>=9||i===0)?'tardio':'outro';}
 function listaMeses(r,f){return M.filter(m=>r.faixa_mensal[m]===f);}
@@ -206,6 +223,40 @@ function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada
 function cob(d){const e=Object.entries(d);return `<div class="cob" role="img" aria-label="O que queima">${e.filter(([k,v])=>v>=.5).map(([k,v])=>`<span class="${COR[k]||'c-out'}" style="flex:${v}" title="${esc(k)}: ${pf(v)}%"></span>`).join('')}</div><ul class="cob-leg">${e.slice(0,3).map(([k,v])=>`<li><i class="${COR[k]||'c-out'}"></i>${esc(k)} <b>${pf(v)}%</b></li>`).join('')}</ul>`;}
 function juntar(l){l=l.map(m=>ML[M.indexOf(m)]);return l.length>1?l.slice(0,-1).join(', ')+' e '+l.at(-1):l[0];}
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function mcard(uf,m){
+  const reg=CAL[uf].regioes[m.regiao]||{}, c=(uf==='PA'&&EX.cobertura[m.regiao])||reg.cobertura||null;
+  const i=M.indexOf(m.mes_pico),n=m.pico_em_quantos_anos.split('/')[0],p=m.pct_mensal[m.mes_pico];
+  const ma=listaMeses(m,'muito alto').filter(x=>x!==m.mes_pico),al=listaMeses(m,'alto'),at=listaMeses(m,'atenção');
+  let lead=`**O mês mais perigoso é ${ML[i]}** (${pf(p)}% do fogo do ano), e foi o pior mês em ${n} de 7 anos.`;
+  if(ma.length) lead+=` ${cap(juntar(ma))} também ${ma.length>1?'têm':'tem'} risco muito alto.`;
+  if(al.length) lead+=` ${cap(juntar(al))} ${al.length>1?'têm':'tem'} risco alto.`;
+  if(at.length) lead+=` ${cap(juntar(at))} ${at.length>1?'pedem':'pede'} atenção.`;
+  const rec=m.recorrencia;
+  return `<article class="regiao">
+  <header class="rg-cab"><h3>${esc(m.nome)}</h3><p class="pico">pico em <b>${ML[i]}</b><span>pior mês em ${n} de 7 anos</span></p></header>
+  ${ano(m)}
+  ${m.media_anual_ha<100?'<p class="aviso">Município com pouco fogo: o calendário serve só como referência. Veja também a região.</p>':''}
+  <p class="lead">${md(lead)}</p>
+  <p class="apoio">Em média, ${ha(m.media_anual_ha)} queimados por ano; o pior ano foi ${m.ano_mais_queimado}. Faz parte da região <a href="#${slug(m.regiao)}" data-reg>${esc(m.regiao)}</a>.</p>
+  <dl class="fatos">
+    <div><dt>queima por ano</dt><dd>${nf(m.media_anual_ha)} <small>ha</small></dd></div>
+    ${rec?`<div><dt>já queimou desde 1985</dt><dd>${pf(rec.pct_ja_queimou)}<small>% da terra</small></dd></div><div><dt>queimou 3 vezes ou mais</dt><dd>${pf(rec.pct_3_ou_mais)}<small>% da terra</small></dd></div>`:`<div><dt>pior ano</dt><dd>${m.ano_mais_queimado}</dd></div>`}
+  </dl>
+  ${c?`<div class="oque"><h4>O que queima na região <span>2016–2025</span></h4>${cob(c)}</div>`:''}
+</article>`;
+}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function prepMun(uf){
+  const sec=document.getElementById('sec-mun'),inp=document.getElementById('mun'),fic=document.getElementById('mun-ficha');
+  const D=MUN[uf]; sec.hidden=!D; fic.innerHTML=''; inp.value='';
+  if(!D) return;
+  const lista=Object.values(D).sort((a,b)=>a.nome.localeCompare(b.nome,'pt'));
+  document.getElementById('mun-lista').innerHTML=lista.map(m=>`<option value="${esc(m.nome)}">`).join('');
+  document.getElementById('mun-dica').textContent=`${lista.length} municípios.`;
+  const mostra=v=>{const m=lista.find(x=>norm(x.nome)===norm(v));if(!m)return false;fic.innerHTML=mcard(uf,m);try{localStorage.setItem('mun-'+uf,m.nome)}catch(e){};return true;};
+  inp.oninput=()=>mostra(inp.value); inp.onchange=()=>{if(!mostra(inp.value)&&inp.value.trim())fic.innerHTML='<p class="nota">Não achei esse nome. Escolha um da lista.</p>';};
+  try{const s=localStorage.getItem('mun-'+uf);if(s){inp.value=s;mostra(s);}}catch(e){}
+}
 function textoAuto(nome,r){
   const i=M.indexOf(r.mes_pico),p=r.pct_mensal[r.mes_pico],n=r.pico_em_quantos_anos.split('/')[0];
   const ma=listaMeses(r,'muito alto').filter(m=>m!==r.mes_pico),al=listaMeses(r,'alto'),at=listaMeses(r,'atenção');
@@ -266,10 +317,11 @@ function render(uf){
   const all={cedo:[],tardio:[],outro:[]}; Object.keys(regs).forEach(n=>all[grupo(regs[n])].push(n)); Object.values(all).forEach(ord);
   document.getElementById('grupos').innerHTML=Object.entries(all).filter(([g,l])=>l.length).map(([g,l])=>`<section aria-labelledby="g-${g}"><div class="sec-cab"><h2 id="g-${g}">${TIT[g][0]}</h2><p>${TIT[g][1]}</p></div><div class="grade">${l.map(n=>card(uf,n,regs[n])).join('')}</div></section>`).join('');
   document.title=`Almanaque do Fogo · ${UFS[uf]}`;
+  prepMun(uf);
 }
 function anos(a){const e=Object.entries(a),mx=Math.max(...e.map(x=>x[1]));return '<div class="barras">'+e.map(([y,v])=>`<div title="${y}: ${nf(v)} ha"><span style="height:${Math.max(2,100*v/mx)}%"></span><small>${String(y).slice(2)}</small></div>`).join('')+'</div>';}
 (async()=>{
-  [CAL,EX]=await Promise.all([fetch('calendario_fogo_BR.json').then(r=>r.json()),fetch('extras_PA.json').then(r=>r.json())]);
+  [CAL,EX,MUN.PA]=await Promise.all([fetch('calendario_fogo_BR.json').then(r=>r.json()),fetch('extras_PA.json').then(r=>r.json()),fetch('municipios_PA.json').then(r=>r.json()).catch(()=>null)]);
   const sel=document.getElementById('uf');
   sel.innerHTML=Object.keys(UFS).sort((a,b)=>UFS[a].localeCompare(UFS[b],'pt')).map(u=>`<option value="${u}">${UFS[u]}</option>`).join('');
   let uf='PA'; const h=location.hash.slice(1).toUpperCase(); if(UFS[h]) uf=h;

@@ -24,14 +24,14 @@ def arv_cerr(x,y,s=1):
 def tufo(x,y,s=1,cor='var(--capim)'):
     return f'<path d="M{x-6*s:.0f} {y} l{3*s:.0f} {-10*s:.0f} l{2*s:.0f} {7*s:.0f} l{2*s:.0f} {-12*s:.0f} l{2*s:.0f} {11*s:.0f} l{3*s:.0f} {-8*s:.0f} l{1*s:.0f} {10*s:.0f}z" fill="{cor}"/>'
 def boi(x,y,s=1):
-    return f'<use href="#boi" x="{x}" y="{y-24*s:.0f}" width="{40*s:.0f}" height="{24*s:.0f}"/>'
+    return f'<use href="#boi" x="{x}" y="{y-25*s:.0f}" width="{40*s:.0f}" height="{25*s:.0f}"/>'
 def cerca(x0,x1,y):
     p=''.join(f'<rect x="{x}" y="{y-12}" width="2.5" height="13" fill="var(--tronco)"/>' for x in range(x0,x1,16))
     return p+f'<rect x="{x0}" y="{y-9}" width="{x1-x0-14}" height="1.6" fill="var(--tronco)"/>'
 def ceu(): return '<rect width="240" height="80" fill="var(--ceu)"/>'
 
 base='''<symbol id="chama" viewBox="0 0 40 50"><path d="M3 50 C-1 34 11 28 9 11 C21 22 29 30 27 17 C38 30 41 41 37 50Z" fill="var(--r4)"/><path d="M9 50 C7 38 15 33 16 21 C24 31 31 36 31 50Z" fill="var(--r3)"/><path d="M16 50 C14 42 20 38 21 31 C26 39 29 44 27 50Z" fill="var(--r2)"/></symbol>
-<symbol id="boi" viewBox="0 0 40 24"><g fill="var(--boi)"><rect x="6" y="6" width="24" height="10" rx="5"/><path d="M14 6 q3-4 7 0z"/><rect x="28" y="3" width="9" height="7" rx="3"/><rect x="9" y="14" width="3" height="10"/><rect x="15" y="14" width="3" height="10"/><rect x="23" y="14" width="3" height="10"/><rect x="27" y="14" width="3" height="10"/><path d="M6 8 q-4 4-3 10" stroke="var(--boi)" stroke-width="1.5" fill="none"/></g></symbol>'''
+<symbol id="boi" viewBox="0 0 48 30"><path d="M7.6 10.4 Q4.8 13.6 5.4 20.4" stroke="var(--boi-sombra)" stroke-width="1.1" fill="none" stroke-linecap="round"/><ellipse cx="5.4" cy="21" rx="0.9" ry="1.7" fill="var(--boi-sombra)"/><g fill="var(--boi-sombra)"><path d="M10.6 18 h2.2 l-.2 8.8 h-1.8z"/><path d="M29.8 18 h2.2 l-.1 8.8 h-1.8z"/></g><g fill="var(--boi)"><path d="M7.2 10.8 Q7.4 7.8 11 7.6 L26.6 7.6 Q29 3.8 32.6 6.2 L38 8.6 L42.6 9.6 Q45 10.6 46 12.8 Q46.3 14.8 44.8 15.2 L41.6 14.9 Q39.6 16.4 37.8 18 Q36.6 19.2 34.6 19.2 Q22 20.4 11.2 19.2 Q7.6 19 7.2 15.6Z"/><path d="M14.4 18.4 h2.3 l-.2 8.4 h-1.8z"/><path d="M33.2 18 h2.3 l-.1 8.8 h-1.8z"/></g><g fill="var(--boi-sombra)"><path d="M41.4 10.4 Q38.6 11.2 37.8 13.6 Q40.2 12.8 42.2 11.4Z"/><path d="M41.8 9.7 Q42 7.4 43.4 6.8 Q42.9 8.6 43.1 9.9Z"/><rect x="10.4" y="26.6" width="2.4" height="1.1"/><rect x="14.3" y="26.6" width="2.4" height="1.1"/><rect x="29.6" y="26.6" width="2.4" height="1.1"/><rect x="33.1" y="26.6" width="2.4" height="1.1"/><circle cx="43.4" cy="11.8" r=".5"/></g></symbol>'''
 
 V={}
 V['floresta']=ceu()+sol(205,20)+fumaca(52,22)+''.join(copa(x,46,10,'var(--c-flor2)') for x in range(-4,250,22))+chama(30,62,.5)+chama(48,62,.6)+chama(66,62,.45)+''.join(copa(x+11,58,11) for x in range(80,250,24))+''.join(copa(x,60,9) for x in range(0,30,20))+f'<rect {L} y="64" width="240" height="16" fill="var(--chao-flor)"/>'

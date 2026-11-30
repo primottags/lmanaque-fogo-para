@@ -126,7 +126,7 @@ td.r4,li.r4{background:var(--r4);color:var(--r-txt-claro)}
 .guajara h3{font-size:1.3rem;margin-bottom:.35rem}
 .guajara p{margin:0}
 
-footer.fontes{margin-top:3rem;border-top:2px solid var(--tinta);padding-top:1.25rem;font-size:.9rem;color:var(--tinta-2);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 2rem}
+footer.fontes{margin-top:3rem;border-top:2px solid var(--tinta);padding-top:1.25rem;font-size:.9rem;color:var(--tinta-2);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 2rem}
 footer.fontes h2{font-size:1.1rem;color:var(--tinta);margin-bottom:.4rem}
 footer.fontes p{margin:0 0 .5rem}
 @media (max-width:760px){footer.fontes{grid-template-columns:1fr}}
@@ -146,6 +146,12 @@ footer.fontes p{margin:0 0 .5rem}
 .capa-ilu{display:block;width:100%;height:clamp(120px,19vw,210px);margin-top:1.5rem;border-radius:6px}
 .rg-ilu{display:block;width:calc(100% + 2.5rem);max-width:none;height:auto;aspect-ratio:4/1;margin:-1.25rem -1.25rem 0;border-radius:6px 6px 0 0}
 .l{filter:drop-shadow(0 -1px 0 rgb(0 0 0 / .14))}
+.clima{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:2rem;align-items:end}
+@media (max-width:760px){.clima{grid-template-columns:1fr;gap:1rem}}
+.barras-br{height:9rem}
+.barras b{font:500 .7rem var(--f-num);color:var(--tinta-2)}
+.extremo{margin:0;font-size:.95rem;color:var(--tinta-2)}
+.extremo strong{color:var(--r4)}
 </style>
 <div class="pag">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -185,6 +191,17 @@ footer.fontes p{margin:0 0 .5rem}
   </ul>
 </section>
 
+<section aria-labelledby="clima">
+  <div class="sec-cab"><h2 id="clima">Fogo e clima</h2><p>Brasil, área queimada por ano (milhões de hectares).</p></div>
+  <div class="clima">
+    <div class="texto"><p>Em <strong>2024</strong>, ano de seca severa em boa parte do país, queimaram <strong>30,9 milhões de hectares</strong>, quase o dobro da média dos outros seis anos (15,8 milhões). Em 67 das 138 regiões, 2024 foi o pior ano da série.</p>
+    <p>Quase todo fogo começa pela mão de alguém, mas é o tempo seco e quente que faz ele crescer e escapar. Com o clima mudando, anos assim tendem a ficar mais frequentes. Saber o mês de risco da sua região é uma forma simples de adaptação: dá para se preparar antes.</p></div>
+    <div class="barras barras-br" role="img" aria-label="Área queimada no Brasil: 2019 17,7; 2020 18,0; 2021 14,1; 2022 16,3; 2023 17,2; 2024 30,9; 2025 11,2 milhões de hectares">
+      <div><b>17,7</b><span style="height:57%"></span><small>19</small></div><div><b>18,0</b><span style="height:58%"></span><small>20</small></div><div><b>14,1</b><span style="height:46%"></span><small>21</small></div><div><b>16,3</b><span style="height:53%"></span><small>22</small></div><div><b>17,2</b><span style="height:56%"></span><small>23</small></div><div><b>30,9</b><span style="height:100%;background:var(--r4)"></span><small>24</small></div><div><b>11,2</b><span style="height:36%"></span><small>25</small></div>
+    </div>
+  </div>
+</section>
+
 <section aria-labelledby="t-estado">
   <div class="sec-cab"><h2 id="t-estado">—</h2><p id="t-estado-sub"></p></div>
   <div class="para" id="resumo"></div>
@@ -220,6 +237,10 @@ footer.fontes p{margin:0 0 .5rem}
     <p>Regiões Geográficas Intermediárias do IBGE (2017). No Pará, Regiões de Integração (Decreto Estadual 1.066/2008, redação do Decreto 2.146/2022).</p>
     <p>Organização, análise e texto: Priscila Motta Gadelha Silva, Engenheira Cartógrafa e Agrimensora. Dados abertos do MapBiomas.</p>
     <p>Os textos descrevem quando e onde o fogo acontece. Não substituem as orientações dos órgãos ambientais e da Defesa Civil.</p>
+  </div>
+  <div>
+    <h2>Limites</h2>
+    <p>O calendário mede área queimada, não focos de calor. Sete anos (2019 a 2025) mostram o padrão, mas um ano fora do comum pesa na média. A recorrência usa Landsat (30 m) e o calendário usa Sentinel-2 (10 m): os números de área das duas fontes não se somam. As faixas de risco (20%, 10% e 4% do fogo do ano) foram escolhidas para separar a época do fogo do resto do ano: um mês com 4% recebe cerca de metade do que receberia se o fogo fosse igual o ano todo (8,3%).</p>
   </div>
 </footer>
 </div>
@@ -295,6 +316,7 @@ function textoAuto(nome,r){
 }
 const ILU={'floresta':'flor','cerrado (savana)':'cerr','pasto':'pasto','campo natural':'campo','campo alagado':'alag','lavoura':'lav','mosaico de roça e pasto':'mos','outros':'out'};
 function ilu(c){if(!c)return '';const k=Object.entries(c).sort((a,b)=>b[1]-a[1])[0][0];return `<svg class="rg-ilu" aria-hidden="true" focusable="false"><use href="#v-${ILU[k]||'out'}"/></svg>`;}
+function extremo(r){const a=r.anual_ha;if(!a||r.media_anual_ha<1000)return '';const y=Object.keys(a).reduce((x,k)=>a[k]>a[x]?k:x);const o=Object.keys(a).filter(k=>k!==y),m=o.reduce((s,k)=>s+a[k],0)/o.length;if(!m)return '';const x=a[y]/m;if(x<1.5)return '';return `<p class="extremo">Ano extremo: em <strong>${y}</strong> queimou <strong>${pf(x)} vezes</strong> a média dos outros anos.</p>`;}
 function card(uf,nome,r){
   const pouco=r.media_anual_ha<1000;
   const t=(uf==='PA'&&EX.textos[nome])?EX.textos[nome]:textoAuto(nome,r);
@@ -307,6 +329,7 @@ function card(uf,nome,r){
   ${pouco?'<p class="aviso">Região com pouco fogo: o calendário serve só como referência.</p>':''}
   <p class="lead">${md(t.lead)}</p>
   <p class="apoio">${md(t.apoio)}</p>
+  ${extremo(r)}
   <dl class="fatos">
     <div><dt>queima por ano</dt><dd>${nf(r.media_anual_ha)} <small>ha</small></dd></div>
     ${rec?`<div><dt>já queimou desde 1985</dt><dd>${pf(rec.pct_ja_queimou)}<small>% da terra</small></dd></div><div><dt>queimou 3 vezes ou mais</dt><dd>${pf(rec.pct_3_ou_mais)}<small>% da terra</small></dd></div>`:`<div><dt>pior ano</dt><dd>${r.ano_mais_queimado}</dd></div><div><dt>municípios</dt><dd>${r.n_municipios}</dd></div>`}

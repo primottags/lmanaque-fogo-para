@@ -153,6 +153,14 @@ footer.fontes p{margin:0 0 .5rem}
 .barras b{font:500 .7rem var(--f-num);color:var(--tinta-2)}
 .extremo{margin:0;font-size:.95rem;color:var(--tinta-2)}
 .extremo strong{color:var(--r4)}
+.explica{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.5rem 2rem;align-items:start;margin-bottom:1rem}
+@media (max-width:600px){.explica{grid-template-columns:1fr}}
+.waffle{display:grid;grid-template-columns:repeat(10,1.35rem);gap:3px}
+.waffle i{display:block;width:1.35rem;height:1.35rem;border-radius:3px}
+.waffle i[style*="--r1"]{outline:1px solid var(--linha);outline-offset:-1px}
+.waffle-leg{list-style:none;margin:0 0 .9rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font:500 .85rem var(--f-num);color:var(--tinta-2)}
+.cor-risco{margin-top:.6rem}
+.waffle-leg li{display:flex;align-items:center;gap:.4rem}.waffle-leg i{width:.9rem;height:.9rem;border-radius:2px;display:inline-block}
 </style>
 <div class="pag">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -183,7 +191,16 @@ footer.fontes p{margin:0 0 .5rem}
 
 <section aria-labelledby="ler">
   <div class="sec-cab"><h2 id="ler">Como ler</h2></div>
-  <div class="texto"><p>Cada quadradinho é um mês. O número é a <strong>porcentagem (%) de todo o fogo do ano que cai naquele mês</strong>, na média de 2019 a 2025. Não é o dia do mês nem quantos dias queima.</p><p>Exemplo: <strong>52 em setembro</strong> quer dizer que, de cada 100 hectares que queimam no ano na região, 52 queimam em setembro. Os 12 meses somam 100. A cor diz o tamanho do risco:</p></div>
+  <div class="explica">
+  <div class="waffle" role="img" aria-label="100 quadradinhos: 22 em agosto, 52 em setembro, 18 em outubro e 8 no resto do ano"><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--c-alag)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--tinta)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--c-cerr)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i><i style="background:var(--r1)"></i></div>
+  <div class="texto">
+    <p>Pense em <strong>todo o fogo de um ano</strong> como estes <strong>100 quadradinhos</strong>.</p>
+    <p>Na região do Araguaia (PA), <strong>52 deles queimam em setembro</strong>, 22 em agosto e 18 em outubro. Os outros 8 se espalham pelo resto do ano.</p>
+    <p>O número de cada mês no calendário é isso: <strong>quantos dos 100 caem naquele mês</strong>. Quanto maior, mais perigoso o mês. Não é o dia do mês.</p>
+    <ul class="waffle-leg"><li><i style="background:var(--c-alag)"></i>agosto 22</li><li><i style="background:var(--tinta)"></i>setembro 52</li><li><i style="background:var(--c-cerr)"></i>outubro 18</li><li><i style="background:var(--r1)"></i>resto do ano 8</li></ul>
+    <p class="cor-risco">Nos calendários, a cor de cada mês mostra o risco:</p>
+  </div>
+</div>
   <ul class="legenda">
     <li><i class="r4"></i>muito alto <small>20% ou mais</small></li>
     <li><i class="r3"></i>alto <small>10 a 20%</small></li>
@@ -262,7 +279,7 @@ let CAL,EX;const MUN={};
 
 function grupo(r){const i=M.indexOf(r.mes_pico);return i>=5&&i<=8?'cedo':(i>=9||i===0)?'tardio':'outro';}
 function listaMeses(r,f){return M.filter(m=>r.faixa_mensal[m]===f);}
-function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)">'+M.map((m,i)=>`<li class="${FX[r.faixa_mensal[m]]}" title="${ML[i]}: ${pf(r.pct_mensal[m])}% do fogo do ano"><span class="m">${m}</span><span class="p">${pf(r.pct_mensal[m])}</span></li>`).join('')+'</ol><p class="ano-leg">% de todo o fogo do ano que cai em cada mês</p>';}
+function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)">'+M.map((m,i)=>`<li class="${FX[r.faixa_mensal[m]]}" title="${ML[i]}: ${pf(r.pct_mensal[m])}% do fogo do ano"><span class="m">${m}</span><span class="p">${pf(r.pct_mensal[m])}</span></li>`).join('')+'</ol><p class="ano-leg">Quantos de cada 100 partes do fogo do ano caem em cada mês</p>';}
 function cob(d){const e=Object.entries(d);return `<div class="cob" role="img" aria-label="O que queima">${e.filter(([k,v])=>v>=.5).map(([k,v])=>`<span class="${COR[k]||'c-out'}" style="flex:${v}" title="${esc(k)}: ${pf(v)}%"></span>`).join('')}</div><ul class="cob-leg">${e.slice(0,3).map(([k,v])=>`<li><i class="${COR[k]||'c-out'}"></i>${esc(k)} <b>${pf(v)}%</b></li>`).join('')}</ul>`;}
 function juntar(l){l=l.map(m=>ML[M.indexOf(m)]);return l.length>1?l.slice(0,-1).join(', ')+' e '+l.at(-1):l[0];}
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
@@ -363,7 +380,7 @@ function render(uf){
   const pouco=Object.keys(regs).filter(n=>regs[n].media_anual_ha<1000);
   const ord=l=>l.sort((a,b)=>regs[b].media_anual_ha-regs[a].media_anual_ha);
   const grupos={cedo:[],tardio:[],outro:[]}; fogo.forEach(n=>grupos[grupo(regs[n])].push(n)); Object.values(grupos).forEach(ord);
-  document.getElementById('roda-sub').textContent='Regiões mês a mês, em % do fogo do ano. Toque no nome para ir à ficha.';
+  document.getElementById('roda-sub').textContent='Quantos de cada 100 partes do fogo do ano caem em cada mês. Toque no nome para ir à ficha.';
   document.getElementById('roda-tab').innerHTML=fogo.length?roda(uf,regs,grupos):'<p class="nota">Nenhuma região deste estado passa de mil hectares queimados por ano.</p>';
   document.getElementById('roda-nota').textContent=pouco.length?`Com menos de mil hectares por ano e fora da roda: ${pouco.join(', ')}.`:'';
   const all={cedo:[],tardio:[],outro:[]}; Object.keys(regs).forEach(n=>all[grupo(regs[n])].push(n)); Object.values(all).forEach(ord);

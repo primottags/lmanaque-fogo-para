@@ -96,6 +96,7 @@ td.r4,li.r4{background:var(--r4);color:var(--r-txt-claro)}
 .ano li{border-radius:3px;padding:.35rem 0 .3rem;text-align:center;display:flex;flex-direction:column;gap:.1rem;min-width:0}
 .ano .m{font-size:.62rem;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
 .ano .p{font-size:.72rem}
+.ano-leg{margin:.3rem 0 0;font:500 .7rem/1.3 var(--f-num);color:var(--tinta-2)}
 .lead{margin:0;font-size:1.06rem}
 .apoio{margin:0;color:var(--tinta-2);font-size:.98rem}
 .fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:0;border-block:1px solid var(--linha);padding-block:.7rem}
@@ -182,7 +183,7 @@ footer.fontes p{margin:0 0 .5rem}
 
 <section aria-labelledby="ler">
   <div class="sec-cab"><h2 id="ler">Como ler</h2></div>
-  <div class="texto"><p>Cada quadradinho é um mês. O número é a parte do fogo do ano que cai naquele mês, em média de 2019 a 2025. A cor diz o tamanho do risco:</p></div>
+  <div class="texto"><p>Cada quadradinho é um mês. O número é a <strong>porcentagem (%) de todo o fogo do ano que cai naquele mês</strong>, na média de 2019 a 2025. Não é o dia do mês nem quantos dias queima.</p><p>Exemplo: <strong>52 em setembro</strong> quer dizer que, de cada 100 hectares que queimam no ano na região, 52 queimam em setembro. Os 12 meses somam 100. A cor diz o tamanho do risco:</p></div>
   <ul class="legenda">
     <li><i class="r4"></i>muito alto <small>20% ou mais</small></li>
     <li><i class="r3"></i>alto <small>10 a 20%</small></li>
@@ -261,7 +262,7 @@ let CAL,EX;const MUN={};
 
 function grupo(r){const i=M.indexOf(r.mes_pico);return i>=5&&i<=8?'cedo':(i>=9||i===0)?'tardio':'outro';}
 function listaMeses(r,f){return M.filter(m=>r.faixa_mensal[m]===f);}
-function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)">'+M.map((m,i)=>`<li class="${FX[r.faixa_mensal[m]]}" title="${ML[i]}: ${pf(r.pct_mensal[m])}% do fogo do ano"><span class="m">${m}</span><span class="p">${pf(r.pct_mensal[m])}</span></li>`).join('')+'</ol>';}
+function ano(r){return '<ol class="ano" aria-label="Parte do fogo do ano em cada mês (%)">'+M.map((m,i)=>`<li class="${FX[r.faixa_mensal[m]]}" title="${ML[i]}: ${pf(r.pct_mensal[m])}% do fogo do ano"><span class="m">${m}</span><span class="p">${pf(r.pct_mensal[m])}</span></li>`).join('')+'</ol><p class="ano-leg">% de todo o fogo do ano que cai em cada mês</p>';}
 function cob(d){const e=Object.entries(d);return `<div class="cob" role="img" aria-label="O que queima">${e.filter(([k,v])=>v>=.5).map(([k,v])=>`<span class="${COR[k]||'c-out'}" style="flex:${v}" title="${esc(k)}: ${pf(v)}%"></span>`).join('')}</div><ul class="cob-leg">${e.slice(0,3).map(([k,v])=>`<li><i class="${COR[k]||'c-out'}"></i>${esc(k)} <b>${pf(v)}%</b></li>`).join('')}</ul>`;}
 function juntar(l){l=l.map(m=>ML[M.indexOf(m)]);return l.length>1?l.slice(0,-1).join(', ')+' e '+l.at(-1):l[0];}
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
@@ -362,7 +363,7 @@ function render(uf){
   const pouco=Object.keys(regs).filter(n=>regs[n].media_anual_ha<1000);
   const ord=l=>l.sort((a,b)=>regs[b].media_anual_ha-regs[a].media_anual_ha);
   const grupos={cedo:[],tardio:[],outro:[]}; fogo.forEach(n=>grupos[grupo(regs[n])].push(n)); Object.values(grupos).forEach(ord);
-  document.getElementById('roda-sub').textContent='Regiões mês a mês. Toque no nome para ir à ficha.';
+  document.getElementById('roda-sub').textContent='Regiões mês a mês, em % do fogo do ano. Toque no nome para ir à ficha.';
   document.getElementById('roda-tab').innerHTML=fogo.length?roda(uf,regs,grupos):'<p class="nota">Nenhuma região deste estado passa de mil hectares queimados por ano.</p>';
   document.getElementById('roda-nota').textContent=pouco.length?`Com menos de mil hectares por ano e fora da roda: ${pouco.join(', ')}.`:'';
   const all={cedo:[],tardio:[],outro:[]}; Object.keys(regs).forEach(n=>all[grupo(regs[n])].push(n)); Object.values(all).forEach(ord);

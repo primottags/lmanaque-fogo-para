@@ -98,7 +98,7 @@ function cartaz(uf,est,tipo,nome,r,EX){
   <header class="cab"><div><h1>${esc(nome)}</h1><p class="pico">pico em <b>${ML[i]}</b> · pior mês em ${n} de 7 anos · ${r.n_municipios} ${r.n_municipios>1?'municípios':'município'}</p></div><div class="qrbox">${QRS[uf]||""}<span>Veja o seu município: aponte a câmera</span></div></header>
   <svg class="cena" aria-hidden="true"><use href="#v-${ILU[dom]||'out'}"/></svg>
   <ol class="cal">${M.map(m=>`<li class="${FX[r.faixa_mensal[m]]}"><span class="m">${m}</span><span class="v">${pf(r.pct_mensal[m])}<small>%</small></span></li>`).join('')}</ol>
-  <ul class="leg leg-cal"><li>Parte do fogo do ano em cada mês, média de 2019 a 2025.</li><li><i class="r4"></i>muito alto (20% ou mais)</li><li><i class="r3"></i>alto (10 a 20%)</li><li><i class="r2"></i>atenção (4 a 10%)</li><li><i class="r1"></i>baixo</li></ul>
+  <ul class="leg leg-cal"><li><b>Cada número é a parte (%) de todo o fogo do ano que cai naquele mês</b> (média 2019–2025). Não é o dia do mês.</li><li><i class="r4"></i>muito alto (20% ou mais)</li><li><i class="r3"></i>alto (10 a 20%)</li><li><i class="r2"></i>atenção (4 a 10%)</li><li><i class="r1"></i>baixo</li></ul>
   ${r.media_anual_ha<1000?'<p class="aviso">Região com pouco fogo: o calendário serve só como referência.</p>':''}
   <p class="lead${(t.lead+t.apoio).length>420?' longo':''}">${md(t.lead)}</p>
   <p class="apoio">${md(t.apoio)}</p>
